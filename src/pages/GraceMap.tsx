@@ -97,7 +97,7 @@ export function GraceMap({ q }: { q: string }) {
       <h2>Map images not downloaded yet</h2>
       <p className="hint">The world map comes from the Elden Ring Wiki and is downloaded to this computer only (it is never committed). Run this once in the project folder, then reload:</p>
       <pre>npm run maps</pre>
-      <p className="hint">It needs Python 3 with Pillow (<code>pip install pillow</code>) and takes about a minute. Meanwhile, use the List view.</p>
+      <p className="hint">It needs Python 3 with Pillow (<code>py -m pip install pillow</code> on Windows) and takes about a minute. Meanwhile, use the List view.</p>
     </div>
   );
 

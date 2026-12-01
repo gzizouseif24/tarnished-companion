@@ -4,6 +4,11 @@ import json, os, re, subprocess, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+# Always read/write text as UTF-8 (Windows would otherwise default to cp1252 and fail on names like "Dessì").
+_read_text, _write_text = Path.read_text, Path.write_text
+Path.read_text = lambda self, encoding="utf-8", errors=None, **kw: _read_text(self, encoding=encoding, errors=errors, **kw)
+Path.write_text = lambda self, data, encoding="utf-8", errors=None, newline=None: _write_text(self, data, encoding=encoding, errors=errors, newline=newline)
+
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 CACHE = ROOT / ".cache"

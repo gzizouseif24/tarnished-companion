@@ -18,7 +18,7 @@ Progress is stored in local browser storage. Use **Data & Settings → Export ba
 
 ## World map (one-time setup)
 
-The Sites of Grace map uses the official world-map images from the Elden Ring Wiki. They are FromSoftware artwork, so they are downloaded to your computer only and never committed to the repository. Run this once (it needs Python 3 with Pillow: `pip install pillow`):
+The Sites of Grace map uses the official world-map images from the Elden Ring Wiki. They are FromSoftware artwork, so they are downloaded to your computer only and never committed to the repository. Run this once (it needs Python 3.9+ with Pillow; on Windows: `py -m pip install pillow`, elsewhere `python3 -m pip install pillow`):
 
 ```
 npm run maps
