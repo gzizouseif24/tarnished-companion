@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "dataset": "map",
+  "generated": "2026-12-01T14:08:52Z",
+  "note": "Map images are FromSoftware artwork hosted on the Elden Ring Wiki. They are downloaded for local personal use by pipeline/fetch_maps.py and are never committed (public/maps/ is git-ignored)."
+ },
+ "layers": {
+  "surface": {
+   "label": "Lands Between",
+   "width": 9644,
+   "height": 9118,
+   "approximate": false
+  },
+  "underground": {
+   "label": "Underground",
+   "width": 9644,
+   "height": 9118,
+   "approximate": false
+  },
+  "dlc": {
+   "label": "Realm of Shadow",
+   "width": 9472,
+   "height": 11530,
+   "approximate": true
+  }
+ }
+}

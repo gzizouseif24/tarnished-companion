@@ -9,6 +9,8 @@ All reference data is produced by the pipeline in `pipeline/`, which runs agains
 | [CyberGiant7/Elden-Ring-Automatic-Checklist](https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist) | `be4060d` | MIT | Yes | Game-ID lists for weapons, armor, talismans, Ashes of War, spells, Spirit Ashes, crystal tears, gestures, cookbooks, bell bearings, whetblades, Sites of Grace; boss-defeat flags |
 | [Gobluebro/Elden-Ring-Checklist](https://github.com/Gobluebro/Elden-Ring-Checklist) | `4682d46` | MIT | Yes | Quest steps, collectible pickup locations, legendary-item achievement requirements; boss cross-check |
 | [Elden Ring Wiki on Fandom](https://eldenring.fandom.com) (MediaWiki API) | page revision IDs are stored with each record | CC BY-SA 3.0 | Yes, attributed | Boss encounter list, boss drops/runes, armor sets, key items, NPC index, dungeon categories, achievements |
+| [CreateDDy/EldenRing_MapInteractive](https://github.com/CreateDDy/EldenRing_MapInteractive) | `d91f036` | MIT | Yes | Site of Grace and dungeon positions on the world-map images |
+| World-map images (Elden Ring Wiki files) | image timestamps recorded in `public/maps/manifest.json` | FromSoftware artwork | **No.** Downloaded locally by `npm run maps`; `public/maps/` and `dist/maps/` are git-ignored | Background for the grace map |
 | [The Grand Archives CT](https://github.com/The-Grand-Archives/Elden-Ring-CT-TGA) | `393c439` | none stated | **No** (audit only) | Boss, grace, cookbook, bell-bearing and whetblade flag tables used to verify completeness |
 | [soulsmods/Paramdex](https://github.com/soulsmods/Paramdex) | `ff7245e` | none stated | **No** (audit only) | `GameAreaParam` boss-arena registry used to verify boss completeness |
 | [Carian Archive](https://github.com/AsteriskAmpersand/Carian-Archive) / [Impaler's Archive](https://github.com/ividyon/Impalers-Archive) | `e834a99` / `23fdb0e` | game text (FromSoftware) | Names only | Verifying item names by game ID and locating dungeons by map ID. Item, place and dungeon **names** (factual identifiers) are used; no descriptions or flavour text are redistributed |
@@ -20,6 +22,16 @@ Sources that were evaluated and not used:
 - **The Kaggle "Ultimate Elden Ring" datasets:** require an authenticated download.
 - **Fextralife:** content is not openly licensed.
 - **Repositories with no licence or a GPL licence:** used only as audit references or skipped.
+
+## Map calibration
+
+- **Lands Between and Underground:** grace positions are fitted with an affine transform to the 38 graces that also appear on the wiki's own interactive map (`Map:Lands Between`). The median error is 10.8 px on a 9,644 px image. The underground map shares the same frame (identical dimensions, checked visually).
+- **Realm of Shadow:** positions use a uniform-scale fit, chosen so that all 94 DLC graces land on land, with ties broken by nearby wiki markers (`pipeline/calibrate_dlc.py`, parameters stored in `pipeline/sources.json`). They are accurate to within a few hundred image pixels, and the app labels this layer as approximate.
+- **Removed graces:** graces with no known position are removed and listed in `DATA_COVERAGE.md`.
+
+## Item hints
+
+Hints for key items and the items behind the four Legendary achievements come from each item's "Acquisition" section on the wiki (CC BY-SA 3.0). The area step uses the section's own "Location:" label, or the first known place name in the text.
 
 ## Pipeline contract
 

@@ -1,17 +1,28 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Check, ExternalLink } from 'lucide-react';
-import { achievements, bossById, collectibles, dungeons, graces, itemById, itemCategories, npcs, sortRegions } from '../data';
+import { Check, ExternalLink, Lightbulb } from 'lucide-react';
+import { achievements, bossById, collectibles, dungeons, graces, hints, itemById, itemCategories, npcs, sortRegions } from '../data';
 import { activeProfile, useStore } from '../store';
 import type { ToggleKind } from '../store';
 import { regionActivity } from './Journey';
+import { GraceMap } from './GraceMap';
 import { FilterBar, MoreButton, PageHead, Progress, Section, matches, useDlcFilter, usePaged } from '../ui';
 
-/** A tappable checklist row. */
-function CheckRow({ done, onToggle, title, sub, label }: { done: boolean; onToggle: () => void; title: string; sub?: string; label: string }) {
-  return <div className={`row ${done ? 'defeated' : ''}`}>
+/** A tappable checklist row, optionally with a two-step hint (area first, then the full answer). */
+function CheckRow({ done, onToggle, title, sub, label, hintId }: { done: boolean; onToggle: () => void; title: string; sub?: string; label: string; hintId?: string }) {
+  const [step, setStep] = useState(0);
+  const hint = hintId ? hints[hintId] : undefined;
+  const next = () => setStep(s => (s === 0 && !hint?.area ? 2 : (s + 1) % 3));
+  return <div className={`row ${done ? 'defeated' : ''} ${hint ? 'has-hint' : ''}`}>
     <button className="tick" aria-pressed={done} aria-label={label} onClick={onToggle}><Check /></button>
     <button className="row-main" onClick={onToggle} tabIndex={-1}><b>{title}</b>{sub && <small>{sub}</small>}</button>
+    {hint && <button className={`hint-btn ${step ? 'on' : ''}`} onClick={next} aria-expanded={step > 0}
+      aria-label={step === 0 ? `Hint for ${title}` : step === 1 ? `Reveal exactly where ${title} is` : `Hide hint for ${title}`}><Lightbulb /></button>}
+    {hint && step > 0 && <div className="row-detail hint-detail">
+      {step === 1 && hint.area && <><p><b>Area:</b> {hint.area}</p><button className="link-btn" onClick={() => setStep(2)}>Show exactly where</button></>}
+      {step === 2 && <>{hint.text.split('\n').map((l, i) => <p key={i}>{l}</p>)}
+        <a href={hint.wiki} target="_blank" rel="noreferrer">Wiki page <ExternalLink /></a></>}
+    </div>}
   </div>;
 }
 
@@ -47,7 +58,8 @@ function ItemList({ cat, q, setQ, picker }: { cat: string; q: string; setQ: (v: 
   const pool = tab.items.filter(keep);
   const subs = useMemo(() => [...new Set(pool.map(i => i.subcategory).filter(Boolean) as string[])].sort(), [pool]);
   const sets = useMemo(() => [...new Set(pool.map(i => i.set).filter(Boolean) as string[])].sort(), [pool]);
-  const rows = pool.filter(i => (sub === 'all' || i.subcategory === sub || i.set === sub) && (state === 'all' || (state === 'have') === !!p.items[i.id]) && matches(q, i.name, i.subcategory, i.set));
+  const rows = pool.filter(i => (sub === 'all' || i.subcategory === sub || i.set === sub)
+    && (state === 'all' || (state === 'hint' ? !!hints[i.id] : (state === 'have') === !!p.items[i.id])) && matches(q, i.name, i.subcategory, i.set));
   const { shown, more, showMore, showAll } = usePaged(rows, 80, tab.key + q + sub + state);
   return <>
     <PageHead title="Items" />
@@ -57,13 +69,14 @@ function ItemList({ cat, q, setQ, picker }: { cat: string; q: string; setQ: (v: 
         {subs.length > 1 && <optgroup label="Type">{subs.map(s => <option key={s}>{s}</option>)}</optgroup>}
         {sets.length > 0 && <optgroup label="Armor set">{sets.map(s => <option key={s}>{s}</option>)}</optgroup>}
       </select></label>}
-      <label>Show<select value={state} onChange={e => setState(e.target.value)}><option value="all">Everything</option><option value="have">Acquired</option><option value="missing">Missing</option></select></label>
+      <label>Show<select value={state} onChange={e => setState(e.target.value)}><option value="all">Everything</option><option value="have">Acquired</option><option value="missing">Missing</option>{pool.some(i => hints[i.id]) && <option value="hint">With hints</option>}</select></label>
     </FilterBar>
     <Progress label={tab.label} value={pool.filter(i => p.items[i.id]).length} total={pool.length} />
     {rows.length === 0 && <p className="empty">No item matches.</p>}
     <div className="rows grid-rows">{shown.map(i => (
       <CheckRow key={i.id} done={!!p.items[i.id]} onToggle={() => toggle('items', i.id)} label={`${i.name}: ${p.items[i.id] ? 'acquired' : 'not acquired'}`}
-        title={i.name} sub={[i.set ?? i.subcategory, i.altered ? 'Altered' : '', i.dlc ? 'DLC' : ''].filter(Boolean).join(' · ')} />
+        title={i.name} hintId={hints[i.id] ? i.id : undefined}
+        sub={[i.set ?? i.subcategory, hints[i.id]?.group && hints[i.id].group !== 'Key item' ? 'Legendary' : '', i.altered ? 'Altered' : '', i.dlc ? 'DLC' : ''].filter(Boolean).join(' · ')} />
     ))}</div>
     <MoreButton more={more} showMore={showMore} showAll={showAll} />
   </>;
@@ -131,12 +144,17 @@ export function Places() {
   ))}</div>;
   const kindOf: ToggleKind = tab === 'graces' ? 'graces' : 'dungeons';
   const current = regionActivity(p)[0]?.region ?? 'Limgrave';
+  const view = params.get('view') === 'list' || tab !== 'graces' ? 'list' : 'map';
+  const setView = (v: string) => { const n = new URLSearchParams(params); if (v === 'list') n.set('view', 'list'); else n.delete('view'); setParams(n, { replace: true }); };
   const recs = tab === 'graces' ? graces.filter(keep).filter(g => matches(q, g.name, g.area)) : dungeons.filter(keep).filter(d => matches(q, d.name, d.type));
   return <>
     <PageHead title="Places" />
     {tabs}
-    <FilterBar q={q} onQ={setQ} placeholder={`Search ${TABS.find(([k]) => k === tab)![1].toLowerCase()}`} />
-    {tab === 'npcs' ? <NpcList q={q} /> : <>
+    <FilterBar q={q} onQ={setQ} placeholder={`Search ${TABS.find(([k]) => k === tab)![1].toLowerCase()}`}
+      primary={tab === 'graces' ? <div className="segmented compact" role="tablist" aria-label="View">
+        {(['map', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={view === v} className={view === v ? 'active' : ''} onClick={() => setView(v)}>{v === 'map' ? 'Map' : 'List'}</button>)}
+      </div> : undefined} />
+    {tab === 'graces' && view === 'map' ? <GraceMap q={q} /> : tab === 'npcs' ? <NpcList q={q} /> : <>
       {recs.length === 0 && <p className="empty">Nothing matches.</p>}
       {sortRegions(recs.map(r => r.region)).map(r => {
         const rr = recs.filter(x => x.region === r);

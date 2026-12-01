@@ -15,7 +15,8 @@ export type Item = {
   id: string; name: string; category: string; subcategory?: string; group?: string; dlc: boolean;
   set?: string; altered?: boolean; default?: boolean; wiki?: string; gameId?: number | null;
 };
-export type Grace = { id: string; name: string; region: string; area: string; dlc: boolean; gameId: number };
+export type MapLayer = 'surface' | 'underground' | 'dlc';
+export type Grace = { id: string; name: string; region: string; area: string; dlc: boolean; gameId: number; map: { layer: MapLayer; x: number; y: number; approx?: boolean } };
 export type Dungeon = { id: string; name: string; type: string; region: string; area: string; dlc: boolean; bosses: string[]; wiki?: string };
 export type Npc = { id: string; name: string; dlc: boolean; region?: string; area?: string; wiki: string };
 export type Collectible = { id: string; name: string; kind: string; quantity: number; where: string; dlc: boolean; region?: string; area?: string; keepsake?: boolean };

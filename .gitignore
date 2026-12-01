@@ -5,3 +5,5 @@ node_modules/
 .env.*
 pipeline/.cache/
 __pycache__/
+public/maps/
+dist/maps/

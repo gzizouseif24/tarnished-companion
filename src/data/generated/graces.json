@@ -1,12 +1,13 @@
 {
  "meta": {
-  "generated": "2026-12-01T13:15:04Z",
+  "generated": "2026-12-01T14:08:51Z",
   "sources": {
    "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
-   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)",
+   "positions": "https://github.com/CreateDDy/EldenRing_MapInteractive.git@d91f0369e6 (MIT)"
   },
   "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
-  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "notes": "Only graces with a known map position are included; see pipeline/reports/map.json for the removed ones.",
   "dataset": "graces"
  },
  "records": [
@@ -22,7 +23,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3097,
+    "y": 6459
+   }
   },
   {
    "id": "grace-71001",
@@ -36,7 +42,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3299,
+    "y": 6834
+   }
   },
   {
    "id": "grace-71002",
@@ -50,7 +61,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3371,
+    "y": 6789
+   }
   },
   {
    "id": "grace-71003",
@@ -64,7 +80,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3203,
+    "y": 6795
+   }
   },
   {
    "id": "grace-71004",
@@ -78,7 +99,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3121,
+    "y": 6840
+   }
   },
   {
    "id": "grace-71005",
@@ -92,7 +118,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3065,
+    "y": 6705
+   }
   },
   {
    "id": "grace-71006",
@@ -106,7 +137,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3056,
+    "y": 6574
+   }
   },
   {
    "id": "grace-71007",
@@ -120,7 +156,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3139,
+    "y": 6498
+   }
   },
   {
    "id": "grace-71008",
@@ -134,7 +175,12 @@
    "flagType": "event-flag",
    "area": "Stormveil Castle",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3242,
+    "y": 6795
+   }
   },
   {
    "id": "grace-71100",
@@ -148,7 +194,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4571,
+    "y": 3727
+   }
   },
   {
    "id": "grace-71101",
@@ -162,7 +213,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4381,
+    "y": 3699
+   }
   },
   {
    "id": "grace-71102",
@@ -176,7 +232,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4479,
+    "y": 3398
+   }
   },
   {
    "id": "grace-71103",
@@ -190,7 +251,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4292,
+    "y": 3536
+   }
   },
   {
    "id": "grace-71104",
@@ -204,7 +270,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4331,
+    "y": 3502
+   }
   },
   {
    "id": "grace-71105",
@@ -218,7 +289,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4301,
+    "y": 3593
+   }
   },
   {
    "id": "grace-71107",
@@ -232,7 +308,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4468,
+    "y": 3630
+   }
   },
   {
    "id": "grace-71108",
@@ -246,7 +327,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4188,
+    "y": 3580
+   }
   },
   {
    "id": "grace-71109",
@@ -260,7 +346,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Royal Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4079,
+    "y": 3611
+   }
   },
   {
    "id": "grace-71120",
@@ -274,7 +365,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4571,
+    "y": 3727
+   }
   },
   {
    "id": "grace-71121",
@@ -288,7 +384,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4381,
+    "y": 3699
+   }
   },
   {
    "id": "grace-71122",
@@ -302,7 +403,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4479,
+    "y": 3398
+   }
   },
   {
    "id": "grace-71123",
@@ -317,7 +423,12 @@
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
    "sourceName": "Leyendell, Capital of Ash",
-   "verifiedName": "game-text-corrected"
+   "verifiedName": "game-text-corrected",
+   "map": {
+    "layer": "surface",
+    "x": 4381,
+    "y": 3439
+   }
   },
   {
    "id": "grace-71124",
@@ -331,7 +442,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4468,
+    "y": 3630
+   }
   },
   {
    "id": "grace-71125",
@@ -345,21 +461,12 @@
    "flagType": "event-flag",
    "area": "Leyndell, Ashen Capital",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-71190",
-   "gameId": 71190,
-   "name": "Table of Lost Grace",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Roundtable Hold",
-   "region": "Roundtable Hold",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4079,
+    "y": 3611
+   }
   },
   {
    "id": "grace-71210",
@@ -373,7 +480,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2000,
+    "y": 4417
+   }
   },
   {
    "id": "grace-71211",
@@ -387,7 +499,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2520,
+    "y": 4651
+   }
   },
   {
    "id": "grace-71212",
@@ -401,7 +518,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2325,
+    "y": 4730
+   }
   },
   {
    "id": "grace-71213",
@@ -415,7 +537,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2121,
+    "y": 4640
+   }
   },
   {
    "id": "grace-71214",
@@ -429,7 +556,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River Main",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2462,
+    "y": 4254
+   }
   },
   {
    "id": "grace-71215",
@@ -443,7 +575,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River Main",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 2157,
+    "y": 4456
+   }
   },
   {
    "id": "grace-71216",
@@ -457,7 +594,12 @@
    "flagType": "event-flag",
    "area": "Lake of Rot",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 1818,
+    "y": 4579
+   }
   },
   {
    "id": "grace-71218",
@@ -471,7 +613,12 @@
    "flagType": "event-flag",
    "area": "Lake of Rot",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 1704,
+    "y": 5059
+   }
   },
   {
    "id": "grace-71219",
@@ -485,7 +632,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River Main",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 1893,
+    "y": 4382
+   }
   },
   {
    "id": "grace-71220",
@@ -499,7 +651,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4785,
+    "y": 6279
+   }
   },
   {
    "id": "grace-71221",
@@ -513,7 +670,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4613,
+    "y": 7057
+   }
   },
   {
    "id": "grace-71222",
@@ -527,7 +689,12 @@
    "flagType": "event-flag",
    "area": "Siofra River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4708,
+    "y": 6919
+   }
   },
   {
    "id": "grace-71223",
@@ -541,7 +708,12 @@
    "flagType": "event-flag",
    "area": "Siofra River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5030,
+    "y": 6673
+   }
   },
   {
    "id": "grace-71224",
@@ -555,7 +727,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4597,
+    "y": 6713
+   }
   },
   {
    "id": "grace-71225",
@@ -569,7 +746,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4765,
+    "y": 6433
+   }
   },
   {
    "id": "grace-71226",
@@ -583,7 +765,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4550,
+    "y": 6897
+   }
   },
   {
    "id": "grace-71227",
@@ -597,7 +784,12 @@
    "flagType": "event-flag",
    "area": "Siofra River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5118,
+    "y": 6337
+   }
   },
   {
    "id": "grace-71230",
@@ -611,7 +803,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4230,
+    "y": 3102
+   }
   },
   {
    "id": "grace-71231",
@@ -625,7 +822,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4435,
+    "y": 3428
+   }
   },
   {
    "id": "grace-71232",
@@ -639,7 +841,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4448,
+    "y": 3541
+   }
   },
   {
    "id": "grace-71233",
@@ -653,7 +860,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4042,
+    "y": 3519
+   }
   },
   {
    "id": "grace-71234",
@@ -667,7 +879,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 3941,
+    "y": 3314
+   }
   },
   {
    "id": "grace-71235",
@@ -681,7 +898,12 @@
    "flagType": "event-flag",
    "area": "Deeproot Depths",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4181,
+    "y": 3283
+   }
   },
   {
    "id": "grace-71240",
@@ -695,7 +917,12 @@
    "flagType": "event-flag",
    "area": "Ainsel River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 1343,
+    "y": 6075
+   }
   },
   {
    "id": "grace-71250",
@@ -709,7 +936,12 @@
    "flagType": "event-flag",
    "area": "Mohgwyn Palace",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5291,
+    "y": 6785
+   }
   },
   {
    "id": "grace-71251",
@@ -723,7 +955,12 @@
    "flagType": "event-flag",
    "area": "Mohgwyn Palace",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5691,
+    "y": 6908
+   }
   },
   {
    "id": "grace-71252",
@@ -737,7 +974,12 @@
    "flagType": "event-flag",
    "area": "Mohgwyn Palace",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5471,
+    "y": 6747
+   }
   },
   {
    "id": "grace-71253",
@@ -751,7 +993,12 @@
    "flagType": "event-flag",
    "area": "Mohgwyn Palace",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 5405,
+    "y": 6787
+   }
   },
   {
    "id": "grace-71270",
@@ -765,7 +1012,12 @@
    "flagType": "event-flag",
    "area": "Siofra River",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4357,
+    "y": 7032
+   }
   },
   {
    "id": "grace-71271",
@@ -779,7 +1031,12 @@
    "flagType": "event-flag",
    "area": "Nokron, Eternal City",
    "region": "Underground",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "underground",
+    "x": 4307,
+    "y": 6969
+   }
   },
   {
    "id": "grace-71300",
@@ -793,7 +1050,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8751,
+    "y": 4444
+   }
   },
   {
    "id": "grace-71301",
@@ -807,7 +1069,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8529,
+    "y": 4507
+   }
   },
   {
    "id": "grace-71302",
@@ -821,7 +1088,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8544,
+    "y": 4406
+   }
   },
   {
    "id": "grace-71303",
@@ -835,7 +1107,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8625,
+    "y": 4662
+   }
   },
   {
    "id": "grace-71304",
@@ -849,7 +1126,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8422,
+    "y": 4612
+   }
   },
   {
    "id": "grace-71305",
@@ -863,7 +1145,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8431,
+    "y": 4542
+   }
   },
   {
    "id": "grace-71306",
@@ -877,7 +1164,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8447,
+    "y": 4426
+   }
   },
   {
    "id": "grace-71307",
@@ -891,7 +1183,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8555,
+    "y": 4456
+   }
   },
   {
    "id": "grace-71308",
@@ -905,7 +1202,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8449,
+    "y": 4326
+   }
   },
   {
    "id": "grace-71309",
@@ -919,7 +1221,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8612,
+    "y": 4222
+   }
   },
   {
    "id": "grace-71310",
@@ -933,7 +1240,12 @@
    "flagType": "event-flag",
    "area": "Crumbling Farum Azula",
    "region": "Crumbling Farum Azula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 8579,
+    "y": 4328
+   }
   },
   {
    "id": "grace-71400",
@@ -947,7 +1259,12 @@
    "flagType": "event-flag",
    "area": "Academy of Raya Lucaria",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1854,
+    "y": 4823
+   }
   },
   {
    "id": "grace-71401",
@@ -962,7 +1279,12 @@
    "area": "Academy of Raya Lucaria",
    "region": "Liurnia of the Lakes",
    "sourceName": "Debate Parlour",
-   "verifiedName": "game-text-corrected"
+   "verifiedName": "game-text-corrected",
+   "map": {
+    "layer": "surface",
+    "x": 1969,
+    "y": 5019
+   }
   },
   {
    "id": "grace-71402",
@@ -976,7 +1298,12 @@
    "flagType": "event-flag",
    "area": "Academy of Raya Lucaria",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1793,
+    "y": 4891
+   }
   },
   {
    "id": "grace-71403",
@@ -990,7 +1317,12 @@
    "flagType": "event-flag",
    "area": "Academy of Raya Lucaria",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1946,
+    "y": 4966
+   }
   },
   {
    "id": "grace-71500",
@@ -1004,7 +1336,12 @@
    "flagType": "event-flag",
    "area": "Elphael, Brace of the Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5657,
+    "y": 875
+   }
   },
   {
    "id": "grace-71501",
@@ -1018,7 +1355,12 @@
    "flagType": "event-flag",
    "area": "Elphael, Brace of the Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5732,
+    "y": 922
+   }
   },
   {
    "id": "grace-71502",
@@ -1032,7 +1374,12 @@
    "flagType": "event-flag",
    "area": "Elphael, Brace of the Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5614,
+    "y": 758
+   }
   },
   {
    "id": "grace-71503",
@@ -1046,7 +1393,12 @@
    "flagType": "event-flag",
    "area": "Elphael, Brace of the Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5770,
+    "y": 868
+   }
   },
   {
    "id": "grace-71504",
@@ -1060,7 +1412,12 @@
    "flagType": "event-flag",
    "area": "Elphael, Brace of the Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5730,
+    "y": 806
+   }
   },
   {
    "id": "grace-71505",
@@ -1074,7 +1431,12 @@
    "flagType": "event-flag",
    "area": "Miquella's Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5824,
+    "y": 1057
+   }
   },
   {
    "id": "grace-71506",
@@ -1088,7 +1450,12 @@
    "flagType": "event-flag",
    "area": "Miquella's Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5649,
+    "y": 1313
+   }
   },
   {
    "id": "grace-71507",
@@ -1102,7 +1469,12 @@
    "flagType": "event-flag",
    "area": "Miquella's Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5684,
+    "y": 1138
+   }
   },
   {
    "id": "grace-71508",
@@ -1116,7 +1488,12 @@
    "flagType": "event-flag",
    "area": "Miquella's Haligtree",
    "region": "Miquella's Haligtree",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5635,
+    "y": 1062
+   }
   },
   {
    "id": "grace-71600",
@@ -1130,7 +1507,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2303,
+    "y": 2934
+   }
   },
   {
    "id": "grace-71601",
@@ -1144,7 +1526,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2262,
+    "y": 3056
+   }
   },
   {
    "id": "grace-71602",
@@ -1158,7 +1545,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2235,
+    "y": 2873
+   }
   },
   {
    "id": "grace-71603",
@@ -1172,7 +1564,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2127,
+    "y": 2940
+   }
   },
   {
    "id": "grace-71604",
@@ -1186,7 +1583,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2052,
+    "y": 3033
+   }
   },
   {
    "id": "grace-71605",
@@ -1200,7 +1602,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2292,
+    "y": 2839
+   }
   },
   {
    "id": "grace-71606",
@@ -1214,7 +1621,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2467,
+    "y": 3088
+   }
   },
   {
    "id": "grace-71607",
@@ -1228,7 +1640,12 @@
    "flagType": "event-flag",
    "area": "Volcano Manor",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2372,
+    "y": 2981
+   }
   },
   {
    "id": "grace-71800",
@@ -1242,21 +1659,13 @@
    "flagType": "event-flag",
    "area": "Stranded Graveyard",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-71801",
-   "gameId": 71801,
-   "name": "Stranded Graveyard",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Stranded Graveyard",
-   "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3777,
+    "y": 7353,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-71900",
@@ -1270,7 +1679,12 @@
    "flagType": "event-flag",
    "area": "Stone Platform",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4681,
+    "y": 3911
+   }
   },
   {
    "id": "grace-73000",
@@ -1284,7 +1698,13 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3854,
+    "y": 7961,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73001",
@@ -1298,7 +1718,13 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4454,
+    "y": 7881,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73002",
@@ -1312,7 +1738,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3508,
+    "y": 7067,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73003",
@@ -1326,7 +1758,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1377,
+    "y": 5473,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73004",
@@ -1340,7 +1778,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4063,
+    "y": 6739,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73005",
@@ -1354,7 +1798,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2867,
+    "y": 4113,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73006",
@@ -1368,7 +1818,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3051,
+    "y": 5960,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73007",
@@ -1382,7 +1838,13 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2618,
+    "y": 3064,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73008",
@@ -1396,7 +1858,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3251,
+    "y": 3190,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73009",
@@ -1410,22 +1878,13 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73010",
-   "gameId": 73010,
-   "name": "Auriza Hero's Grave",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Capital Outskirts",
-   "region": "Altus Plateau",
-   "sourceName": "Auzira Hero's Grave",
-   "verifiedName": "game-text-corrected"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2539,
+    "y": 2920,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73011",
@@ -1439,7 +1898,13 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3867,
+    "y": 6486,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73012",
@@ -1453,21 +1918,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73013",
-   "gameId": 73013,
-   "name": "Auriza Side Tomb",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Capital Outskirts",
-   "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2154,
+    "y": 3312,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73014",
@@ -1481,7 +1938,13 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4972,
+    "y": 6196,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73015",
@@ -1495,21 +1958,13 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73016",
-   "gameId": 73016,
-   "name": "War-Dead Catacombs",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Caelid",
-   "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5370,
+    "y": 7232,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73017",
@@ -1523,7 +1978,13 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5696,
+    "y": 2811,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73018",
@@ -1537,7 +1998,13 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5812,
+    "y": 2792,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73019",
@@ -1551,7 +2018,13 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5706,
+    "y": 2485,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73020",
@@ -1565,7 +2038,13 @@
    "flagType": "event-flag",
    "area": "Forbidden Lands",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5399,
+    "y": 2792,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73100",
@@ -1579,7 +2058,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4048,
+    "y": 6979,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73101",
@@ -1593,7 +2078,13 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4137,
+    "y": 7872,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73102",
@@ -1607,7 +2098,13 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3605,
+    "y": 8065,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73103",
@@ -1621,7 +2118,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3638,
+    "y": 7052,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73104",
@@ -1635,7 +2138,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2956,
+    "y": 6289,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73105",
@@ -1649,7 +2158,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2313,
+    "y": 5975,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73106",
@@ -1663,7 +2178,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1730,
+    "y": 4865,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73107",
@@ -1677,7 +2198,13 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2442,
+    "y": 2800,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73109",
@@ -1691,7 +2218,13 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2367,
+    "y": 2475,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73110",
@@ -1705,7 +2238,13 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6023,
+    "y": 6180,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73111",
@@ -1719,7 +2258,13 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5896,
+    "y": 6453,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73112",
@@ -1733,7 +2278,13 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5723,
+    "y": 2130,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73115",
@@ -1747,7 +2298,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3490,
+    "y": 7329,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73117",
@@ -1761,7 +2318,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4015,
+    "y": 6425,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73118",
@@ -1775,7 +2338,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3518,
+    "y": 3434,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73119",
@@ -1789,21 +2358,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73120",
-   "gameId": 73120,
-   "name": "Abandoned Cave",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Caelid",
-   "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2522,
+    "y": 3277,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73121",
@@ -1817,21 +2378,13 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73122",
-   "gameId": 73122,
-   "name": "Spiritcaller's Cave",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Mountaintops of the Giants",
-   "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4942,
+    "y": 6764,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73200",
@@ -1845,7 +2398,13 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4007,
+    "y": 8157,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73201",
@@ -1859,7 +2418,13 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3836,
+    "y": 7050,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73202",
@@ -1873,7 +2438,13 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2312,
+    "y": 4452,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73204",
@@ -1887,7 +2458,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2793,
+    "y": 3040,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73205",
@@ -1901,7 +2478,13 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3418,
+    "y": 3145,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73207",
@@ -1915,7 +2498,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4805,
+    "y": 6464
+   }
   },
   {
    "id": "grace-73208",
@@ -1929,7 +2517,13 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5527,
+    "y": 6394,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73211",
@@ -1943,7 +2537,13 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5072,
+    "y": 2509,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73257",
@@ -1957,7 +2557,13 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4734,
+    "y": 6425,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73410",
@@ -1971,7 +2577,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3267,
+    "y": 6681
+   }
   },
   {
    "id": "grace-73412",
@@ -1985,7 +2596,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4254,
+    "y": 6212
+   }
   },
   {
    "id": "grace-73420",
@@ -1999,7 +2615,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2903,
+    "y": 5126
+   }
   },
   {
    "id": "grace-73421",
@@ -2013,7 +2634,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2978,
+    "y": 5193
+   }
   },
   {
    "id": "grace-73422",
@@ -2027,7 +2653,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3360,
+    "y": 5132
+   }
   },
   {
    "id": "grace-73430",
@@ -2041,21 +2672,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73431",
-   "gameId": 73431,
-   "name": "Sealed Tunnel",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Capital Outskirts",
-   "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3929,
+    "y": 4060
+   }
   },
   {
    "id": "grace-73432",
@@ -2069,7 +2691,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3940,
+    "y": 3949
+   }
   },
   {
    "id": "grace-73440",
@@ -2083,7 +2710,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5613,
+    "y": 6031
+   }
   },
   {
    "id": "grace-73441",
@@ -2097,7 +2729,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5595,
+    "y": 6050
+   }
   },
   {
    "id": "grace-73450",
@@ -2112,7 +2749,12 @@
    "area": "Forbidden Lands",
    "region": "Mountaintops of the Giants",
    "sourceName": "Divine Tower of the East Altus: Gate",
-   "verifiedName": "game-text-corrected"
+   "verifiedName": "game-text-corrected",
+   "map": {
+    "layer": "surface",
+    "x": 5138,
+    "y": 3799
+   }
   },
   {
    "id": "grace-73451",
@@ -2127,7 +2769,12 @@
    "area": "Forbidden Lands",
    "region": "Mountaintops of the Giants",
    "sourceName": "Divine Tower of the East Altus",
-   "verifiedName": "game-text-corrected"
+   "verifiedName": "game-text-corrected",
+   "map": {
+    "layer": "surface",
+    "x": 5145,
+    "y": 3861
+   }
   },
   {
    "id": "grace-73460",
@@ -2141,7 +2788,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6012,
+    "y": 4810
+   }
   },
   {
    "id": "grace-73500",
@@ -2155,7 +2807,12 @@
    "flagType": "event-flag",
    "area": "Subterranean Shunning-Grounds",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4568,
+    "y": 3396
+   }
   },
   {
    "id": "grace-73501",
@@ -2169,7 +2826,12 @@
    "flagType": "event-flag",
    "area": "Subterranean Shunning-Grounds",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4367,
+    "y": 3485
+   }
   },
   {
    "id": "grace-73502",
@@ -2183,21 +2845,12 @@
    "flagType": "event-flag",
    "area": "Subterranean Shunning-Grounds",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73503",
-   "gameId": 73503,
-   "name": "Leyndell Catacombs",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Subterranean Shunning-Grounds",
-   "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4458,
+    "y": 3470
+   }
   },
   {
    "id": "grace-73504",
@@ -2211,21 +2864,12 @@
    "flagType": "event-flag",
    "area": "Subterranean Shunning-Grounds",
    "region": "Leyndell",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-73900",
-   "gameId": 73900,
-   "name": "Magma Wyrm",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Ruin-Strewn Precipice",
-   "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4631,
+    "y": 3375
+   }
   },
   {
    "id": "grace-73901",
@@ -2239,7 +2883,13 @@
    "flagType": "event-flag",
    "area": "Ruin-Strewn Precipice",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2569,
+    "y": 3611,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-73902",
@@ -2253,7 +2903,12 @@
    "flagType": "event-flag",
    "area": "Ruin-Strewn Precipice",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2495,
+    "y": 3609
+   }
   },
   {
    "id": "grace-76100",
@@ -2267,7 +2922,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3677,
+    "y": 7231
+   }
   },
   {
    "id": "grace-76101",
@@ -2281,7 +2941,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3695,
+    "y": 7363
+   }
   },
   {
    "id": "grace-76102",
@@ -2295,7 +2960,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3486,
+    "y": 6779
+   }
   },
   {
    "id": "grace-76103",
@@ -2309,7 +2979,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4218,
+    "y": 6807
+   }
   },
   {
    "id": "grace-76104",
@@ -2323,7 +2998,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4638,
+    "y": 6711
+   }
   },
   {
    "id": "grace-76105",
@@ -2337,7 +3017,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4588,
+    "y": 7341
+   }
   },
   {
    "id": "grace-76106",
@@ -2351,7 +3036,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4195,
+    "y": 7508
+   }
   },
   {
    "id": "grace-76108",
@@ -2365,21 +3055,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-76110",
-   "gameId": 76110,
-   "name": "Church of Dragon Communion",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Limgrave",
-   "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3902,
+    "y": 6993
+   }
   },
   {
    "id": "grace-76111",
@@ -2393,7 +3074,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3747,
+    "y": 6929
+   }
   },
   {
    "id": "grace-76113",
@@ -2407,7 +3093,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3958,
+    "y": 7497
+   }
   },
   {
    "id": "grace-76114",
@@ -2421,7 +3112,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4346,
+    "y": 6933
+   }
   },
   {
    "id": "grace-76116",
@@ -2435,7 +3131,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4084,
+    "y": 6827
+   }
   },
   {
    "id": "grace-76117",
@@ -2449,7 +3150,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3989,
+    "y": 6529
+   }
   },
   {
    "id": "grace-76118",
@@ -2463,7 +3169,12 @@
    "flagType": "event-flag",
    "area": "Stormhill",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3696,
+    "y": 6702
+   }
   },
   {
    "id": "grace-76119",
@@ -2477,7 +3188,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4349,
+    "y": 6556
+   }
   },
   {
    "id": "grace-76120",
@@ -2491,7 +3207,12 @@
    "flagType": "event-flag",
    "area": "Limgrave",
    "region": "Limgrave",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4247,
+    "y": 7269
+   }
   },
   {
    "id": "grace-76150",
@@ -2505,7 +3226,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3857,
+    "y": 7690
+   }
   },
   {
    "id": "grace-76151",
@@ -2519,7 +3245,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4301,
+    "y": 8172
+   }
   },
   {
    "id": "grace-76152",
@@ -2533,7 +3264,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3785,
+    "y": 8103
+   }
   },
   {
    "id": "grace-76153",
@@ -2547,7 +3283,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4200,
+    "y": 7976
+   }
   },
   {
    "id": "grace-76154",
@@ -2561,7 +3302,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4162,
+    "y": 7998
+   }
   },
   {
    "id": "grace-76155",
@@ -2575,7 +3321,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4420,
+    "y": 8000
+   }
   },
   {
    "id": "grace-76156",
@@ -2589,7 +3340,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3453,
+    "y": 8222
+   }
   },
   {
    "id": "grace-76157",
@@ -2603,7 +3359,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4337,
+    "y": 7819
+   }
   },
   {
    "id": "grace-76158",
@@ -2617,7 +3378,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4075,
+    "y": 8587
+   }
   },
   {
    "id": "grace-76159",
@@ -2631,7 +3397,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3997,
+    "y": 8699
+   }
   },
   {
    "id": "grace-76160",
@@ -2645,7 +3416,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3977,
+    "y": 8744
+   }
   },
   {
    "id": "grace-76161",
@@ -2659,7 +3435,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3930,
+    "y": 8857
+   }
   },
   {
    "id": "grace-76162",
@@ -2673,7 +3454,12 @@
    "flagType": "event-flag",
    "area": "Weeping Peninsula",
    "region": "Weeping Peninsula",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3525,
+    "y": 7994
+   }
   },
   {
    "id": "grace-76200",
@@ -2687,7 +3473,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2947,
+    "y": 6331
+   }
   },
   {
    "id": "grace-76201",
@@ -2701,7 +3492,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2723,
+    "y": 6155
+   }
   },
   {
    "id": "grace-76202",
@@ -2715,7 +3511,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2599,
+    "y": 5941
+   }
   },
   {
    "id": "grace-76203",
@@ -2729,7 +3530,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2335,
+    "y": 5736
+   }
   },
   {
    "id": "grace-76204",
@@ -2743,7 +3549,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2392,
+    "y": 5334
+   }
   },
   {
    "id": "grace-76205",
@@ -2757,7 +3568,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2036,
+    "y": 5062
+   }
   },
   {
    "id": "grace-76206",
@@ -2771,7 +3587,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1827,
+    "y": 4757
+   }
   },
   {
    "id": "grace-76207",
@@ -2785,7 +3606,12 @@
    "flagType": "event-flag",
    "area": "Bellum Highway",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2087,
+    "y": 4312
+   }
   },
   {
    "id": "grace-76208",
@@ -2799,7 +3625,12 @@
    "flagType": "event-flag",
    "area": "Bellum Highway",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2189,
+    "y": 4050
+   }
   },
   {
    "id": "grace-76209",
@@ -2813,7 +3644,12 @@
    "flagType": "event-flag",
    "area": "Bellum Highway",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2680,
+    "y": 3766
+   }
   },
   {
    "id": "grace-76210",
@@ -2827,21 +3663,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
-  },
-  {
-   "id": "grace-76211",
-   "gameId": 76211,
-   "name": "Sorcerer's Isle",
-   "category": "Site of Grace",
-   "dlc": false,
-   "sources": [
-    "cybergiant7"
-   ],
-   "flagType": "event-flag",
-   "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1343,
+    "y": 4791
+   }
   },
   {
    "id": "grace-76212",
@@ -2855,7 +3682,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1617,
+    "y": 4202
+   }
   },
   {
    "id": "grace-76213",
@@ -2869,7 +3701,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1718,
+    "y": 4042
+   }
   },
   {
    "id": "grace-76214",
@@ -2883,7 +3720,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1902,
+    "y": 3850
+   }
   },
   {
    "id": "grace-76215",
@@ -2897,7 +3739,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2295,
+    "y": 6077
+   }
   },
   {
    "id": "grace-76216",
@@ -2911,7 +3758,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2262,
+    "y": 5532
+   }
   },
   {
    "id": "grace-76217",
@@ -2925,7 +3777,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2780,
+    "y": 5101
+   }
   },
   {
    "id": "grace-76218",
@@ -2939,7 +3796,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1418,
+    "y": 5224
+   }
   },
   {
    "id": "grace-76219",
@@ -2953,7 +3815,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1945,
+    "y": 5619
+   }
   },
   {
    "id": "grace-76220",
@@ -2967,7 +3834,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1710,
+    "y": 5838
+   }
   },
   {
    "id": "grace-76221",
@@ -2981,7 +3853,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2943,
+    "y": 5791
+   }
   },
   {
    "id": "grace-76222",
@@ -2995,7 +3872,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2739,
+    "y": 5488
+   }
   },
   {
    "id": "grace-76223",
@@ -3009,7 +3891,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2665,
+    "y": 5008
+   }
   },
   {
    "id": "grace-76224",
@@ -3023,7 +3910,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2379,
+    "y": 4722
+   }
   },
   {
    "id": "grace-76225",
@@ -3037,7 +3929,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2587,
+    "y": 4466
+   }
   },
   {
    "id": "grace-76226",
@@ -3051,7 +3948,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2489,
+    "y": 4346
+   }
   },
   {
    "id": "grace-76227",
@@ -3065,7 +3967,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1473,
+    "y": 4567
+   }
   },
   {
    "id": "grace-76228",
@@ -3079,7 +3986,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1607,
+    "y": 3691
+   }
   },
   {
    "id": "grace-76229",
@@ -3093,7 +4005,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2563,
+    "y": 3641
+   }
   },
   {
    "id": "grace-76230",
@@ -3107,7 +4024,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2032,
+    "y": 3749
+   }
   },
   {
    "id": "grace-76231",
@@ -3121,7 +4043,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1850,
+    "y": 3742
+   }
   },
   {
    "id": "grace-76232",
@@ -3135,7 +4062,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1888,
+    "y": 3609
+   }
   },
   {
    "id": "grace-76233",
@@ -3149,7 +4081,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2106,
+    "y": 4877
+   }
   },
   {
    "id": "grace-76234",
@@ -3163,7 +4100,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2765,
+    "y": 4795
+   }
   },
   {
    "id": "grace-76235",
@@ -3177,7 +4119,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2115,
+    "y": 3977
+   }
   },
   {
    "id": "grace-76236",
@@ -3191,7 +4138,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2061,
+    "y": 5366
+   }
   },
   {
    "id": "grace-76237",
@@ -3205,7 +4157,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1562,
+    "y": 5600
+   }
   },
   {
    "id": "grace-76238",
@@ -3219,7 +4176,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2100,
+    "y": 3643
+   }
   },
   {
    "id": "grace-76239",
@@ -3233,7 +4195,12 @@
    "flagType": "event-flag",
    "area": "Bellum Highway",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2744,
+    "y": 4149
+   }
   },
   {
    "id": "grace-76240",
@@ -3247,7 +4214,12 @@
    "flagType": "event-flag",
    "area": "Bellum Highway",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2505,
+    "y": 4004
+   }
   },
   {
    "id": "grace-76241",
@@ -3261,7 +4233,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1617,
+    "y": 5130
+   }
   },
   {
    "id": "grace-76242",
@@ -3275,7 +4252,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1950,
+    "y": 4573
+   }
   },
   {
    "id": "grace-76243",
@@ -3289,7 +4271,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1663,
+    "y": 4795
+   }
   },
   {
    "id": "grace-76244",
@@ -3303,7 +4290,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2977,
+    "y": 6134
+   }
   },
   {
    "id": "grace-76245",
@@ -3317,7 +4309,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3004,
+    "y": 5296
+   }
   },
   {
    "id": "grace-76247",
@@ -3331,7 +4328,12 @@
    "flagType": "event-flag",
    "area": "Liurnia of the Lakes",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1624,
+    "y": 3681
+   }
   },
   {
    "id": "grace-76250",
@@ -3345,7 +4347,12 @@
    "flagType": "event-flag",
    "area": "Moonlight Altar",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1672,
+    "y": 5947
+   }
   },
   {
    "id": "grace-76251",
@@ -3359,7 +4366,12 @@
    "flagType": "event-flag",
    "area": "Moonlight Altar",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1894,
+    "y": 5785
+   }
   },
   {
    "id": "grace-76252",
@@ -3373,7 +4385,12 @@
    "flagType": "event-flag",
    "area": "Moonlight Altar",
    "region": "Liurnia of the Lakes",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 1415,
+    "y": 6241
+   }
   },
   {
    "id": "grace-76300",
@@ -3387,7 +4404,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2391,
+    "y": 3501
+   }
   },
   {
    "id": "grace-76301",
@@ -3401,7 +4423,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2735,
+    "y": 3614
+   }
   },
   {
    "id": "grace-76302",
@@ -3415,7 +4442,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2675,
+    "y": 3368
+   }
   },
   {
    "id": "grace-76303",
@@ -3429,7 +4461,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3048,
+    "y": 3445
+   }
   },
   {
    "id": "grace-76304",
@@ -3443,7 +4480,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3328,
+    "y": 3075
+   }
   },
   {
    "id": "grace-76305",
@@ -3457,7 +4499,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3555,
+    "y": 3169
+   }
   },
   {
    "id": "grace-76306",
@@ -3471,7 +4518,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3231,
+    "y": 3018
+   }
   },
   {
    "id": "grace-76307",
@@ -3485,7 +4537,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3280,
+    "y": 2568
+   }
   },
   {
    "id": "grace-76308",
@@ -3499,7 +4556,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3546,
+    "y": 2620
+   }
   },
   {
    "id": "grace-76309",
@@ -3513,7 +4575,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3675,
+    "y": 3493
+   }
   },
   {
    "id": "grace-76310",
@@ -3527,7 +4594,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3870,
+    "y": 3744
+   }
   },
   {
    "id": "grace-76311",
@@ -3541,7 +4613,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3991,
+    "y": 2914
+   }
   },
   {
    "id": "grace-76312",
@@ -3555,7 +4632,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3927,
+    "y": 3015
+   }
   },
   {
    "id": "grace-76313",
@@ -3569,7 +4651,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 3678,
+    "y": 2448
+   }
   },
   {
    "id": "grace-76314",
@@ -3583,7 +4670,12 @@
    "flagType": "event-flag",
    "area": "Capital Outskirts",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4445,
+    "y": 3267
+   }
   },
   {
    "id": "grace-76320",
@@ -3597,7 +4689,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2985,
+    "y": 2734
+   }
   },
   {
    "id": "grace-76321",
@@ -3611,7 +4708,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2909,
+    "y": 2626
+   }
   },
   {
    "id": "grace-76322",
@@ -3625,7 +4727,12 @@
    "flagType": "event-flag",
    "area": "Altus Plateau",
    "region": "Altus Plateau",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2908,
+    "y": 2608
+   }
   },
   {
    "id": "grace-76350",
@@ -3639,7 +4746,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2849,
+    "y": 2897
+   }
   },
   {
    "id": "grace-76351",
@@ -3653,7 +4765,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2740,
+    "y": 2814
+   }
   },
   {
    "id": "grace-76352",
@@ -3667,7 +4784,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2306,
+    "y": 2653
+   }
   },
   {
    "id": "grace-76353",
@@ -3681,7 +4803,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2176,
+    "y": 2793
+   }
   },
   {
    "id": "grace-76354",
@@ -3695,7 +4822,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2510,
+    "y": 3127
+   }
   },
   {
    "id": "grace-76355",
@@ -3709,7 +4841,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2065,
+    "y": 2865
+   }
   },
   {
    "id": "grace-76356",
@@ -3723,7 +4860,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2299,
+    "y": 3209
+   }
   },
   {
    "id": "grace-76357",
@@ -3737,7 +4879,12 @@
    "flagType": "event-flag",
    "area": "Mt. Gelmir",
    "region": "Mt. Gelmir",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 2447,
+    "y": 3010
+   }
   },
   {
    "id": "grace-76400",
@@ -3751,7 +4898,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4669,
+    "y": 6255
+   }
   },
   {
    "id": "grace-76401",
@@ -3765,7 +4917,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4838,
+    "y": 6347
+   }
   },
   {
    "id": "grace-76402",
@@ -3779,7 +4936,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 4878,
+    "y": 6606
+   }
   },
   {
    "id": "grace-76403",
@@ -3793,7 +4955,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5116,
+    "y": 6304
+   }
   },
   {
    "id": "grace-76404",
@@ -3807,7 +4974,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5288,
+    "y": 7201
+   }
   },
   {
    "id": "grace-76405",
@@ -3821,7 +4993,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5159,
+    "y": 7017
+   }
   },
   {
    "id": "grace-76406",
@@ -3835,7 +5012,12 @@
    "flagType": "event-flag",
    "area": "Swamp of Aeonia",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5255,
+    "y": 6826
+   }
   },
   {
    "id": "grace-76407",
@@ -3849,7 +5031,12 @@
    "flagType": "event-flag",
    "area": "Swamp of Aeonia",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5168,
+    "y": 6766
+   }
   },
   {
    "id": "grace-76409",
@@ -3863,7 +5050,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5186,
+    "y": 6530
+   }
   },
   {
    "id": "grace-76410",
@@ -3877,7 +5069,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5383,
+    "y": 6296
+   }
   },
   {
    "id": "grace-76411",
@@ -3891,7 +5088,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5511,
+    "y": 6987
+   }
   },
   {
    "id": "grace-76412",
@@ -3905,7 +5107,12 @@
    "flagType": "event-flag",
    "area": "Swamp of Aeonia",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5484,
+    "y": 6740
+   }
   },
   {
    "id": "grace-76413",
@@ -3919,7 +5126,12 @@
    "flagType": "event-flag",
    "area": "Swamp of Aeonia",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5471,
+    "y": 6674
+   }
   },
   {
    "id": "grace-76414",
@@ -3933,7 +5145,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5657,
+    "y": 6506
+   }
   },
   {
    "id": "grace-76415",
@@ -3947,7 +5164,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5613,
+    "y": 6458
+   }
   },
   {
    "id": "grace-76416",
@@ -3961,7 +5183,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5627,
+    "y": 6583
+   }
   },
   {
    "id": "grace-76417",
@@ -3975,7 +5202,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5685,
+    "y": 7372
+   }
   },
   {
    "id": "grace-76418",
@@ -3989,7 +5221,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5787,
+    "y": 6653
+   }
   },
   {
    "id": "grace-76419",
@@ -4003,7 +5240,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6110,
+    "y": 7294
+   }
   },
   {
    "id": "grace-76420",
@@ -4017,7 +5259,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6121,
+    "y": 7342
+   }
   },
   {
    "id": "grace-76422",
@@ -4031,7 +5278,12 @@
    "flagType": "event-flag",
    "area": "Caelid",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6250,
+    "y": 6817
+   }
   },
   {
    "id": "grace-76450",
@@ -4045,7 +5297,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5385,
+    "y": 6218
+   }
   },
   {
    "id": "grace-76451",
@@ -4059,7 +5316,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5186,
+    "y": 6090
+   }
   },
   {
    "id": "grace-76452",
@@ -4073,7 +5335,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5852,
+    "y": 6143
+   }
   },
   {
    "id": "grace-76453",
@@ -4087,7 +5354,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5948,
+    "y": 6408
+   }
   },
   {
    "id": "grace-76454",
@@ -4101,7 +5373,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5988,
+    "y": 5494
+   }
   },
   {
    "id": "grace-76455",
@@ -4115,7 +5392,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6340,
+    "y": 6033
+   }
   },
   {
    "id": "grace-76456",
@@ -4129,7 +5411,12 @@
    "flagType": "event-flag",
    "area": "Greyoll's Dragonbarrow",
    "region": "Caelid",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6179,
+    "y": 5733
+   }
   },
   {
    "id": "grace-76500",
@@ -4143,7 +5430,12 @@
    "flagType": "event-flag",
    "area": "Forbidden Lands",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5073,
+    "y": 3485
+   }
   },
   {
    "id": "grace-76501",
@@ -4157,7 +5449,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5609,
+    "y": 2834
+   }
   },
   {
    "id": "grace-76502",
@@ -4171,7 +5468,12 @@
    "flagType": "event-flag",
    "area": "Forbidden Lands",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5532,
+    "y": 3022
+   }
   },
   {
    "id": "grace-76503",
@@ -4185,7 +5487,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6062,
+    "y": 2218
+   }
   },
   {
    "id": "grace-76504",
@@ -4199,7 +5506,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6391,
+    "y": 1823
+   }
   },
   {
    "id": "grace-76505",
@@ -4213,7 +5525,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6789,
+    "y": 2355
+   }
   },
   {
    "id": "grace-76506",
@@ -4227,7 +5544,12 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6252,
+    "y": 2612
+   }
   },
   {
    "id": "grace-76507",
@@ -4241,7 +5563,12 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5988,
+    "y": 2997
+   }
   },
   {
    "id": "grace-76508",
@@ -4255,7 +5582,12 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6222,
+    "y": 2981
+   }
   },
   {
    "id": "grace-76509",
@@ -4269,7 +5601,12 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6469,
+    "y": 3177
+   }
   },
   {
    "id": "grace-76510",
@@ -4283,7 +5620,12 @@
    "flagType": "event-flag",
    "area": "Flame Peak",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6787,
+    "y": 2935
+   }
   },
   {
    "id": "grace-76520",
@@ -4297,7 +5639,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6346,
+    "y": 2282
+   }
   },
   {
    "id": "grace-76521",
@@ -4311,7 +5658,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6153,
+    "y": 1949
+   }
   },
   {
    "id": "grace-76522",
@@ -4325,7 +5677,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6020,
+    "y": 1829
+   }
   },
   {
    "id": "grace-76523",
@@ -4339,7 +5696,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6108,
+    "y": 1790
+   }
   },
   {
    "id": "grace-76524",
@@ -4353,7 +5715,12 @@
    "flagType": "event-flag",
    "area": "Mountaintops of the Giants",
    "region": "Mountaintops of the Giants",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 6131,
+    "y": 1709
+   }
   },
   {
    "id": "grace-76550",
@@ -4367,7 +5734,12 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5428,
+    "y": 2680
+   }
   },
   {
    "id": "grace-76551",
@@ -4381,7 +5753,12 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5431,
+    "y": 2320
+   }
   },
   {
    "id": "grace-76652",
@@ -4395,7 +5772,12 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5306,
+    "y": 1941
+   }
   },
   {
    "id": "grace-76653",
@@ -4409,7 +5791,12 @@
    "flagType": "event-flag",
    "area": "Consecrated Snowfield",
    "region": "Consecrated Snowfield",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "surface",
+    "x": 5068,
+    "y": 1673
+   }
   },
   {
    "id": "grace-72000",
@@ -4423,7 +5810,13 @@
    "flagType": "event-flag",
    "area": "Belurat, Tower Settlement",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2502,
+    "y": 6460,
+    "approx": true
+   }
   },
   {
    "id": "grace-72001",
@@ -4437,7 +5830,13 @@
    "flagType": "event-flag",
    "area": "Belurat, Tower Settlement",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2387,
+    "y": 6712,
+    "approx": true
+   }
   },
   {
    "id": "grace-72002",
@@ -4451,7 +5850,13 @@
    "flagType": "event-flag",
    "area": "Belurat, Tower Settlement",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2598,
+    "y": 6810,
+    "approx": true
+   }
   },
   {
    "id": "grace-72003",
@@ -4465,7 +5870,13 @@
    "flagType": "event-flag",
    "area": "Belurat, Tower Settlement",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2455,
+    "y": 6502,
+    "approx": true
+   }
   },
   {
    "id": "grace-72010",
@@ -4479,7 +5890,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2192,
+    "y": 6338,
+    "approx": true
+   }
   },
   {
    "id": "grace-72012",
@@ -4493,7 +5910,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2327,
+    "y": 5959,
+    "approx": true
+   }
   },
   {
    "id": "grace-72013",
@@ -4507,7 +5930,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2397,
+    "y": 6177,
+    "approx": true
+   }
   },
   {
    "id": "grace-72014",
@@ -4521,7 +5950,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 1986,
+    "y": 6205,
+    "approx": true
+   }
   },
   {
    "id": "grace-72015",
@@ -4535,7 +5970,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 1924,
+    "y": 6626,
+    "approx": true
+   }
   },
   {
    "id": "grace-72016",
@@ -4549,7 +5990,13 @@
    "flagType": "event-flag",
    "area": "Enir-Ilim",
    "region": "Enir-Ilim",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2258,
+    "y": 6367,
+    "approx": true
+   }
   },
   {
    "id": "grace-72101",
@@ -4563,7 +6010,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4852,
+    "y": 4758,
+    "approx": true
+   }
   },
   {
    "id": "grace-72102",
@@ -4577,7 +6030,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4811,
+    "y": 4827,
+    "approx": true
+   }
   },
   {
    "id": "grace-72106",
@@ -4591,7 +6050,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep, Church District",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5528,
+    "y": 4634,
+    "approx": true
+   }
   },
   {
    "id": "grace-72107",
@@ -4605,7 +6070,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep, Church District",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5310,
+    "y": 4775,
+    "approx": true
+   }
   },
   {
    "id": "grace-72108",
@@ -4619,7 +6090,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep, Church District",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5312,
+    "y": 4418,
+    "approx": true
+   }
   },
   {
    "id": "grace-72109",
@@ -4633,7 +6110,13 @@
    "flagType": "event-flag",
    "area": "Shadow Keep, Church District",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5460,
+    "y": 4178,
+    "approx": true
+   }
   },
   {
    "id": "grace-72110",
@@ -4647,7 +6130,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4886,
+    "y": 4292,
+    "approx": true
+   }
   },
   {
    "id": "grace-72111",
@@ -4661,7 +6150,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5085,
+    "y": 4497,
+    "approx": true
+   }
   },
   {
    "id": "grace-72112",
@@ -4675,7 +6170,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5044,
+    "y": 4474,
+    "approx": true
+   }
   },
   {
    "id": "grace-72113",
@@ -4689,7 +6190,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5064,
+    "y": 4401,
+    "approx": true
+   }
   },
   {
    "id": "grace-72114",
@@ -4703,7 +6210,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4899,
+    "y": 4371,
+    "approx": true
+   }
   },
   {
    "id": "grace-72116",
@@ -4717,7 +6230,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5166,
+    "y": 4512,
+    "approx": true
+   }
   },
   {
    "id": "grace-72117",
@@ -4731,7 +6250,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5149,
+    "y": 4534,
+    "approx": true
+   }
   },
   {
    "id": "grace-72120",
@@ -4745,7 +6270,13 @@
    "flagType": "event-flag",
    "area": "Specimen Storehouse",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4681,
+    "y": 4495,
+    "approx": true
+   }
   },
   {
    "id": "grace-72200",
@@ -4759,7 +6290,13 @@
    "flagType": "event-flag",
    "area": "Stone Coffin Fissure",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4886,
+    "y": 10983,
+    "approx": true
+   }
   },
   {
    "id": "grace-72201",
@@ -4773,7 +6310,13 @@
    "flagType": "event-flag",
    "area": "Stone Coffin Fissure",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4261,
+    "y": 10981,
+    "approx": true
+   }
   },
   {
    "id": "grace-72202",
@@ -4787,7 +6330,13 @@
    "flagType": "event-flag",
    "area": "Stone Coffin Fissure",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4591,
+    "y": 11129,
+    "approx": true
+   }
   },
   {
    "id": "grace-72203",
@@ -4801,7 +6350,13 @@
    "flagType": "event-flag",
    "area": "Stone Coffin Fissure",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4751,
+    "y": 10481,
+    "approx": true
+   }
   },
   {
    "id": "grace-72204",
@@ -4815,7 +6370,13 @@
    "flagType": "event-flag",
    "area": "Stone Coffin Fissure",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5190,
+    "y": 10626,
+    "approx": true
+   }
   },
   {
    "id": "grace-72500",
@@ -4829,7 +6390,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5997,
+    "y": 5398,
+    "approx": true
+   }
   },
   {
    "id": "grace-72800",
@@ -4843,7 +6410,13 @@
    "flagType": "event-flag",
    "area": "Midra's Manse",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5034,
+    "y": 8499,
+    "approx": true
+   }
   },
   {
    "id": "grace-72801",
@@ -4857,7 +6430,13 @@
    "flagType": "event-flag",
    "area": "Midra's Manse",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5077,
+    "y": 8388,
+    "approx": true
+   }
   },
   {
    "id": "grace-72802",
@@ -4871,7 +6450,13 @@
    "flagType": "event-flag",
    "area": "Midra's Manse",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5021,
+    "y": 8383,
+    "approx": true
+   }
   },
   {
    "id": "grace-72803",
@@ -4885,7 +6470,13 @@
    "flagType": "event-flag",
    "area": "Midra's Manse",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5012,
+    "y": 8448,
+    "approx": true
+   }
   },
   {
    "id": "grace-74000",
@@ -4899,7 +6490,14 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3784,
+    "y": 5443,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74001",
@@ -4913,7 +6511,14 @@
    "flagType": "event-flag",
    "area": "Rauh Base",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2262,
+    "y": 5092,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74002",
@@ -4927,7 +6532,14 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6117,
+    "y": 6678,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74100",
@@ -4941,7 +6553,14 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2817,
+    "y": 6596,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74101",
@@ -4955,7 +6574,14 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5601,
+    "y": 6973,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74102",
@@ -4969,7 +6595,14 @@
    "flagType": "event-flag",
    "area": "Charo's Hidden Grave",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3662,
+    "y": 8572,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74200",
@@ -4983,7 +6616,14 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4306,
+    "y": 7311,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74202",
@@ -4997,7 +6637,14 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4689,
+    "y": 6584,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74203",
@@ -5011,7 +6658,14 @@
    "flagType": "event-flag",
    "area": "Rauh Base",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4490,
+    "y": 4394,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74300",
@@ -5025,7 +6679,14 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3315,
+    "y": 6068,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74301",
@@ -5039,7 +6700,14 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4351,
+    "y": 7987,
+    "approx": true,
+    "from": "dungeon-entrance"
+   }
   },
   {
    "id": "grace-74351",
@@ -5053,7 +6721,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4691,
+    "y": 8208,
+    "approx": true
+   }
   },
   {
    "id": "grace-76800",
@@ -5067,7 +6741,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3624,
+    "y": 8458,
+    "approx": true
+   }
   },
   {
    "id": "grace-76801",
@@ -5081,7 +6761,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3880,
+    "y": 7865,
+    "approx": true
+   }
   },
   {
    "id": "grace-76802",
@@ -5095,7 +6781,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3435,
+    "y": 7301,
+    "approx": true
+   }
   },
   {
    "id": "grace-76803",
@@ -5109,7 +6801,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2701,
+    "y": 7249,
+    "approx": true
+   }
   },
   {
    "id": "grace-76804",
@@ -5123,7 +6821,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2898,
+    "y": 7889,
+    "approx": true
+   }
   },
   {
    "id": "grace-76805",
@@ -5137,7 +6841,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3360,
+    "y": 6614,
+    "approx": true
+   }
   },
   {
    "id": "grace-76810",
@@ -5151,7 +6861,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4631,
+    "y": 7104,
+    "approx": true
+   }
   },
   {
    "id": "grace-76811",
@@ -5165,7 +6881,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4443,
+    "y": 7313,
+    "approx": true
+   }
   },
   {
    "id": "grace-76812",
@@ -5179,7 +6901,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4088,
+    "y": 7031,
+    "approx": true
+   }
   },
   {
    "id": "grace-76813",
@@ -5193,7 +6921,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3947,
+    "y": 6502,
+    "approx": true
+   }
   },
   {
    "id": "grace-76821",
@@ -5207,7 +6941,13 @@
    "flagType": "event-flag",
    "area": "Castle Ensis",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4186,
+    "y": 6203,
+    "approx": true
+   }
   },
   {
    "id": "grace-76822",
@@ -5221,7 +6961,13 @@
    "flagType": "event-flag",
    "area": "Castle Ensis",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4514,
+    "y": 6370,
+    "approx": true
+   }
   },
   {
    "id": "grace-76823",
@@ -5235,7 +6981,13 @@
    "flagType": "event-flag",
    "area": "Castle Ensis",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4456,
+    "y": 6273,
+    "approx": true
+   }
   },
   {
    "id": "grace-76830",
@@ -5249,7 +7001,13 @@
    "flagType": "event-flag",
    "area": "Gravesite Plain",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4139,
+    "y": 7979,
+    "approx": true
+   }
   },
   {
    "id": "grace-76831",
@@ -5263,7 +7021,13 @@
    "flagType": "event-flag",
    "area": "Cerulean Coast",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4373,
+    "y": 9252,
+    "approx": true
+   }
   },
   {
    "id": "grace-76832",
@@ -5277,7 +7041,13 @@
    "flagType": "event-flag",
    "area": "Cerulean Coast",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3377,
+    "y": 9334,
+    "approx": true
+   }
   },
   {
    "id": "grace-76833",
@@ -5291,7 +7061,13 @@
    "flagType": "event-flag",
    "area": "Cerulean Coast",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4054,
+    "y": 11039,
+    "approx": true
+   }
   },
   {
    "id": "grace-76834",
@@ -5305,7 +7081,13 @@
    "flagType": "event-flag",
    "area": "Cerulean Coast",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5665,
+    "y": 9554,
+    "approx": true
+   }
   },
   {
    "id": "grace-76835",
@@ -5319,7 +7101,13 @@
    "flagType": "event-flag",
    "area": "Cerulean Coast",
    "region": "Cerulean Coast",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4612,
+    "y": 10339,
+    "approx": true
+   }
   },
   {
    "id": "grace-76840",
@@ -5333,7 +7121,13 @@
    "flagType": "event-flag",
    "area": "Foot of the Jagged Peak",
    "region": "Jagged Peak",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5299,
+    "y": 9342,
+    "approx": true
+   }
   },
   {
    "id": "grace-76841",
@@ -5347,7 +7141,13 @@
    "flagType": "event-flag",
    "area": "Charo's Hidden Grave",
    "region": "Gravesite Plain",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4447,
+    "y": 9169,
+    "approx": true
+   }
   },
   {
    "id": "grace-76850",
@@ -5361,7 +7161,13 @@
    "flagType": "event-flag",
    "area": "Foot of the Jagged Peak",
    "region": "Jagged Peak",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6395,
+    "y": 8452,
+    "approx": true
+   }
   },
   {
    "id": "grace-76851",
@@ -5375,7 +7181,13 @@
    "flagType": "event-flag",
    "area": "Jagged Peak",
    "region": "Jagged Peak",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 7801,
+    "y": 8490,
+    "approx": true
+   }
   },
   {
    "id": "grace-76852",
@@ -5389,7 +7201,13 @@
    "flagType": "event-flag",
    "area": "Jagged Peak",
    "region": "Jagged Peak",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 7948,
+    "y": 8858,
+    "approx": true
+   }
   },
   {
    "id": "grace-76853",
@@ -5403,7 +7221,13 @@
    "flagType": "event-flag",
    "area": "Jagged Peak",
    "region": "Jagged Peak",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 8156,
+    "y": 9158,
+    "approx": true
+   }
   },
   {
    "id": "grace-76860",
@@ -5417,7 +7241,13 @@
    "flagType": "event-flag",
    "area": "Abyssal Woods",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5939,
+    "y": 7371,
+    "approx": true
+   }
   },
   {
    "id": "grace-76861",
@@ -5431,7 +7261,13 @@
    "flagType": "event-flag",
    "area": "Abyssal Woods",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4871,
+    "y": 7138,
+    "approx": true
+   }
   },
   {
    "id": "grace-76862",
@@ -5445,7 +7281,13 @@
    "flagType": "event-flag",
    "area": "Abyssal Woods",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6624,
+    "y": 6800,
+    "approx": true
+   }
   },
   {
    "id": "grace-76863",
@@ -5459,7 +7301,13 @@
    "flagType": "event-flag",
    "area": "Abyssal Woods",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6423,
+    "y": 7380,
+    "approx": true
+   }
   },
   {
    "id": "grace-76864",
@@ -5473,7 +7321,13 @@
    "flagType": "event-flag",
    "area": "Abyssal Woods",
    "region": "Abyssal Woods",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 7058,
+    "y": 8086,
+    "approx": true
+   }
   },
   {
    "id": "grace-76900",
@@ -5487,7 +7341,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4539,
+    "y": 6057,
+    "approx": true
+   }
   },
   {
    "id": "grace-76902",
@@ -5501,7 +7361,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4995,
+    "y": 6089,
+    "approx": true
+   }
   },
   {
    "id": "grace-76903",
@@ -5515,7 +7381,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5387,
+    "y": 6376,
+    "approx": true
+   }
   },
   {
    "id": "grace-76904",
@@ -5529,7 +7401,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6181,
+    "y": 6194,
+    "approx": true
+   }
   },
   {
    "id": "grace-76905",
@@ -5543,7 +7421,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6266,
+    "y": 5000,
+    "approx": true
+   }
   },
   {
    "id": "grace-76906",
@@ -5557,7 +7441,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6027,
+    "y": 5790,
+    "approx": true
+   }
   },
   {
    "id": "grace-76907",
@@ -5571,7 +7461,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4039,
+    "y": 5937,
+    "approx": true
+   }
   },
   {
    "id": "grace-76908",
@@ -5585,7 +7481,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5085,
+    "y": 6909,
+    "approx": true
+   }
   },
   {
    "id": "grace-76909",
@@ -5599,7 +7501,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5226,
+    "y": 7016,
+    "approx": true
+   }
   },
   {
    "id": "grace-76910",
@@ -5613,7 +7521,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5301,
+    "y": 7155,
+    "approx": true
+   }
   },
   {
    "id": "grace-76911",
@@ -5627,7 +7541,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5635,
+    "y": 7044,
+    "approx": true
+   }
   },
   {
    "id": "grace-76912",
@@ -5641,7 +7561,13 @@
    "flagType": "event-flag",
    "area": "Rauh Base",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 4375,
+    "y": 4932,
+    "approx": true
+   }
   },
   {
    "id": "grace-76913",
@@ -5655,7 +7581,13 @@
    "flagType": "event-flag",
    "area": "Rauh Base",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3108,
+    "y": 5541,
+    "approx": true
+   }
   },
   {
    "id": "grace-76914",
@@ -5669,7 +7601,13 @@
    "flagType": "event-flag",
    "area": "Rauh Base",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2922,
+    "y": 4728,
+    "approx": true
+   }
   },
   {
    "id": "grace-76916",
@@ -5683,7 +7621,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5246,
+    "y": 4942,
+    "approx": true
+   }
   },
   {
    "id": "grace-76917",
@@ -5697,7 +7641,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5543,
+    "y": 5565,
+    "approx": true
+   }
   },
   {
    "id": "grace-76918",
@@ -5711,7 +7661,13 @@
    "flagType": "event-flag",
    "area": "Scadu Altus",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5798,
+    "y": 6333,
+    "approx": true
+   }
   },
   {
    "id": "grace-76930",
@@ -5725,7 +7681,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5166,
+    "y": 4069,
+    "approx": true
+   }
   },
   {
    "id": "grace-76931",
@@ -5739,7 +7701,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5214,
+    "y": 4294,
+    "approx": true
+   }
   },
   {
    "id": "grace-76935",
@@ -5753,7 +7721,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5393,
+    "y": 4347,
+    "approx": true
+   }
   },
   {
    "id": "grace-76936",
@@ -5767,7 +7741,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6600,
+    "y": 4189,
+    "approx": true
+   }
   },
   {
    "id": "grace-76937",
@@ -5781,7 +7761,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 6048,
+    "y": 4219,
+    "approx": true
+   }
   },
   {
    "id": "grace-76940",
@@ -5795,7 +7781,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3786,
+    "y": 4634,
+    "approx": true
+   }
   },
   {
    "id": "grace-76941",
@@ -5809,7 +7801,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 3285,
+    "y": 4932,
+    "approx": true
+   }
   },
   {
    "id": "grace-76942",
@@ -5823,7 +7821,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2909,
+    "y": 5625,
+    "approx": true
+   }
   },
   {
    "id": "grace-76943",
@@ -5837,7 +7841,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2284,
+    "y": 5390,
+    "approx": true
+   }
   },
   {
    "id": "grace-76944",
@@ -5851,7 +7861,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2631,
+    "y": 5749,
+    "approx": true
+   }
   },
   {
    "id": "grace-76945",
@@ -5865,7 +7881,13 @@
    "flagType": "event-flag",
    "area": "Ancient Ruins of Rauh",
    "region": "Rauh Base",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 2299,
+    "y": 5492,
+    "approx": true
+   }
   },
   {
    "id": "grace-76960",
@@ -5879,7 +7901,13 @@
    "flagType": "event-flag",
    "area": "Scaduview",
    "region": "Scadu Altus",
-   "verifiedName": "game-text-by-name"
+   "verifiedName": "game-text-by-name",
+   "map": {
+    "layer": "dlc",
+    "x": 5569,
+    "y": 3949,
+    "approx": true
+   }
   }
  ]
 }

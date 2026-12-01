@@ -1,0 +1,89 @@
+{
+ "generated": "2026-12-01T14:08:52Z",
+ "placed": 407,
+ "removed": [
+  {
+   "id": "grace-71190",
+   "name": "Table of Lost Grace",
+   "region": "Roundtable Hold",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-71801",
+   "name": "Stranded Graveyard",
+   "region": "Limgrave",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73010",
+   "name": "Auriza Hero's Grave",
+   "region": "Altus Plateau",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73013",
+   "name": "Auriza Side Tomb",
+   "region": "Altus Plateau",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73016",
+   "name": "War-Dead Catacombs",
+   "region": "Caelid",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73120",
+   "name": "Abandoned Cave",
+   "region": "Caelid",
+   "reason": "ambiguous name"
+  },
+  {
+   "id": "grace-73122",
+   "name": "Spiritcaller's Cave",
+   "region": "Mountaintops of the Giants",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73431",
+   "name": "Sealed Tunnel",
+   "region": "Altus Plateau",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73503",
+   "name": "Leyndell Catacombs",
+   "region": "Leyndell",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-73900",
+   "name": "Magma Wyrm",
+   "region": "Liurnia of the Lakes",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-76110",
+   "name": "Church of Dragon Communion",
+   "region": "Limgrave",
+   "reason": "no position in source"
+  },
+  {
+   "id": "grace-76211",
+   "name": "Sorcerer's Isle",
+   "region": "Liurnia of the Lakes",
+   "reason": "position outside map image"
+  }
+ ],
+ "surfaceFit": {
+  "anchors": 38,
+  "medianErrorPx": 10.8,
+  "maxErrorPx": 35.5
+ },
+ "dlcFit": {
+  "scale": 2.14,
+  "tx": -160.0,
+  "ty": -870.0,
+  "anchorErrorPx": 468
+ }
+}

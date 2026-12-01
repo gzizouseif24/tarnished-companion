@@ -108,6 +108,29 @@ aside nav a.active { color: var(--gold2); background: #221f15; }
 .segmented button { border: 0; background: transparent; color: var(--muted); padding: 8px 14px; border-radius: 4px; white-space: nowrap; }
 .segmented button.active { background: #2e2a1c; color: var(--gold2); }
 
+/* ---------- grace map ---------- */
+.map-bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+.map-bar .segmented { margin: 0; }
+.map-bar .progress { flex: 1 1 200px; }
+.segmented.compact { margin: 0; flex: none; }
+.segmented.compact button { padding: 7px 14px; }
+.map-wrap { position: relative; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.leaflet-host { height: min(72vh, 760px); background: #1b1d1a; }
+.leaflet-container { font: inherit; }
+.leaflet-bar a { background: var(--panel2); color: var(--text); border-color: #3a382f; }
+.leaflet-bar a:hover { background: #24251e; }
+.leaflet-tooltip { background: #151611; color: var(--text); border: 1px solid #4d4630; box-shadow: none; font-size: 13px; }
+.leaflet-tooltip-top::before { border-top-color: #4d4630; }
+.map-sheet { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 500; background: #151611f2; border: 1px solid #5a4f33; border-radius: 8px; padding: 12px 44px 12px 14px; display: grid; gap: 8px; max-width: 520px; }
+.sheet-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sheet-row span { display: grid; gap: 2px; }
+.sheet-row small { color: var(--faint); font-size: 13px; }
+.sheet-row button { padding: 8px 14px; flex: none; }
+.sheet-close { position: absolute; top: 8px; right: 8px; background: transparent; border: 0; color: var(--faint); width: 32px; height: 32px; display: grid; place-items: center; }
+.sheet-close svg { width: 18px; }
+.map-missing pre { background: #0f100d; border: 1px solid var(--line); padding: 10px 14px; border-radius: var(--radius); color: var(--gold2); }
+.map-missing code { color: var(--gold2); }
+
 /* ---------- collapsible sections ---------- */
 .section { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); margin-bottom: 8px; overflow: hidden; }
 .section-head { width: 100%; display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: transparent; border: 0; text-align: left; position: relative; }
@@ -139,6 +162,12 @@ aside nav a.active { color: var(--gold2); background: #221f15; }
 .row-detail p { margin: 0 0 4px; line-height: 1.5; }
 .row-detail a { color: var(--gold2); display: inline-flex; gap: 4px; align-items: center; }
 .row-detail svg, .link-row svg { width: 14px; }
+.row.has-hint { grid-template-columns: auto 1fr auto; }
+.hint-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid #3a382f; background: transparent; color: var(--faint); display: grid; place-items: center; }
+.hint-btn svg { width: 17px; }
+.hint-btn:hover, .hint-btn.on { color: var(--gold2); border-color: #6a5c38; background: #221f15; }
+.hint-detail { grid-column: 1 / -1; padding: 2px 6px 10px 46px; }
+.hint-detail .link-btn { padding: 2px 0 6px; }
 .link-row { grid-template-columns: 1fr auto; text-decoration: none; padding-left: 14px; color: var(--faint); }
 .more-row { display: flex; gap: 8px; justify-content: center; margin: 12px 0; grid-column: 1 / -1; }
 .more-row button { background: var(--panel2); border: 1px solid #3b3930; color: var(--gold2); padding: 9px 14px; border-radius: var(--radius); }
@@ -234,6 +263,7 @@ details.card summary small { color: var(--faint); }
   .stats { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
+  .leaflet-host { height: 64vh; }
   .account-name, .search-btn kbd { display: none; }
   .main main { padding: 20px 14px 64px; }
   .filterbar > select { flex: 1 1 auto; }

@@ -23,18 +23,20 @@ The app has six pages in the main navigation: Overview, Bosses, Quests, Places, 
 - **Overview:** the next objective (rule-based, with its reason shown), four totals, one progress line per region, and the quests you are following.
 - **Bosses:** compact rows grouped into collapsible regions, with your most active region opened first. Tap the circle to mark a boss defeated, use the dropdown for other statuses, and tap the name for drops, runes and the wiki link. Search and region are always visible. Status, type and site sit behind a Filters button that shows how many filters are on.
 - **Quests:** collapsed cards sorted by status. Expanding a card shows its status and steps; spoilers default to "next step only". Ticking a step never overrides a failed, skipped or blocked status.
-- **Places:** Sites of Grace (with mark-all per region), dungeons (with linked boss progress) and the NPC index.
+- **Places:** Sites of Grace on a zoomable world map with three layers (Lands Between, Underground, Realm of Shadow). Tap a marker to mark it found; search flies to a grace or area; graces at the same spot share a marker. A List view (with mark-all per region) remains. Dungeons show linked boss progress, plus the NPC index. Only graces with a known map position are shown (407 of 419).
+- **Hints:** key items and legendary items have a lightbulb. One tap shows the area, a second shows exactly where (from the wiki). Items can be filtered to "With hints".
 - **Items:** one category picker covers the 12 item categories plus the 11 collectible types, with type or armor-set and acquired/missing filters. Collectibles are listed per pickup location, by region.
 - **Achievements:** boss and item achievements tick themselves from your progress; the rest are ticked manually.
 - **Settings:** one app-wide switch hides all Shadow of the Erdtree content, plus quest spoilers, backup export and restore, and a collapsed "About the data" coverage table.
 - **Search:** global search (Ctrl K) over about 3,100 records, respecting the DLC setting.
 - **Old links:** URLs from earlier versions (`/collections`, `/collectibles`, `/world`) redirect.
 - **Persistence:** versioned (v2), with migration of v1 saves and validated backup import.
-- **Tests:** 15 unit tests, plus a browser run of every page and its main interactions at desktop and 375px widths.
+- **Tests:** 17 unit tests, plus a browser run of every page and its main interactions at desktop and 375px widths.
 
 ## Not yet implemented
 
-- Map: no openly licensed source with verified coordinates was found, so there is no map page.
+- Map markers for bosses, dungeons and collectibles (only graces are on the map).
+- Exact positions for Realm of Shadow graces (currently approximate).
 - Per-item acquisition locations.
 - Merchant inventories.
 - Upgrade-material calculator.

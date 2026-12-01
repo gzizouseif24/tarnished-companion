@@ -2,7 +2,7 @@
  "meta": {
   "dataset": "bosses",
   "version": 1,
-  "generated": "2026-12-01T13:15:29Z",
+  "generated": "2026-12-01T14:08:51Z",
   "identity": "One record per boss encounter. Primary key is the game's boss-defeat event flag where one exists.",
   "sources": {
    "tga": "https://github.com/The-Grand-Archives/Elden-Ring-CT-TGA.git@393c439e72",

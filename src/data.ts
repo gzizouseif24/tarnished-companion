@@ -2,7 +2,7 @@
  * Reference data. Every record comes from the generated datasets in ./data/generated,
  * produced by the pipeline in /pipeline (see DATA_SOURCES.md and DATA_COVERAGE.md). Nothing here is hand-entered.
  */
-import type { Achievement, Boss, Collectible, Dungeon, Grace, Item, Npc, Quest } from './types';
+import type { Achievement, Boss, Collectible, Dungeon, Grace, Item, MapLayer, Npc, Quest } from './types';
 import bossesJson from './data/generated/bosses.json';
 import questsJson from './data/generated/quests.json';
 import weaponsJson from './data/generated/weapons.json';
@@ -23,6 +23,8 @@ import npcsJson from './data/generated/npcs.json';
 import collectiblesJson from './data/generated/collectibles.json';
 import achievementsJson from './data/generated/achievements.json';
 import coverageJson from './data/generated/coverage.json';
+import mapJson from './data/generated/map.json';
+import hintsJson from './data/generated/hints.json';
 
 type Dataset<T> = { meta: Record<string, unknown>; records: T[] };
 const recs = <T,>(d: unknown) => (d as Dataset<T>).records;
@@ -30,10 +32,16 @@ const recs = <T,>(d: unknown) => (d as Dataset<T>).records;
 export const bosses = recs<Boss>(bossesJson);
 export const quests = recs<Quest>(questsJson);
 export const graces = recs<Grace>(gracesJson);
+/** World-map layers. Tiles are generated locally by `npm run maps` into public/maps (not committed). */
+export const mapLayers = (mapJson as unknown as { layers: Record<MapLayer, { label: string; width: number; height: number; approximate: boolean }> }).layers;
 export const dungeons = recs<Dungeon>(dungeonsJson);
 export const npcs = recs<Npc>(npcsJson);
 export const collectibles = recs<Collectible>(collectiblesJson);
 export const achievements = recs<Achievement>(achievementsJson);
+
+/** Two-step acquisition hints for key and legendary items, keyed by item id (wiki 'Acquisition' sections, CC BY-SA). */
+export type Hint = { area: string | null; text: string; group: string; wiki: string };
+export const hints = (hintsJson as unknown as { hints: Record<string, Hint> }).hints;
 
 /** Collection tabs, in display order. Each maps to one generated dataset. */
 export const itemCategories: { key: string; label: string; items: Item[] }[] = [

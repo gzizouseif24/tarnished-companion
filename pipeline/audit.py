@@ -25,6 +25,13 @@ def game_gaps(dataset, kind, id_ok):
         gaps["in game text, not imported (cut or unconfirmed)"].append(n)
     return {k: sorted(set(v)) for k, v in gaps.items()}
 
+def graces_note():
+    m = json.loads((REPORTS / "map.json").read_text())
+    return (f"Every grace shown has a map position ({m['placed']} placed). {len(m['removed'])} graces with no known position were removed: "
+            + ", ".join(u["name"] for u in m["removed"]) + f". Lands Between and Underground positions are fitted to the wiki map with a median error of "
+            f"{m['surfaceFit']['medianErrorPx']} px over {m['surfaceFit']['anchors']} anchors; Realm of Shadow positions are approximate "
+            f"(mean anchor distance {m['dlcFit']['anchorErrorPx']} px on a 9,472 px map).")
+
 def main():
     rows, checks = [], []
     def row(**kw): rows.append(kw)
@@ -71,13 +78,15 @@ def main():
         ours_ids = {r["gameId"] for r in recs}; ours_names = {nk(r["name"]) for r in recs}
         import difflib
         def known(n): return nk(n) in ours_names or difflib.get_close_matches(nk(n), list(ours_names), n=1, cutoff=0.85)
+        if ds == "graces":  # graces removed for lack of a map position still count as known (by flag id)
+            ours_ids |= {int(u["id"].split("-")[1]) for u in json.loads((REPORTS / "map.json").read_text())["removed"]}
         tga_missing = [n for f, n in t.items() if f not in ours_ids and not known(n) and n not in ("Crafting Unlocked",)]
         checks.append((lab, f"Matches TGA flag table ({len(t)} entries)", not tga_missing, tga_missing))
-        exp = f"TGA flag table: {len(t)}" + (f"; Fandom states {stated[0]} base + {stated[1]} DLC" if stated else "")
+        exp = f"TGA flag table: {len(t)}" + (f"; Fandom states {stated[0]} base + {stated[1]} DLC" if stated else "") + (f" (all {len(t)} present before map filtering)" if ds == "graces" else "")
         row(cat=lab, expected=exp, actual=len(recs), base=split(recs)[0], dlc=split(recs)[1], missing=", ".join(tga_missing) or "None",
             sources="CyberGiant7 (MIT); cross-checked against TGA flags (audit only)" + ("; Fandom" if stated else ""),
-            limits={"graces": "Grouped by sub-area and region. No map coordinates.", "bell_bearings": "Fandom's base count (51) differs by one from the game flag tables (52)."}.get(ds, ""),
-            status="Complete (flag-verified)" if not tga_missing else "Partial")
+            limits={"graces": graces_note(), "bell_bearings": "Fandom's base count (51) differs by one from the game flag tables (52)."}.get(ds, ""),
+            status=("Complete (flag-verified)" if ds != "graces" else f"On map: {len(recs)} of {len(t)}") if not tga_missing else "Partial")
     # ---------- key items ----------
     k = load("key_items"); kr = json.loads((REPORTS / "items.json").read_text())
     row(cat="Key items", expected="No complete independent count available; Fandom 'Key Items' list used", actual=len(k), base=split(k)[0], dlc=split(k)[1],

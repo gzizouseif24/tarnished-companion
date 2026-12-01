@@ -1,6 +1,6 @@
 # Dataset coverage
 
-Generated 2026-12-01T13:15:31Z by `pipeline/audit.py`. Do not edit by hand: run `python3 pipeline/run.py`.
+Generated 2026-12-01T14:08:54Z by `pipeline/audit.py`. Do not edit by hand: run `python3 pipeline/run.py`.
 
 **Status vocabulary**
 
@@ -19,7 +19,7 @@ Generated 2026-12-01T13:15:31Z by `pipeline/audit.py`. Do not edit by hand: run 
 | Spirit Ashes | Complete (ID-verified) | 84 | 64 | 20 | Every obtainable spirit ashes ID named in the in-game text |
 | Crystal Tears | Complete (ID-verified) | 40 | 32 | 8 | Every obtainable crystal tears ID named in the in-game text |
 | Gestures | Complete vs source; 2 unconfirmed | 53 | 48 | 5 | Every obtainable gestures ID named in the in-game text |
-| Sites of Grace | Complete (flag-verified) | 419 | 314 | 105 | TGA flag table: 419 |
+| Sites of Grace | On map: 407 of 419 | 407 | 302 | 105 | TGA flag table: 419 (all 419 present before map filtering) |
 | Cookbooks | Complete (flag-verified) | 104 | 59 | 45 | TGA flag table: 105; Fandom states 59 base + 45 DLC |
 | Bell Bearings | Complete (flag-verified) | 62 | 52 | 10 | TGA flag table: 62; Fandom states 51 base + 10 DLC |
 | Whetblades | Complete (flag-verified) | 6 | 6 | 0 | TGA flag table: 6 |
@@ -90,7 +90,7 @@ Generated 2026-12-01T13:15:31Z by `pipeline/audit.py`. Do not edit by hand: run 
 
 - **Missing / excluded:** None
 - **Sources:** CyberGiant7 (MIT); cross-checked against TGA flags (audit only)
-- **Known limitations:** Grouped by sub-area and region. No map coordinates.
+- **Known limitations:** Every grace shown has a map position (407 placed). 12 graces with no known position were removed: Table of Lost Grace, Stranded Graveyard, Auriza Hero's Grave, Auriza Side Tomb, War-Dead Catacombs, Abandoned Cave, Spiritcaller's Cave, Sealed Tunnel, Leyndell Catacombs, Magma Wyrm, Church of Dragon Communion, Sorcerer's Isle. Lands Between and Underground positions are fitted to the wiki map with a median error of 10.8 px over 38 anchors; Realm of Shadow positions are approximate (mean anchor distance 468 px on a 9,472 px map).
 
 ### Cookbooks
 

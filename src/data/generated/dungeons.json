@@ -1,7 +1,7 @@
 {
  "meta": {
   "dataset": "dungeons",
-  "generated": "2026-12-01T13:15:31Z",
+  "generated": "2026-12-01T14:08:54Z",
   "sources": {
    "game": "In-game place-name table (map IDs m10–m43, evergaol names)",
    "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — dungeon categories"
@@ -20,7 +20,7 @@
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-30130800"
    ],
@@ -126,7 +126,7 @@
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-30100800"
    ],
@@ -198,7 +198,7 @@
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "wiki-infobox",
    "bosses": [],
    "map": "m34_12",
    "wiki": "https://eldenring.fandom.com/wiki/Sealed_Tunnel"
@@ -244,13 +244,13 @@
    "name": "War-Dead Catacombs",
    "type": "Catacombs",
    "region": "Caelid",
-   "area": "Caelid",
+   "area": "Redmane Castle",
    "dlc": false,
    "sources": [
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-30160800"
    ],
@@ -262,13 +262,13 @@
    "name": "Abandoned Cave",
    "type": "Cave",
    "region": "Caelid",
-   "area": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
    "dlc": false,
    "sources": [
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-31200800"
    ],
@@ -493,12 +493,12 @@
    "name": "Leyndell Catacombs",
    "type": "Catacombs",
    "region": "Leyndell",
-   "area": "Subterranean Shunning-Grounds",
+   "area": "Leyndell, Royal Capital",
    "dlc": false,
    "sources": [
     "fandom-category"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "wiki-infobox",
    "bosses": [],
    "wiki": "https://eldenring.fandom.com/wiki/Leyndell_Catacombs"
   },
@@ -808,13 +808,13 @@
    "name": "Stranded Graveyard",
    "type": "Legacy dungeon",
    "region": "Limgrave",
-   "area": "Stranded Graveyard",
+   "area": "Limgrave",
    "dlc": false,
    "sources": [
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-18000850"
    ],
@@ -1178,7 +1178,7 @@
     "fandom-category",
     "game-place-name"
    ],
-   "regionFrom": "site-of-grace",
+   "regionFrom": "boss-location",
    "bosses": [
     "boss-31220800"
    ],

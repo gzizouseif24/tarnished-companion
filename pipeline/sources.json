@@ -5,7 +5,9 @@
       "commit": "be4060d21f4d88bb437bedf76c2a1b06a62590ac",
       "license": "MIT (c) 2022 Leonardo Dessì",
       "redistribute": true,
-      "paths": ["assets/json"],
+      "paths": [
+        "assets/json"
+      ],
       "use": "Game item/flag IDs for weapons, armor, talismans, ashes of war, spirit ashes, spells, gestures, cookbooks, graces, bell bearings, whetblades, crystal tears, tools, boss-defeat flags"
     },
     "gobluebro": {
@@ -13,7 +15,9 @@
       "commit": "4682d46f1edb2f54942af7b9f94efa8bade5ef00",
       "license": "MIT (c) 2022 Griffin Strayer",
       "redistribute": true,
-      "paths": ["data/lists"],
+      "paths": [
+        "data/lists"
+      ],
       "use": "Achievements, quest steps, cross-check lists"
     },
     "paramdex": {
@@ -21,7 +25,9 @@
       "commit": "ff7245e524329bc3eab00036723d2bd53384cedf",
       "license": "No license file. Community-assigned param row names.",
       "redistribute": false,
-      "paths": ["ER/Names"],
+      "paths": [
+        "ER/Names"
+      ],
       "use": "Audit only: GameAreaParam boss-arena row IDs (game's own boss registry)"
     },
     "tga": {
@@ -29,7 +35,9 @@
       "commit": "393c439e72ad48128efdc5e30fc3feb4bfbd210f",
       "license": "No license file.",
       "redistribute": false,
-      "paths": ["CheatTable/CheatEntries/Open - The Grand Archives - Elden Ring/Event Flags/Event Flag Manager"],
+      "paths": [
+        "CheatTable/CheatEntries/Open - The Grand Archives - Elden Ring/Event Flags/Event Flag Manager"
+      ],
       "use": "Audit only: boss-defeat flag registry by region"
     },
     "carian": {
@@ -37,7 +45,9 @@
       "commit": "e834a997df93d42726b7ad97d9deaa36b6a3f533",
       "license": "Game text dump (FromSoftware). No license file.",
       "redistribute": false,
-      "paths": ["GameText/GR/data/INTERROOT_win64/msg/engUS"],
+      "paths": [
+        "GameText/GR/data/INTERROOT_win64/msg/engUS"
+      ],
       "use": "Audit only: verify base-game item names against in-game text"
     },
     "impalers": {
@@ -45,8 +55,20 @@
       "commit": "23fdb0e125ed27266b1fd82446c17d687ffcd15a",
       "license": "Game text dump (FromSoftware). No license file.",
       "redistribute": false,
-      "paths": ["GameText/GR/data/INTERROOT_win64/msg/engUS"],
+      "paths": [
+        "GameText/GR/data/INTERROOT_win64/msg/engUS"
+      ],
       "use": "Audit only: verify DLC item names against in-game text"
+    },
+    "createddy": {
+      "url": "https://github.com/CreateDDy/EldenRing_MapInteractive.git",
+      "commit": "d91f0369e688baf8a2b92ed6c68b7c9b0f234192",
+      "license": "MIT",
+      "redistribute": true,
+      "paths": [
+        "DATA"
+      ],
+      "use": "Site of Grace and dungeon map positions (pixel coordinates on the official world-map images)"
     }
   },
   "fandom": {
@@ -54,5 +76,39 @@
     "license": "CC BY-SA 3.0 (https://www.fandom.com/licensing)",
     "redistribute": true,
     "attribution": "Elden Ring Wiki on Fandom contributors"
+  },
+  "maps": {
+    "note": "Map images are FromSoftware artwork hosted on the Elden Ring Wiki. They are downloaded for local personal use by pipeline/fetch_maps.py and are never committed (public/maps/ is git-ignored).",
+    "layers": {
+      "surface": {
+        "label": "Lands Between",
+        "file": "File:ER Lands Between Map.jpg"
+      },
+      "underground": {
+        "label": "Underground",
+        "file": "File:ER Great Underground Rivers Map.jpg"
+      },
+      "dlc": {
+        "label": "Realm of Shadow",
+        "file": "File:ER SotE Full Map v.1.10.jpg"
+      }
+    },
+    "anchors": "Map:Lands Between",
+    "calibration": {
+      "surface": {
+        "method": "affine least-squares fit to the Site of Grace markers on the wiki's 'Map:Lands Between' (computed in build_map.py)"
+      },
+      "underground": {
+        "method": "same frame as surface (identical image dimensions; verified visually)"
+      },
+      "dlc": {
+        "method": "similarity fit: largest scale placing all 94 DLC graces on land in the map image, tie-broken by distance to wiki Furnace Golem markers next to named graces (pipeline/calibrate_dlc.py)",
+        "approximate": true,
+        "scale": 2.14,
+        "tx": -160.0,
+        "ty": -870.0,
+        "anchorErrorPx": 468
+      }
+    }
   }
 }

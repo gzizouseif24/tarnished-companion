@@ -16,6 +16,16 @@ The installed PWA works offline after its first successful load. Use the browser
 
 Progress is stored in local browser storage. Use **Data & Settings → Export backup** regularly, especially before clearing browser data or changing browsers.
 
+## World map (one-time setup)
+
+The Sites of Grace map uses the official world-map images from the Elden Ring Wiki. They are FromSoftware artwork, so they are downloaded to your computer only and never committed to the repository. Run this once (it needs Python 3 with Pillow: `pip install pillow`):
+
+```
+npm run maps
+```
+
+This downloads the three maps (Lands Between, Underground, Realm of Shadow) and cuts them into about 6,000 tiles (around 50 MB) in `public/maps/`. Until you run it, the Places page shows instructions and the List view still works.
+
 ## Game data
 
 The app bundles 217 boss encounters, 2,124 items, 419 Sites of Grace, 107 dungeons, 182 NPCs, 43 questlines, 189 collectible locations and 42 achievements. This covers the base game and *Shadow of the Erdtree*. All of it is generated from pinned, licensed sources by the pipeline in `pipeline/`:

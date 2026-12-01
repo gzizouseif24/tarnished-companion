@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { achievements, bossById, bosses, collectibles, coverage, dungeons, graces, itemById, itemCategories, items, npcs, quests } from './data';
+import { achievements, bossById, bosses, collectibles, coverage, dungeons, graces, hints, itemById, itemCategories, items, mapLayers, npcs, quests } from './data';
 
 describe('generated reference data', () => {
   it('has unique ids within and across collections', () => {
@@ -42,5 +42,21 @@ describe('generated reference data', () => {
   it('gives every quest step a stable unique id', () => {
     const ids = quests.flatMap(q => q.steps.map(s => s.id));
     expect(new Set(ids).size).toBe(ids.length);
+  });
+  it('places every shown Site of Grace inside its map image', () => {
+    expect(graces.length).toBeGreaterThan(400);
+    for (const g of graces) {
+      const l = mapLayers[g.map.layer];
+      expect(l).toBeTruthy();
+      expect(g.map.x).toBeGreaterThanOrEqual(0); expect(g.map.x).toBeLessThan(l.width);
+      expect(g.map.y).toBeGreaterThanOrEqual(0); expect(g.map.y).toBeLessThan(l.height);
+      expect(g.map.layer === 'dlc').toBe(g.dlc);
+    }
+  });
+  it('has a hint for every key item and legendary item', () => {
+    const legendary = achievements.flatMap(a => a.items ?? []);
+    const key = itemCategories.find(c => c.key === 'key')!.items.map(i => i.id);
+    for (const id of [...key, ...legendary]) expect(hints[id]?.text.length).toBeGreaterThan(10);
+    for (const id of Object.keys(hints)) expect(itemById.has(id)).toBe(true);
   });
 });

@@ -1,0 +1,983 @@
+{
+ "meta": {
+  "dataset": "hints",
+  "generated": "2026-12-01T14:08:54Z",
+  "source": "Elden Ring Wiki on Fandom, item 'Acquisition' sections",
+  "license": "CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors"
+ },
+ "hints": {
+  "key-191": {
+   "area": "Stormveil Castle",
+   "text": "Location: Stormveil Castle\n• Dropped by Godrick the Grafted alongside the Remembrance of the Grafted.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Godrick%27s_Great_Rune",
+   "revision": 65891
+  },
+  "key-194": {
+   "area": "Volcano Manor, Mt",
+   "text": "Location: Volcano Manor, Mt. Gelmir\n• Dropped by Rykard, Lord of Blasphemy near the Audience Pathway Site of Grace.\n• Awarded alongside the Remembrance of the Blasphemous.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Rykard%27s_Great_Rune",
+   "revision": 65894
+  },
+  "key-192": {
+   "area": null,
+   "text": "Upon the defeat of General Radahn.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Radahn%27s_Great_Rune",
+   "revision": 84776
+  },
+  "key-193": {
+   "area": null,
+   "text": "Obtained upon the defeat of Morgott, the Omen King",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Morgott%27s_Great_Rune",
+   "revision": 84778
+  },
+  "key-195": {
+   "area": "Mohgwyn Dynasty Mausoleum",
+   "text": "Location: Mohgwyn Dynasty Mausoleum\n• Dropped by Mohg, Lord of Blood upon defeat at the Cocoon of the Empyrean in the Mohgwyn Palace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Mohg%27s_Great_Rune",
+   "revision": 65897
+  },
+  "key-196": {
+   "area": "Elphael, Brace of the Haligtree",
+   "text": "Location: Elphael, Brace of the Haligtree\n• Dropped by Malenia, Blade of Miquella upon defeat.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Malenia%27s_Great_Rune",
+   "revision": 65892
+  },
+  "key-10080": {
+   "area": "Raya Lucaria Grand Library",
+   "text": "Location: Raya Lucaria Grand Library\n• The is acquired by defeating Rennala, Queen of the Full Moon at the Academy of Raya Lucaria.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Great_Rune_of_the_Unborn",
+   "revision": 83902
+  },
+  "key-9500": {
+   "area": "Church of Elleh",
+   "text": "Total: 20 Cracked Pots per playthrough.\nPurchased:\n• x3 from Merchant Kalé at the Church of Elleh ( 300 runes each).\n• x1 from Nomadic Merchant (Castle Morne Rampart) ( 600 runes).\n• x1 from Nomadic Merchant (Northern Limgrave) ( 600 runes).\n• x1 from Nomadic Merchant (Southern Caelid) ( 1000 runes).\nFound:\n• x1 in Groveside Cave, near the pit of Wolves.\n• x2 in Stormveil Castle, guarded by Living Jars near the Secluded Cell.\n• x3 in Jarburg:\n• One northeast of the Site of Grace by a fallen stone monument.\n• One at the third house from the left.\n• One in an open house on the right at the end.\n• x1 in Academy of Raya Lucaria, in the courtyard near a Glintstone Sorcerer.\n• x1 in Caria Manor, found along the cliff edge.\n• x1 at the Minor Erdtree (Caelid), on a branch over the void.\n• x4 in Auriza Side Tomb (Capital Outskirts), guarded by Living Jar Warriors.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Cracked_Pot",
+   "revision": 76854
+  },
+  "key-9501": {
+   "area": "Dragonbarrow",
+   "text": "A total of 10 Ritual Pots can be obtained per character.\nPurchased\n• x1 from Pidia, Carian Servant in Caria Manor ( 1,500 runes).\n• x1 from the Isolated Merchant (Dragonbarrow) in Greyoll's Dragonbarrow ( 3,000 runes).\nLooted\n• x1 in Laskyar Ruins (Liurnia of the Lakes), against the wall behind the northern arches.\n• x1 in Academy of Raya Lucaria (Liurnia of the Lakes), in a chest guarded by three Glintstone Sorcerers and one Living Jar Warrior.\n• x2 in Jarburg (Liurnia of the Lakes):\n• One on an overhang near the third house on the left.\n• One on top of an inert Living Jar Warrior just north of the Site of Grace.\n• x2 in Auriza Side Tomb (Capital Outskirts):\n• One found after using a teleport chest and descending a ladder.\n• Another found by jumping from a window to a landing, guarded by a Living Jar Warrior.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Ritual_Pot",
+   "revision": 65685
+  },
+  "key-2009500": {
+   "area": "Belurat Gaol",
+   "text": "There are 10 Hefty Cracked Pots in total across the Realm of Shadow.\n• x3 found in the Belurat Gaol.\n• x2 located in the Bonny Village.\n• x1 looted from a corpse in the Scorched Ruins.\n• x1 in the Bonny Gaol.\n• x1 taken from a corpse in the Shadow Keep infirmary.\n• x1 on a pile of corpses in the Lamenter's Gaol.\n• x1 dropped by Troll who throws Sleep Pots on the Cerulean Coast, near the entrance to the Stone Coffin Fissure.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Hefty_Cracked_Pot",
+   "revision": 65679
+  },
+  "key-9510": {
+   "area": "Altus Highway Junction",
+   "text": "A total of 10 Perfume Bottles can be found per playthrough.\nFound:\n• x1 in Street of Sages Ruins.\n• x2 in Perfumer's Ruins, one of which is guarded by an Omenkiller.\n• x1 on a corpse in a camp guarded by Omen northwest of the Altus Highway Junction Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Perfume_Bottle",
+   "revision": 65682
+  },
+  "key-10030": {
+   "area": "Roundtable Hold",
+   "text": "A total of 8 Memory Stones can be acquired:\n• Purchased\n• Twin Maiden Husks at the Roundtable Hold for 3,000 Runes.\n• Found in chests at the top of rises\n• Oridys's Rise in the Weeping Peninsula (solve the three tortoise puzzle).\n• Testu's Rise in Liurnia of the Lakes (solve the three tortoise puzzle).\n• Lenne's Rise in northeastern Caelid (access via Torrent's wind draft jump to the balcony).\n• Converted Tower in Liurnia (perform the Erudition gesture in front of the statue; requires an Academy Glintstone Key given to Thops at the Church of Irith).\n• Seluvis's Rise in a chest at the top of the tower in the Three Sisters region.\n• Dropped by enemies\n• Red Wolf of Radagon in Raya Lucaria Academy (Academy Glintstone Key required to enter).\n• Demi-Human Queen Maggie northeast of Hermit Village in Mt. Gelmir.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Memory_Stone",
+   "revision": 73132
+  },
+  "key-10040": {
+   "area": "Defeat Margit, the Fell Omen / Speak to Finger Reader Enia / Defeat Godfrey, First Elden Lord (golden shade)",
+   "text": "Location A: Defeat Margit, the Fell Omen\n• Rewarded automatically upon his defeat at the entrance of Stormveil Castle.\nLocation B: Speak to Finger Reader Enia\n• After defeating two or more Shardbearers, speak with Enia at the Roundtable Hold to receive the second pouch.\nLocation C: Defeat Godfrey, First Elden Lord (golden shade)\n• Drops upon defeating him in Leyndell, Royal Capital.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Talisman_Pouch",
+   "revision": 65417
+  },
+  "key-8182": {
+   "area": "Leyndell, Ashen Capital",
+   "text": "Location: Leyndell, Ashen Capital\n• The is a reward for completing Goldmask's questline. It is looted from his body near the Royal Colosseum and Erdtree Sanctuary after the Erdtree has burned.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_Perfect_Order",
+   "revision": 78481
+  },
+  "key-8183": {
+   "area": "Deeproot Depths",
+   "text": "Location: Deeproot Depths\n• The is a quest reward for completing Fia's questline. It is retrieved from her corpse at the Prince of Death's Throne, above the Nameless Eternal City, after defeating Lichdragon Fortissax.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Death-Prince",
+   "revision": 74273
+  },
+  "key-8184": {
+   "area": "Subterranean Shunning-Grounds",
+   "text": "Location: Subterranean Shunning-Grounds\n• The is obtained during the Dung Eater's questline. It is retrieved from his corpse, nearest the Underground Roadside Site of Grace, after he has received the Seedbed Curse.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Fell_Curse",
+   "revision": 78482
+  },
+  "key-8000": {
+   "area": "Roundtable Hold",
+   "text": "Purchase\n• Twin Maiden Husks at Roundtable Hold (x3)\n• Patches in Murkwater Cave (x1)\n• Nomadic Merchant (Castle Morne Rampart) (x1)\n• Isolated Merchant (Weeping Peninsula) (x3)\n• Abandoned Merchant (Siofra River) (x3)\nLoot\n• Keepsakes choice at character creation.\n• Limgrave: On a corpse in a tower at Dragon-Burnt Ruins.\n• Weeping Peninsula: On a corpse at the Bridge of Sacrifice.\n• Weeping Peninsula: On a chair on the northeastern cliffs, above the entrance to Impaler's Catacombs.\n• Castle Morne: Found on a wooden ledge near the \"Behind the Castle\" .\n• Siofra River: On a corpse near Hallowhorn Grounds, requiring platforming across ruins.\n• Siofra River: On a ledge near a Golden Seed, reachable via support beams.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Stonesword_Key",
+   "revision": 65545
+  },
+  "key-8186": {
+   "area": "The Four Belfries",
+   "text": "A total of four Imbued Sword Keys can be found per playthrough.\n• The Four Belfries: Found in a chest near the The Four Belfries Site of Grace.\n• Academy of Raya Lucaria: Located on the rooftop section of Raya Lucaria, northwest of the Debate Parlor Site of Grace.\n• Caelid: Found in a chest guarded by a Twinsage Scholar outside Sellia, Town of Sorcery, nearest the Sellia Under-Stair Site of Grace.\n• Castle Ensis: Found in a chest in a tower southwest of the Castle-Lord's Chamber Site of Grace. Take the lower western opening from the grace and use the elevator to reach it.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Imbued_Sword_Key",
+   "revision": 65615
+  },
+  "key-8010": {
+   "area": "Stormveil Castle",
+   "text": "Location: Stormveil Castle\n• Found inside a treasure chest within a dark room atop the staircase section in Stormveil Castle, between the Stormveil Cliffside and Rampart Tower Sites of Grace. This area is filled with explosive red barrels and Commoners throwing Fire Pots.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Rusty_Key",
+   "revision": 65588
+  },
+  "key-8134": {
+   "area": "Volcano Manor, Mt",
+   "text": "Location: Volcano Manor, Mt. Gelmir\n• Received from Tanith, Volcano Manor Proprietress upon selecting Join Volcano Manor.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Drawing-Room_Key",
+   "revision": 65497
+  },
+  "key-8197": {
+   "area": "Roundtable Hold",
+   "text": "Location: Roundtable Hold\n• Speak to the Dung Eater at the Roundtable Hold with at least one Seedbed Curse in your inventory to receive the Sewer-Gaol Key.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Sewer-Gaol_Key",
+   "revision": 65540
+  },
+  "key-8199": {
+   "area": "Nokstella Waterfall Basin, Ainsel River Main",
+   "text": "Location: Nokstella Waterfall Basin, Ainsel River Main\n• Automatically received upon defeating the Baleful Shadow during Ranni the Witch's questline.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Discarded_Palace_Key",
+   "revision": 65541
+  },
+  "key-8109": {
+   "area": "Liurnia of the Lakes",
+   "text": "Location: Liurnia of the Lakes\n• The first Academy Glintstone Key is found on a Glintstone Sorcerer corpse north of the Temple Quarter Site of Grace in Liurnia.\n• The corpse is behind Glintstone Dragon Smarag but can be looted without engaging in combat.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Glintstone_Key",
+   "revision": 65546
+  },
+  "key-8169": {
+   "area": "Waypoint Ruins Cellar, Limgrave",
+   "text": "Location: Waypoint Ruins Cellar, Limgrave\n• Given by Sorceress Sellen after retrieving the Comet Azur spell from Primeval Sorcerer Azur on Mt. Gelmir and selecting Show Azur's sorcery.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Sellian_Sealbreaker",
+   "revision": 65391
+  },
+  "key-8111": {
+   "area": "Ranni's Rise",
+   "text": "Location: Ranni's Rise\n• Acquire the Fingerslayer Blade from Nokron, Eternal City and give it to Ranni the Witch to receive the Carian Inverted Statue. Ranni is found at Ranni's Rise in the Three Sisters area behind Caria Manor, located in northwestern Liurnia of the Lakes.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Carian_Inverted_Statue",
+   "revision": 80815
+  },
+  "key-8105": {
+   "area": "Limgrave",
+   "text": "• Limgrave (Fort Haight West)\nArea: inside the chest atop the tower to the side of the blood-obsessed Godrick Knight.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dectus_Medallion_%28Left%29",
+   "revision": 84780
+  },
+  "key-8106": {
+   "area": "Fort Faroth, Caelid",
+   "text": "Location: Fort Faroth, Caelid\n• The Right Dectus Medallion is looted from a treasure chest at the top of a ladder in the tower just past the shed.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dectus_Medallion_%28Right%29",
+   "revision": 65436
+  },
+  "key-8107": {
+   "area": "Leyndell, Royal Capital",
+   "text": "Location: Leyndell, Royal Capital\n• Received from Melina upon resting at the Elden Throne Site of Grace after nearing the wall of impenetrable thorns after defeating Morgott, the Omen King.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Rold_Medallion",
+   "revision": 65349
+  },
+  "key-8175": {
+   "area": "Castle Sol, Mountaintops of the Giants",
+   "text": "Location: Castle Sol, Mountaintops of the Giants\n• Found atop the tower past Commander Niall, nearest the Castle Sol Rooftop Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_%28Left%29",
+   "revision": 65495
+  },
+  "key-8176": {
+   "area": "Village of the Albinaurics, Liurnia of the Lakes",
+   "text": "Location: Village of the Albinaurics, Liurnia of the Lakes\n• Given by Old Albus after dispelling his pot-form disguise and exhausting his dialogue.\n• Alternatively, dropped by him upon death.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_%28Right%29",
+   "revision": 65498
+  },
+  "key-2008004": {
+   "area": "Belurat, Tower Settlement",
+   "text": "Location: Belurat, Tower Settlement\n• The Well Depths Key is looted from a corpse in the upper section of Belurat.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Well_Depths_Key",
+   "revision": 65408
+  },
+  "key-2008013": {
+   "area": "Belurat, Tower Settlement",
+   "text": "Location: Belurat, Tower Settlement\n• The Storeroom Key is looted from a corpse on the upper level of Belurat.<!--",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Storeroom_Key",
+   "revision": 65411
+  },
+  "key-2008036": {
+   "area": "Belurat, Tower Settlement or Church of the Crusade",
+   "text": "Location: Belurat, Tower Settlement or Church of the Crusade\n• The Prayer Room Key is obtained upon defeating Fire Knight Queelign's second Invasion.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Prayer_Room_Key",
+   "revision": 65410
+  },
+  "key-2008005": {
+   "area": "Lamenter's Gaol",
+   "text": "Location: Lamenter's Gaol\n• The Gaol Upper Level Key is found in the Lamenter's Gaol in Charo's Hidden Grave.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Upper_Level_Key",
+   "revision": 65409
+  },
+  "key-2008006": {
+   "area": "Lamenter's Gaol",
+   "text": "Location: Lamenter's Gaol\n• The Gaol Lower Level Key is found in the Lamenter's Gaol in Charo's Hidden Grave.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Lower_Level_Key",
+   "revision": 65407
+  },
+  "key-8171": {
+   "area": "Stormveil Castle",
+   "text": "Location: Stormveil Castle\n• The is found near the Rampart Tower Site of Grace at Stormveil Castle. It can be found discarded on a mound of corpses in the courtyard adjacent to the room with the Grafted Scion. The item lies beneath the crucified troll. Be wary of the dogs.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Chrysalids%27_Memento",
+   "revision": 65463
+  },
+  "key-8194": {
+   "area": "Chapel of Anticipation",
+   "text": "Location: Chapel of Anticipation\n• Use an Imbued Sword Key to activate the Sending Gate at The Four Belfries labeled \"Precipice of Anticipation.\"\n• Return to the Chapel of Anticipation and defeat the Grafted Scion.\n• Enter the previously locked side door and ascend to the rooftop to find The Stormhawk King.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/The_Stormhawk_King",
+   "revision": 84772
+  },
+  "key-8131": {
+   "area": "Bridge of Sacrifice, Weeping Peninsula",
+   "text": "Location: Bridge of Sacrifice, Weeping Peninsula\n• Speak with Irina of Morne twice and select Deliver the letter. Alternatively, it can be looted from her body if she dies.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Irina%27s_Letter",
+   "revision": 65372
+  },
+  "key-1240": {
+   "area": "Stormveil Castle",
+   "text": "• There are three Shabriri Grapes:\n• Location A: Stormveil Castle : found in the room past the throne that leads to Liurnia of the Lakes, near a Stranded Soul.\n• Location B: Purified Ruins, Liurnia of the Lakes: found in the underground treasure room alongside the Two Fingers Heirloom.\n• Location C: Revenger's Shack, Liurnia of the Lakes: dropped by Edgar the Revenger. He invades near the Site of Grace after receiving Irina's Letter and mourning her death at the Bridge of Sacrifice.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Shabriri_Grape",
+   "revision": 65434
+  },
+  "key-8126": {
+   "area": "Frenzied Flame Village Outskirts, Liurnia of the Lakes",
+   "text": "Location: Frenzied Flame Village Outskirts, Liurnia of the Lakes\n• Dropped by Festering Fingerprint Vyke, alongside Vyke's War Spear. He invades before the Church of Inhibition.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Fingerprint_Grape",
+   "revision": 65416
+  },
+  "key-8130": {
+   "area": "Boilprawn Shack, Liurnia of the Lakes",
+   "text": "Location: Boilprawn Shack, Liurnia of the Lakes\n• Purchase from Blackguard Big Boggart for 1,000 runes.\n• Alternatively, it can be looted from his body upon death, even if the player has not met Rya.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Rya%27s_Necklace",
+   "revision": 81925
+  },
+  "key-8129": {
+   "area": "Volcano Manor",
+   "text": "Location: Volcano Manor\n• Found on the altar within the Temple of Eiglay, guarded by a Godskin Noble.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Serpent%27s_Amnion",
+   "revision": 65369
+  },
+  "key-8128": {
+   "area": "Volcano Manor",
+   "text": "Location: Volcano Manor\n• Given by Tanith after defeating Rileigh the Idle and advancing Rya's questline by giving her the Serpent's Amnion.\n• If Rykard, Lord of Blasphemy is defeated before obtaining the item, it can be found on Tanith's chair after she relocates to Rykard's boss room.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Tonic_of_Forgetfulness",
+   "revision": 65367
+  },
+  "key-8168": {
+   "area": "The Shaded Castle",
+   "text": "Location: The Shaded Castle\n• After defeating Rykard, Lord of Blasphemy, speak with Patches at the Volcano Manor.\n• He will move to the Shaded Castle on the Altus Plateau, and is found in the hallway before the Castellan's Hall Site of Grace, nearest the Shaded Castle Inner Wall Site of Grace. Speak to him there to receive the Dancer's Castanets.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dancer%27s_Castanets",
+   "revision": 65338
+  },
+  "key-8196": {
+   "area": "Swamp of Aeonia",
+   "text": "Location: Swamp of Aeonia\n• The Unalloyed Gold Needle is dropped by Commander O'Neil at the Heart of Aeonia in Caelid.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Unalloyed_Gold_Needle",
+   "revision": 65512
+  },
+  "key-8977": {
+   "area": "The Shaded Castle",
+   "text": "Location: The Shaded Castle\n• The Valkyrie's Prosthesis is found inside a treasure chest guarded by a Cleanrot Knight in the Shaded Castle on the Altus Plateau.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Valkyrie%27s_Prosthesis",
+   "revision": 65590
+  },
+  "key-8222": {
+   "area": "Crumbling Farum Azula",
+   "text": "Location: Crumbling Farum Azula\n• Dropped by Alexander, Warrior Jar after defeating him southeast of the Dragon Temple Lift Site of Grace at Crumbling Farum Azula.\n• Also yields the Shard of Alexander upon his defeat.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Alexander%27s_Innards",
+   "revision": 84806
+  },
+  "key-8154": {
+   "area": "Rose Church, Liurnia of the Lakes",
+   "text": "Location: Rose Church, Liurnia of the Lakes\n• The Lord of Blood's Favor is a quest item given by White Mask Varré at the Rose Church in Liurnia after speaking with him and fulfilling one of the following requirements:\n• Invade and defeat Magnus the Beast Claw three times at the Writheblood Ruins in the Altus Plateau.\n• Use Festering Bloody Fingers to Invade actual players three times (online only).",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor",
+   "revision": 65509
+  },
+  "key-lord-of-bloods-favor-soaked": {
+   "area": "Rose Church, Liurnia of the Lakes",
+   "text": "Location: Rose Church, Liurnia of the Lakes\n• Obtained by soaking the Lord of Blood's Favor in a maiden's blood. This is done during White Mask Varré's questline by choosing one of the following options:\n• Interact with the corpse of the Tarnished's own Finger Maiden at the Chapel of Anticipation (requires an Imbued Sword Key to access the Sending Gate at The Four Belfries).\n• Interact with the corpse of Vyke's Finger Maiden at the Church of Inhibition near the Frenzied Flame Village Outskirts.\n• Kill Irina of Morne at the Bridge of Sacrifice in the Weeping Peninsula, or, if already deceased, kill Lightseeker Hyetta at any of her locations.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor_%28Soaked%29",
+   "revision": 65507
+  },
+  "key-8980": {
+   "area": "Roundtable Hold",
+   "text": "Location: Roundtable Hold\n• Speak with Fia multiple times in secret to receive the Weathered Dagger.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Weathered_Dagger",
+   "revision": 83893
+  },
+  "key-8172": {
+   "area": "Black Knife Catacombs, Liurnia of the Lakes",
+   "text": "Location: Black Knife Catacombs, Liurnia of the Lakes\n• The Black Knifeprint is obtained upon defeating the Black Knife Assassin mini-boss at the Black Knife Catacombs, located northeast of the Church of Vows.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Knifeprint",
+   "revision": 65397
+  },
+  "key-8191": {
+   "area": "Divine Tower of Liurnia",
+   "text": "Location: Divine Tower of Liurnia\n• Recovered from the blackened remains of Ranni the Witch's original body atop the tower, alongside the Stargazer Heirloom.\n• This area is accessible after placing the Carian Inverted Statue—received from Ranni after delivering the Fingerslayer Blade—on the altar in the Carian Study Hall. The bridge is guarded by a Godskin Noble.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Cursemark_of_Death",
+   "revision": 85538
+  },
+  "key-8193": {
+   "area": "Multiple across the Lands Between",
+   "text": "Location: Multiple across the Lands Between\n• Capital Outskirts (Outer Wall Battleground): Dropped by Blackguard Big Boggart after freeing the Dung Eater from the Subterranean Shunning Grounds and exhausting Boggart's dialogues.\n• Leyndell, Royal Capital (East Capital Rampart): Found past the first lift, on a corpse on the top floor of the building with the cracked ceiling.\n• Leyndell, Royal Capital (West Capital Rampart): Found inside the room of the Fortified Manor where the Dung Eater is found in the Roundtable Hold.\n• Volcano Manor: Head up the stairs in the room before encountering the Sending Gate leading to the Audience Pathway Site of Grace and go past the Stonesword Key fog.\n• Miquella's Haligtree (Prayer Room):\n• Found on a balcony on the western wall overlooking the courtyard with ballistas and a Putrid Avatar.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Seedbed_Curse",
+   "revision": 80304
+  },
+  "key-8144": {
+   "area": "Witchbane Ruins, Weeping Peninsula",
+   "text": "Location: Witchbane Ruins, Weeping Peninsula\n• Given by Sellen after defeating Starscourge Radahn and obtaining the Stars of Ruin sorcery.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Sellen%27s_Primal_Glintstone",
+   "revision": 79828
+  },
+  "key-8164": {
+   "area": "Seluvis's Rise, Liurnia of the Lakes",
+   "text": "Location: Seluvis's Rise, Liurnia of the Lakes\n• The potion is given by Preceptor Seluvis at his rise upon selecting Accept the task during his questline.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Seluvis%27s_Potion",
+   "revision": 65520
+  },
+  "key-8143": {
+   "area": "Seluvis's Rise, Liurnia of the Lakes",
+   "text": "Location: Seluvis's Rise, Liurnia of the Lakes\n• Obtained by selecting Ask about Nokron when speaking to Preceptor Seluvis after progressing Blaidd the Half-Wolf's quest in the Siofra River.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Seluvis%27s_Introduction",
+   "revision": 65392
+  },
+  "key-8142": {
+   "area": "Altus Plateau",
+   "text": "Location: St. Trina's Hideaway\n• The Amber Starlight is found at an unmarked location on the Altus Plateau, located northeast of the Altus Highway Junction Site of Grace. The item rests at the base of the statue of the twin Empyreans, Miquella and Malenia.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Amber_Starlight",
+   "revision": 65388
+  },
+  "key-8166": {
+   "area": "Seluvis's Rise, Liurnia of the Lakes",
+   "text": "Location: Seluvis's Rise, Liurnia of the Lakes\n• Given by Seluvis after delivering the Amber Starlight obtained from Altus Plateau.\n• He will give the item after the player rests at a Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Amber_Draught",
+   "revision": 65544
+  },
+  "key-8159": {
+   "area": "Night's Sacred Ground",
+   "text": "Location: Night's Sacred Ground\n• The is found inside a treasure chest at the base of the Chair-Crypt in Nokron, Eternal City. The chest is guarded by a Mimic Troll and multiple Silver Mimic Tears.\n• The locked Nox treasure chest containing the only opens for Ranni's followers. \"You are not destined to open this\" displays if the player tries to open it before agreeing to serve Ranni the Witch at Ranni's Rise.\n• Nokron, the upper Eternal City section of the Siofra River, becomes accessible after defeating Starscourge Radahn at the Wailing Dunes. The death of the Red Lion General releases certain stars from his gravitational grip, resuming fates held in stasis since the Starscourge Conflict. A falling star crashes to the earth in Limgrave, setting Ranni's Empyrean destiny back into motion. The starfall crater enables passage to the long-lost Eternal City.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Fingerslayer_Blade",
+   "revision": 75701
+  },
+  "key-8146": {
+   "area": "Ainsel River Main",
+   "text": "Location: Ainsel River Main\n• Found in a coffin on the northernmost upper level of the Ainsel River, accessible only from the Sending Gate in Renna's Rise. Giving Ranni the Fingerslayer Blade dispels the seal on the rise.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Miniature_Ranni",
+   "revision": 65501
+  },
+  "key-8121": {
+   "area": "Raya Lucaria Grand Library, Liurnia of the Lakes",
+   "text": "Location: Raya Lucaria Grand Library, Liurnia of the Lakes\n• Found inside a chest near Rennala, Queen of the Full Moon, unlocked with the Discarded Palace Key. Retrieving the ring triggers the final part of Blaidd the Half-Wolf's questline.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dark_Moon_Ring",
+   "revision": 74506
+  },
+  "key-2090": {
+   "area": "Limgrave",
+   "text": "Deathroot can be acquired in the following places:\n• Defeating the Tibia Mariner in Summonwater Village in Limgrave.\n• Deathtouched Catacombs at Stormhill in Limgrave, in a chest after defeating the Black Knife Assassin boss.\n• Defeating the Tibia Mariner in eastern Liurnia of the Lakes.\n• Black Knife Catacombs in eastern Liurnia of the Lakes, in a chest after defeating the Cemetery Shade boss.\n• Defeating the Tibia Mariner in western Altus Plateau near Wyndham Catacombs.\n• Gelmir Hero's Grave at Mt. Gelmir, in a chest after defeating the Red Wolf of the Champion boss.\n• Giants' Mountaintop Catacombs on Mountaintops of the Giants, in a chest after defeating the Ulcerated Tree Spirit boss.\n• Defeating the Tibia Mariner in Mountaintops of the Giants in the graveyard on the way to Castle Sol.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Deathroot",
+   "revision": 84819
+  },
+  "key-8979": {
+   "area": "Bestial Sanctum",
+   "text": "Location: Bestial Sanctum\n• The Beast Eye is given by Gurranq, Beast Clergyman at the Bestial Sanctum in Greyoll's Dragonbarrow after he receives the first Deathroot.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Beast_Eye",
+   "revision": 86598
+  },
+  "key-10060": {
+   "area": null,
+   "text": "There are a total of 23 Dragon Hearts that can be obtained in the base game.\n• Various Dragons:\n• 3 unnamed Glintstone Dragons (×1 each)\n• Borealis the Freezing Fog (×1)\n• Decaying Ekzykes (×1)\n• Elder Dragon Greyoll (×5)\n• Flying Dragon Agheel (×1)\n• Flying Dragon Greyll (×1)\n• Glintstone Dragon Adula (×3)\n• Glintstone Dragon Smarag (×1)\n• Various Magma Wyrms:\n• 3 unnamed Magma Wyrms (×1 each)\n• Great Wyrm Theodorix (×3)\n• Magma Wyrm Makar (×1)\nShadow of the Erdtree:\nAn additional 4 Dragon Hearts can be obtained in the DLC.\n• 3 unnamed Ghostflame Dragons (×1 each)\n• 1 unnamed Magma Wyrm (×1)",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon_Heart",
+   "revision": 74455
+  },
+  "key-2008011": {
+   "area": "Jagged Peak",
+   "text": "Dropped by Bayle the Dread, found atop Jagged Peak.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Heart_of_Bayle",
+   "revision": 58952
+  },
+  "key-10070": {
+   "area": "Weeping Peninsula",
+   "text": "A total of 15 Lost Ashes of War can be obtained per playthrough.\nPurchased:\n• x1 sold by the Isolated Merchant (Weeping Peninsula) in his shack in the Weeping Peninsula.\n• x1 sold by the Isolated Merchant (Liurnia of the Lakes) south of the Main Academy Gate Site of Grace in Liurnia of the Lakes.\n• x2 sold by the Isolated Merchant (Dragonbarrow) at the top of the mountain in northwestern Dragonbarrow.\n• x1 sold by the Hermit Merchant (Ainsel River) at the Uhl Palace Ruins.\n• x1 sold by the Imprisoned Merchant in Mohgwyn Palace.\nFound:\n• x1 in front of a small building at the bottom of a lift in the Academy's underground area, Liurnia of the Lakes.\n• x1 on a cliff next to two singing bats, accessible via the elevator down from the Ruin-Strewn Precipice Overlook Site of Grace at the Ruin-Strewn Precipice.\n• x1 on a corpse at the front door of Leyndell, Royal Capital.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Lost_Ashes_of_War",
+   "revision": 66174
+  },
+  "key-2130": {
+   "area": "Liurnia of the Lakes",
+   "text": "NOTE: Only 10 Celestial Dew can be acquired per playthrough.\n• Liurnia of the Lakes (Main Academy Gate): Behind the southern gate of the Academy of Raya Lucaria, guarded by a Bloodhound Knight.\n• Liurnia of the Lakes (Caria Manor): Purchase from Pidia, Carian Servant (×1, 5000 Runes).\n• Ainsel River (Ainsel River Sluice Gate): On a corpse hanging from a ledge, west of the Site of Grace.\n• Ainsel River (Uhl Palace Ruins): Above the entrance to the Uhl Palace Ruins.\n• Ainsel River (Ainsel River Downstream): Purchase from Hermit Merchant (Ainsel River) (×1, 7500 Runes)\n• Siofra River (Ancestral Woods): On a corpse in the ruins overlooking the lower section of Nokron, Eternal City.\n• Siofra River (Night's Sacred Ground): On a corpse, northwest of the Site of Grace.\n• Ainsel River (Nokstella, Eternal City): On a corpse under some ruins.\n…",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Celestial_Dew",
+   "revision": 73033
+  },
+  "key-8185": {
+   "area": null,
+   "text": "There are 18 Larval Tears to find in the Lands Between.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Larval_Tear",
+   "revision": 82702
+  },
+  "key-2008019": {
+   "area": "Gravesite Plain",
+   "text": "Location: Gravesite Plain\n• Moore gives the Black Syrup after the Tarnished meets Thiollier at the Pillar Path Cross Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Syrup",
+   "revision": 65576
+  },
+  "key-2008014": {
+   "area": "Specimen Storehouse",
+   "text": "Location: Specimen Storehouse\n• The Secret Rite Scroll is found at the Specimen Storehouse, nearest the Storehouse, Fourth Floor Site of Grace. From the grace, exit outside and travel left. Defeat the enemy at the top of the stairs and continue. There is a downward staircase on the left before the area with Man-Bats. The staircase leads to a room containing a bookshelf and the table where the Secret Rite Scroll may be found.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Secret_Rite_Scroll",
+   "revision": 74353
+  },
+  "key-2008015": {
+   "area": "Specimen Storehouse",
+   "text": "Location: Specimen Storehouse\n• Obtained from Sir Ansbach near the Storehouse, First Floor Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Letter_for_Freyja",
+   "revision": 65626
+  },
+  "key-2008008": {
+   "area": "Cathedral of Manus Metyr, Scadu Altus",
+   "text": "Location: Cathedral of Manus Metyr, Scadu Altus\n• The Hole-Laden Necklace is given by Count Ymir after speaking with him at the Cathedral of Manus Metyr on the eastern Scadu Altus.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Hole-Laden_Necklace",
+   "revision": 65591
+  },
+  "key-2008003": {
+   "area": "Foot of the Jagged Peak",
+   "text": "Location: Foot of the Jagged Peak\n• Cross the rope bridge to reach two dueling Jagged Peak Drakes at the Foot of the Jagged Peak.\n• Defeat the one with the boss health bar, then speak with Igon to receive this item.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Igon%27s_Furled_Finger",
+   "revision": 65623
+  },
+  "key-2008021": {
+   "area": "Shadow Keep",
+   "text": "Location: Shadow Keep\n• Dropped by Messmer the Impaler upon defeat in Messmer's Dark Chamber at the Shadow Keep.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Messmer%27s_Kindling",
+   "revision": 67960
+  },
+  "key-8600": {
+   "area": "Gatefront Ruins",
+   "text": "Location: Gatefront Ruins\n• Map: Limgrave, West is located in front of a Guide Stele near the Gatefront Site of Grace in Limgrave.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Limgrave%2C_West",
+   "revision": 60784
+  },
+  "key-8602": {
+   "area": "Mistwood Ruins",
+   "text": "Location: Mistwood Ruins\n• Map: Limgrave, East is located in front of a Guide Stele north-northeast of the Mistwood Ruins Site of Grace in the Mistwood within Limgrave.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Limgrave%2C_East",
+   "revision": 65990
+  },
+  "key-8601": {
+   "area": "Weeping Peninsula",
+   "text": "Location: Weeping Peninsula\n• Map: Weeping Peninsula is located in front of a Guide Stele south of the Castle Morne Rampart Site of Grace, along the main road leading towards Castle Morne.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Weeping_Peninsula",
+   "revision": 60793
+  },
+  "key-8605": {
+   "area": "Liurnia of the Lakes",
+   "text": "Location: Liurnia of the Lakes\n• Map: Liurnia, West is located in front of a Guide Stele north of the Northern Liurnia Lake Shore Site of Grace, on the path towards the Kingsrealm Ruins in western Liurnia.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_West",
+   "revision": 60787
+  },
+  "key-8603": {
+   "area": "Liurnia of the Lakes",
+   "text": "Location: Liurnia of the Lakes\n• Map: Liurnia, East is located in front of a Guide Stele north of the Liurnia Lake Shore Site of Grace, in the southern part of the Liurnia Lake.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_East",
+   "revision": 60785
+  },
+  "key-8604": {
+   "area": "Academy Gate Town",
+   "text": "Location: Academy Gate Town\n• Map: Liurnia, North is located in front of a Guide Stele southeast of the Academy Gate Town Site of Grace in central Liurnia of the Lakes.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_North",
+   "revision": 60786
+  },
+  "key-8606": {
+   "area": "Altus Plateau",
+   "text": "Location: Altus Plateau\n• Map: Altus Plateau is located in front of a Guide Stele north of the Altus Highway Junction Site of Grace along the main road.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Altus_Plateau",
+   "revision": 60780
+  },
+  "key-8607": {
+   "area": "Capital Outskirts",
+   "text": "Location: Capital Outskirts\n• Map: Leyndell, Royal Capital is located in front of a Guide Stele next to the Outer Wall Phantom Tree Site of Grace in the Capital Outskirts on the Altus Plateau.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Leyndell%2C_Royal_Capital",
+   "revision": 60781
+  },
+  "key-8608": {
+   "area": "Mt. Gelmir",
+   "text": "Location: Mt. Gelmir\n• Map: Mt. Gelmir is located in front of a Guide Stele west of the Road of Iniquity Site of Grace on the Altus Plateau.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mt._Gelmir",
+   "revision": 60791
+  },
+  "key-8609": {
+   "area": "Caelid",
+   "text": "Location: Caelid\n• Map: Caelid is located in front of a Guide Stele southeast of the Caelid Highway South Site of Grace along the main road of Caelid.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Caelid",
+   "revision": 60771
+  },
+  "key-8610": {
+   "area": "Greyoll's Dragonbarrow",
+   "text": "Location: Greyoll's Dragonbarrow\n• Map: Dragonbarrow is located in front of a Guide Stele east of the Dragonbarrow West Site of Grace, along the main road in Caelid.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Dragonbarrow",
+   "revision": 60774
+  },
+  "key-8611": {
+   "area": "Mountaintops of the Giants",
+   "text": "Location: Mountaintops of the Giants\n• Map: Mountaintops of the Giants, West is located in front of a Guide Stele southwest of the Zamor Ruins Site of Grace, past the Grand Lift of Rold.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mountaintops_of_the_Giants%2C_West",
+   "revision": 60790
+  },
+  "key-8612": {
+   "area": "Mountaintops of the Giants",
+   "text": "Location: Mountaintops of the Giants\n• Map: Mountaintops of the Giants, East is located in front of a Guide Stele south of the Giants' Gravepost Site of Grace, after crossing the chain bridge south of the Guardians' Garrison.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mountaintops_of_the_Giants%2C_East",
+   "revision": 60789
+  },
+  "key-8618": {
+   "area": "Consecrated Snowfield",
+   "text": "Location: Consecrated Snowfield\n• Map: Consecrated Snowfield is located in front of a Guide Stele north of the Inner Consecrated Snowfield Site of Grace, across the frozen river.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Consecrated_Snowfield",
+   "revision": 60772
+  },
+  "key-8613": {
+   "area": "Uhl Palace Ruins",
+   "text": "Location: Uhl Palace Ruins\n• Map: Ainsel River is located in front of a Guide Stele near a Hermit Merchant inside a stone structure close to the Ainsel River Main Site of Grace within the Uhl Palace Ruins on the Ainsel River.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Ainsel_River",
+   "revision": 60769
+  },
+  "key-8614": {
+   "area": "Lake of Rot",
+   "text": "Location: Lake of Rot\n• Map: Lake of Rot is located in front of a Guide Stele just south of the Lake of Rot Shoreside Site of Grace, at the start of the area.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Lake_of_Rot",
+   "revision": 60776
+  },
+  "key-8615": {
+   "area": "Siofra River",
+   "text": "Location: Siofra River\n• Map: Siofra River is located in front of a Guide Stele at the base of the staircase leading up to the Hallowhorn Grounds, on a corpse leaning against a pillar.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Siofra_River",
+   "revision": 60792
+  },
+  "key-8616": {
+   "area": "Mohgwyn Palace",
+   "text": "Location: Mohgwyn Palace\n• Map: Mohgwyn Palace is located in front of a Guide Stele northwest of the Dynasty Mausoleum Entrance Site of Grace outside the Mohgwyn Dynasty Mausoleum.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mohgwyn_Palace",
+   "revision": 60788
+  },
+  "key-8617": {
+   "area": "Deeproot Depths",
+   "text": "Location: Deeproot Depths\n• Map: Deeproot Depths is located in front of a Guide Stele within a gazebo east of the The Nameless Eternal City Site of Grace, amidst the sunken Eternal City ruins.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Deeproot_Depths",
+   "revision": 60773
+  },
+  "key-2008600": {
+   "area": "Gravesite Plain",
+   "text": "Location: Gravesite Plain\n• Map: Gravesite Plain is found in front of a Guide Stele just outside of the Scorched Ruins on the Gravesite Plain.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Gravesite_Plain",
+   "revision": 75303
+  },
+  "key-2008601": {
+   "area": "Scadu Altus",
+   "text": "Location: Scadu Altus\n• Map: Scadu Altus is found in front of a Guide Stele at a fork in the road just north of the Highroad Cross site of grace on the Scadu Altus in the Realm of Shadow.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Scadu_Altus",
+   "revision": 75304
+  },
+  "key-2008602": {
+   "area": "Cerulean Coast",
+   "text": "Location: Cerulean Coast\n• Map: Southern Shore is found in front of a Guide Stele along a path northwest of the Cerulean Coast Cross Site of Grace on the Cerulean Coast.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Southern_Shore",
+   "revision": 75315
+  },
+  "key-2008603": {
+   "area": "Rauh Ruins",
+   "text": "Location: Rauh Ruins\n• Map: Rauh Ruins is found in front of a Guide Stele just outside the Temple Town Ruins in the Rauh Base.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Rauh_Ruins",
+   "revision": 75320
+  },
+  "key-2008604": {
+   "area": "Abyssal Woods",
+   "text": "Location: Abyssal Woods\n• Map: Abyss is found in front of a Guide Stele near the Abandoned Church in the Abyssal Woods within the Realm of Shadow.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Abyss",
+   "revision": 75317
+  },
+  "key-8866": {
+   "area": "Liurnia of the Lakes",
+   "text": "Location: Liurnia of the Lakes\n• Found in a graveyard west of the Lake-Facing Cliffs Site of Grace on Liurnia's southernmost tip.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Scroll",
+   "revision": 65782
+  },
+  "key-8850": {
+   "area": "Academy of Raya Lucaria",
+   "text": "Location: Academy of Raya Lucaria\n• Found in a chest inside a room to the left of the hallway after the Schoolhouse Classroom Site of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Conspectus_Scroll",
+   "revision": 65783
+  },
+  "key-8851": {
+   "area": "Limgrave",
+   "text": "Location: Limgrave\n• The is found on a corpse in southern Limgrave, located east of the Agheel Lake South Site of Grace. It is beside a Noble Sorcerer who defends a small camp of soldiers on a hill from atop a fallen ruin.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Royal_House_Scroll",
+   "revision": 65776
+  },
+  "key-8858": {
+   "area": "Fortified Manor",
+   "text": "Location: Fortified Manor\n• Found inside the first floor of the Fortified Manor, the original Roundtable Hold in Leyndell, Royal Capital.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Two_Fingers%27_Prayerbook",
+   "revision": 65738
+  },
+  "key-8859": {
+   "area": "Roundtable Hold",
+   "text": "Location: Roundtable Hold\n• Found behind a second Imp Statue seal in Roundtable Hold.\n• The first door is opened with one Stonesword Key, and the second requires two more. Three keys are consumed in total.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Assassin%27s_Prayerbook",
+   "revision": 65736
+  },
+  "key-8862": {
+   "area": "Leyndell, Royal Capital",
+   "text": "Location: Leyndell, Royal Capital\n• The Golden Order Principia is found on a corpse sitting in an elevated chair above the Erdtree Sanctuary Site of Grace.\n• To reach it, exit the sanctuary along the path leading to the Queen's Bedchamber, where a Black Knife Assassin will ambush you. Instead of proceeding to the bedchamber, immediately jump onto the sanctuary's rooftop to the left. From there, re-enter the building through a window and climb a root to claim the prayerbook, as well as the Erdtree Bow and a Celestial Dew nearby.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Golden_Order_Principia",
+   "revision": 65979
+  },
+  "key-8864": {
+   "area": "Artist's Shack (Liurnia)",
+   "text": "Location: Artist's Shack (Liurnia)\n• Dropped by a Leyndell Knight who walks the dirt road south of the Artist's Shack found in eastern Liurnia of the Lakes.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon_Cult_Prayerbook",
+   "revision": 65740
+  },
+  "key-8865": {
+   "area": "Crumbling Farum Azula",
+   "text": "Location: Crumbling Farum Azula\n• Found on the floor in the giant hall between the Crumbling Beast Grave Depths and Tempest-Facing Balcony Sites of Grace.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Prayerbook",
+   "revision": 65743
+  },
+  "key-8855": {
+   "area": "Liurnia of the Lakes",
+   "text": "Location: Liurnia of the Lakes\n• The is found inside the Fire Monks' outpost in southern Liurnia, above the Lakeside Crystal Cave.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Fire_Monks%27_Prayerbook",
+   "revision": 65731
+  },
+  "key-8856": {
+   "area": "Guardians' Garrison",
+   "text": "Location: Guardians' Garrison\n• Found inside a treasure chest at the top of the Guardians' Garrison tower, guarded by Chief Guardian Arghanthy.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Giant%27s_Prayerbook",
+   "revision": 65734
+  },
+  "key-8857": {
+   "area": "Stormveil Castle",
+   "text": "Location: Stormveil Castle\n• Found inside a chest behind an imp statue fog wall that requires a Stonesword Key to open.\n• The cellar entrance is to the left of the courtyard when entering through the main gate and is guarded by rats.",
+   "group": "Key item",
+   "wiki": "https://eldenring.fandom.com/wiki/Godskin_Prayerbook",
+   "revision": 65733
+  },
+  "weapon-4100000": {
+   "area": "Castle Morne",
+   "text": "Location: Castle Morne\n• The Grafted Blade Greatsword is obtained upon defeating the Leonine Misbegotten at the Morne Moangrave behind Castle Morne at the southern tip of the Weeping Peninsula.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Grafted_Blade_Greatsword",
+   "revision": 73282
+  },
+  "weapon-3150000": {
+   "area": null,
+   "text": "Defeat Elemer of the Briar.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Marais_Executioner%27s_Sword",
+   "revision": 84000
+  },
+  "weapon-7100000": {
+   "area": "Church of the Eclipse",
+   "text": "Castle Sol, in the Church of the Eclipse where there is also a grace.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Eclipse_Shotel",
+   "revision": 84255
+  },
+  "weapon-2140000": {
+   "area": "Liurnia of the Lakes",
+   "text": "In a locked room at Caria Manor, Liurnia of the Lakes, which the Tarnished can jump into from above on the walkways where the Raya Lucaria Soldier puppets appear.\nMore specifically, starting from the Manor Lower Level Site of Grace walk out onto the stone walkways and take a left when they path splits in two. Follow the path as it turn to the right and look to the left when halfway across the last walkway. Search for a nearby roof to jump onto and then walk forward to find another roof further down. In one of the corners should be a ladder leading down into the inside of a tower with a chest containing the sword as well as a door leading outside.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Sword_of_Night_and_Flame",
+   "revision": 84004
+  },
+  "weapon-12200000": {
+   "area": "Crumbling Farum Azula",
+   "text": "Received upon killing Knight Bernahl in Crumbling Farum Azula.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Devourer%27s_Scepter",
+   "revision": 84361
+  },
+  "weapon-3170000": {
+   "area": "Cave of the Forlorn",
+   "text": "Received upon defeating the Misbegotten Crusader in Cave of the Forlorn, located in the Consecrated Snowfield.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Golden_Order_Greatsword",
+   "revision": 84215
+  },
+  "weapon-4080000": {
+   "area": "Redmane Castle",
+   "text": "• Obtained upon defeating the optional Misbegotten Warrior and Crucible Knight duo boss at the Redmane Castle plaza.\n• Note that this fight is only available whenever the Radahn festival isn't active. If it's currently active, it can be deactivated by defeating Starscourge Radahn and talking to Jerren once more in the chapel just before the lift down to Radahn and then reloading the area, preferably by teleporting to the Chamber Outside the Plaza Site of Grace.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Ruins_Greatsword",
+   "revision": 66583
+  },
+  "weapon-16090000": {
+   "area": "Leyndell",
+   "text": "Located in Leyndell, Royal Capital.\nExit the Erdtree Sanctuary and descend with the elevator, then jump over the street railing and down onto the building below. The spear is on top of its gigantic version.\nWarning: This item is not present in Leyndell, Ashen Capital. It must be obtained prior to defeating Maliketh, the Black Blade.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Bolt_of_Gransax",
+   "revision": 84404
+  },
+  "weapon-3090000": {
+   "area": null,
+   "text": "Received at the end of the Lunar Princess Ranni questline.",
+   "group": "Legendary Armaments",
+   "wiki": "https://eldenring.fandom.com/wiki/Dark_Moon_Greatsword",
+   "revision": 74507
+  },
+  "spirit-ash-1073999824": {
+   "area": "Tombsward Catacombs",
+   "text": "Location: Tombsward Catacombs\n• Defeat the Cemetery Shade in the Tombsward Catacombs in central Weeping Peninsula to obtain the .",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Lhutel_the_Headless",
+   "revision": 73718
+  },
+  "spirit-ash-1073997824": {
+   "area": "Sainted Hero's Grave",
+   "text": "Dropped by the Ancient Hero of Zamor in Sainted Hero's Grave.",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Knight_Kristoff",
+   "revision": 73456
+  },
+  "spirit-ash-1073941824": {
+   "area": "Ringleader's Evergaol",
+   "text": "Dropped by Alecto, Black Knife Ringleader in the Ringleader's Evergaol.",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Knife_Tiche",
+   "revision": 73528
+  },
+  "spirit-ash-1073948824": {
+   "area": "Nokron, Eternal City",
+   "text": "In a treasure chest behind a Stonesword Key imp statue in Nokron, Eternal City.",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Mimic_Tear_Ashes",
+   "revision": 83634
+  },
+  "spirit-ash-1073998824": {
+   "area": "War-Dead Catacombs",
+   "text": "Dropped by the Putrid Tree Spirit in War-Dead Catacombs.",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Redmane_Knight_Ogha",
+   "revision": 73652
+  },
+  "spirit-ash-1073964824": {
+   "area": "Elphael, Brace of the Haligtree",
+   "text": "In a treasure chest at Elphael, Brace of the Haligtree, guarded by a Cleanrot Knight. Located north of the Prayer Room grace on a rooftop that you need to jump down to from a rafter.",
+   "group": "Legendary Ashen Remains",
+   "wiki": "https://eldenring.fandom.com/wiki/Cleanrot_Knight_Finlay",
+   "revision": 73495
+  },
+  "spell-1073747934": {
+   "area": "Liurnia of the Lakes",
+   "text": "Guaranteed Drop: Liurnia of the Lakes\n• Received upon defeating Adan, Thief of Fire, the boss trapped in the Malefactor's Evergaol.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Flame_of_the_Fell_God",
+   "revision": 57312
+  },
+  "spell-1073746034": {
+   "area": "Mountaintops of the Giants",
+   "text": "Loot: Heretical Rise, Mountaintops of the Giants\n• You'll need to walk over an invisible bridge across the valley directly east of the Snow Valley Ruins Overlook Site of Grace.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Founding_Rain_of_Stars",
+   "revision": 74016
+  },
+  "spell-1073748544": {
+   "area": "Deeproot Depths",
+   "text": "Loot: Deeproot Depths\n• Elden Stars can be looted from a body at the end of a cave filled with giant ants in the Deeproot Depths, located immediately west of the Great Waterfall Crest grace, after climbing up one of the large roots.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Elden_Stars",
+   "revision": 57484
+  },
+  "spell-1073746185": {
+   "area": null,
+   "text": "Chelona's Rise, in the south-west of the Moonfolk Ruins. You'll have to solve the puzzle with the three spirit turtles. One is right next to the Rise, the other at the cliff south-east of the Lunar Estate Ruins on a ledge and the third is flying above the evergaol portal in the north-west. You'll have to start at Chelona's Rise and travel to each location by foot/horse, otherwise the turtles don't spawn.\nru:Тёмная Луна Ренни",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Ranni%27s_Dark_Moon",
+   "revision": 67359
+  },
+  "spell-1073746024": {
+   "area": "Primeval Sorcerer Azur",
+   "text": "Quest Item: Hermit Village\n• Comet Azur is obtained by interacting with Primeval Sorcerer Azur, found on the cliffs southeast of the Hermit Village in Mt. Gelmir.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Comet_Azur",
+   "revision": 66891
+  },
+  "spell-1073746044": {
+   "area": "Caelid",
+   "text": "Quest Item: Caelid\n• Acquired from Primeval Sorcerer Lusat in Sellia Hideaway. Requires the Sellian Sealbreaker from Sellen in order to access him.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Stars_of_Ruin",
+   "revision": 67383
+  },
+  "spell-1073748914": {
+   "area": "Caelid",
+   "text": "Dragon Communion: Caelid\n• Acquired from the altar at the Cathedral of Dragon Communion in Caelid for 3 Dragon Hearts after felling Elder Dragon Greyoll.",
+   "group": "Legendary Sorceries and Incantations",
+   "wiki": "https://eldenring.fandom.com/wiki/Greyoll%27s_Roar",
+   "revision": 67301
+  },
+  "talisman-536873982": {
+   "area": "Liurnia of the Lakes",
+   "text": "• Obtained from a chest in Raya Lucaria Academy in central Liurnia of the Lakes. From Debate Parlor, head out into the courtyard, and right around the building. Jump over a fence, climb a ladder, and jump through a broken window to reach an upper landing, where the chest resides.\nru:Знак Радагона",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Radagon_Icon",
+   "revision": 69404
+  },
+  "talisman-536871963": {
+   "area": "Caelid",
+   "text": "• Caelid (Fort Faroth)\nArea: on the corpse near a Rat and a Giant Rat in the barn.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Radagon%27s_Soreseal",
+   "revision": 84664
+  },
+  "talisman-536874002": {
+   "area": "Golden Lineage Evergaol",
+   "text": "• Obtained from the Golden Lineage Evergaol in southern Altus Plateau, by defeating Godefroy the Grafted.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Godfrey_Icon",
+   "revision": 81895
+  },
+  "talisman-536872052": {
+   "area": "Nokstella, Eternal City",
+   "text": "Location: Nokstella, Eternal City\n• The is the end of dungeon reward for Nokstella, Eternal City. It is looted from a treasure chest in the base of a Chair-Crypt housed within a cathedral located in the upper northwestern section of the city.\n• It is protected by a Nox Swordstress and two Mimic Tears.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Moon_of_Nokstella",
+   "revision": 74043
+  },
+  "talisman-536874915": {
+   "area": "Elphael, Brace of the Haligtree",
+   "text": "Location: Elphael, Brace of the Haligtree\n• Obtained from a chest in Elphael, Brace of the Haligtree. From Drainage Channel, head east and travel along tree roots, branches, and buttresses to reach the roof of the nearby church, which is full of Pests. Drop through a hole in the roof, and head southwest along the rafters to reach an upper platform, with the chest.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Dragoncrest_Greatshield_Talisman",
+   "revision": 85579
+  },
+  "talisman-536872133": {
+   "area": "Elphael, Brace of the Haligtree",
+   "text": "• Obtained from a chalice in southeastern Elphael, Brace of the Haligtree. The chalice resides inside a room locked by a semi-transparent fog wall, which can be unlocked by inserting one Stonesword Key into the adjacent imp statue.\n• From Elphael Inner Wall, head east to the courtyard once guarded by an Erdtree Avatar, and climb down the ladder at the southeast end of this area. Proceed southeast/clockwise through this lowermost level of Elphael to reach the fog wall.\n• Alternatively, and likely much easier, from Prayer Room proceed northeast to a buttress that can is within jump reach, use it to reach a connected pillar, drop to a ledge below that surrounds the pillar, and jump eastward from the pillar to the top of a rampart, patrolled by an Erdtree Avatar. Proceed to the southern end of this rampart, and jump over the inner railing to reach the fog wall.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Marika%27s_Soreseal",
+   "revision": 84666
+  },
+  "talisman-536873972": {
+   "area": "Crumbling Farum Azula",
+   "text": "Location: Crumbling Farum Azula\n• The is obtained from a chest in Crumbling Farum Azula, guarded by an invasion by Recusant Bernahl and three Azula Beastmen.\n• From Beside the Great Bridge, climb up to the bridge, and head north, down some stairs and eventually a ladder, to reach a long walkway, where the invasion occurs. The chest is in the tower at the end of this walkway.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Old_Lord%27s_Talisman",
+   "revision": 74143
+  },
+  "talisman-536871954": {
+   "area": "Leyndell",
+   "text": "• Obtained from a corpse in Leyndell, Ashen Capital, which can only be accessed late-game, after defeating Maliketh, the Black Blade. This area is only accessible when approaching from the Forbidden Lands. Head west into the capital from the Grand Lift of Rold, down the staircases, and to the south end of the ash-covered area, where the corpse can be found, hanging from the top of a tree root that juts out of the ground. Beware of the three Ulcerated Tree Spirits that guard the area. Hug the walls of the area as you head south to avoid them.",
+   "group": "Legendary Talismans",
+   "wiki": "https://eldenring.fandom.com/wiki/Erdtree%27s_Favor_%2B2",
+   "revision": 84641
+  }
+ }
+}
