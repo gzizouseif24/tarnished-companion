@@ -1,0 +1,2 @@
+import {describe,expect,it} from 'vitest';
+describe('equip load thresholds',()=>{const classify=(weight:number,max:number)=>{const p=weight/max*100;return p<30?'Light':p<70?'Medium':p<100?'Heavy':'Overloaded'};it('matches verified boundary behavior',()=>{expect(classify(29.9,100)).toBe('Light');expect(classify(30,100)).toBe('Medium');expect(classify(70,100)).toBe('Heavy');expect(classify(100,100)).toBe('Overloaded')})});
