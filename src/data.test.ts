@@ -53,6 +53,18 @@ describe('generated reference data', () => {
       expect(g.map.layer === 'dlc').toBe(g.dlc);
     }
   });
+  it('places dungeons and NPCs inside their map image, on the right layer', () => {
+    const placedD = dungeons.filter(d => d.map), placedN = npcs.filter(n => n.map);
+    expect(placedD.length).toBeGreaterThan(90);
+    expect(placedN.length).toBeGreaterThan(70);
+    for (const r of [...placedD, ...placedN]) {
+      const l = mapLayers[r.map!.layer];
+      expect(r.map!.x).toBeGreaterThanOrEqual(0); expect(r.map!.x).toBeLessThan(l.width);
+      expect(r.map!.y).toBeGreaterThanOrEqual(0); expect(r.map!.y).toBeLessThan(l.height);
+    }
+    for (const d of placedD) expect(d.map!.layer === 'dlc').toBe(d.dlc);
+    for (const n of placedN) expect(n.firstLocation).toBeTruthy();
+  });
   it('has a hint for every key item and legendary item', () => {
     const legendary = achievements.flatMap(a => a.items ?? []);
     const key = itemCategories.find(c => c.key === 'key')!.items.map(i => i.id);

@@ -95,15 +95,17 @@ def main():
         status="Partial (source-limited)")
     # ---------- world ----------
     d = load("dungeons"); wr = json.loads((REPORTS / "world.json").read_text())
+    mp = json.loads((REPORTS / "map_places.json").read_text())
     wiki_only_d = [i["dungeon"] for i in wr["issues"] if "dungeon" in i and "category only" in i["issue"]]
     row(cat="Dungeons", expected="In-game place-name table: map IDs m10–m43 + evergaol names; plus Fandom dungeon categories", actual=len(d), base=split(d)[0], dlc=split(d)[1],
         missing="None found in the game map registry. Fandom-only (overworld-tile) entries kept: " + ", ".join(wiki_only_d),
-        sources="In-game place names (audit), Fandom dungeon categories (CC BY-SA)", limits="Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox.",
+        sources="In-game place names (audit), Fandom dungeon categories (CC BY-SA); map positions from CreateDDy (MIT)",
+        limits=f"On the map: {mp['dungeonsPlaced']} of {mp['dungeonsTotal']} (not placed: {', '.join(mp['dungeonsUnplaced'])}). Legacy dungeons are pinned at the centre of their own Sites of Grace. Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox.",
         status="Complete (game registry)")
     n = load("npcs")
     row(cat="NPCs", expected="No authoritative total; Fandom 'NPCs' list (named characters)", actual=len(n), base=split(n)[0], dlc=split(n)[1],
         missing="Generic enemies, spirit summons and cut characters are excluded.", sources="Fandom NPCs (CC BY-SA)",
-        limits=f"Region known for {sum(1 for x in n if x.get('region'))}/{len(n)} NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game.",
+        limits=f"On the map at their first wiki-listed location: {mp['npcsPlaced']} of {mp['npcsTotal']}. Not pinned when that location is a whole region or area ({sum(1 for u in mp['npcsUnplaced'] if 'specific' in u['reason'])}, including Roundtable Hold residents) or missing ({sum(1 for u in mp['npcsUnplaced'] if 'no location' in u['reason'])}). Region known for {sum(1 for x in n if x.get('region'))}/{len(n)} NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game.",
         status="Partial (source-limited)")
     q = load("quests")
     row(cat="NPC questlines & endings", expected="No authoritative total; Gobluebro checklist", actual=len(q), base=split(q)[0], dlc=split(q)[1],

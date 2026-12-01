@@ -1,0 +1,427 @@
+{
+ "generated": "2026-12-01T16:04:27Z",
+ "dungeonsPlaced": 99,
+ "dungeonsTotal": 107,
+ "dungeonsUnplaced": [
+  "Auriza Side Tomb",
+  "Auriza Hero's Grave",
+  "Sealed Tunnel",
+  "War-Dead Catacombs",
+  "Divine Tower of Caelid",
+  "Leyndell Catacombs",
+  "Chapel of Anticipation",
+  "Carian Study Hall"
+ ],
+ "npcsPlaced": 80,
+ "npcsTotal": 182,
+ "npcsUnplaced": [
+  {
+   "name": "Abandoned Merchant",
+   "reason": "first location not a specific mapped place: Siofra River"
+  },
+  {
+   "name": "Alexander, Warrior Jar",
+   "reason": "first location not a specific mapped place: Stormhill"
+  },
+  {
+   "name": "Amy, Third Sister",
+   "reason": "first location not a specific mapped place: Swamp of Aeonia (Polyanna)"
+  },
+  {
+   "name": "Anastasia, Tarnished-Eater",
+   "reason": "first location not a specific mapped place: Caelid"
+  },
+  {
+   "name": "Aurelia",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Aureliette",
+   "reason": "first location not a specific mapped place: Stargazer's Ruins"
+  },
+  {
+   "name": "Baleful Shadow",
+   "reason": "first location not a specific mapped place: Ainsel River Main"
+  },
+  {
+   "name": "Blackguard",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Blaidd the Half-Wolf",
+   "reason": "first location not a specific mapped place: Mistwood Ruins"
+  },
+  {
+   "name": "Bloody Finger Hunter Yura",
+   "reason": "first location not a specific mapped place: South of Dragon-Burnt Ruins"
+  },
+  {
+   "name": "Bloody Finger Okina",
+   "reason": "first location not a specific mapped place: Caelid"
+  },
+  {
+   "name": "Bloody Finger Ravenmount Assassin",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Brother Corhyn",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Chief Guardian Arghanthy",
+   "reason": "first location not a specific mapped place: Mountaintops of the Giants"
+  },
+  {
+   "name": "D, Beholder of Death",
+   "reason": "first location not a specific mapped place: Siofra Aqueduct"
+  },
+  {
+   "name": "D, Hunter of the Dead",
+   "reason": "first location not a specific mapped place: West of Summonwater Village (initially)"
+  },
+  {
+   "name": "Dancer of Ranah",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Dolores the Sleeping Arrow",
+   "reason": "first location not a specific mapped place: Three Sisters"
+  },
+  {
+   "name": "Drake Warrior Igon",
+   "reason": "first location not a specific mapped place: Gravesite Plain"
+  },
+  {
+   "name": "Dryleaf Dane",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Dung Eater",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Eleonora, Violet Bloody Finger",
+   "reason": "first location not a specific mapped place: Altus Plateau"
+  },
+  {
+   "name": "Ensha of the Royal Remains",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Esgar, Priest of Blood",
+   "reason": "first location not a specific mapped place: Leyndell Catacombs"
+  },
+  {
+   "name": "Fia's Champions",
+   "reason": "first location not a specific mapped place: Deeproot Depths"
+  },
+  {
+   "name": "Fia, Deathbed Companion",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Finger Maiden",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Finger Maiden Hyetta",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Finger Maiden Therolina",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Finger Reader Crone",
+   "reason": "first location not a specific mapped place: 8 (see list)"
+  },
+  {
+   "name": "Finger Reader Enia",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Flame Guardian",
+   "reason": "first location not a specific mapped place: Guardians' Garrison"
+  },
+  {
+   "name": "Forager Brood",
+   "reason": "first location not a specific mapped place: Realm of Shadow"
+  },
+  {
+   "name": "Godwyn's Wet Nurse",
+   "reason": "first location not a specific mapped place: 8 (see list)"
+  },
+  {
+   "name": "Great Horned Tragoth",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Great Jar",
+   "reason": "first location not a specific mapped place: Caelid"
+  },
+  {
+   "name": "Hermit Merchant (Ainsel River)",
+   "reason": "first location not a specific mapped place: Uhl Palace Ruins"
+  },
+  {
+   "name": "Hermit Merchant (Mountaintops of the Giants)",
+   "reason": "first location not a specific mapped place: Mountaintops of the Giants"
+  },
+  {
+   "name": "Igon",
+   "reason": "first location not a specific mapped place: Gravesite Plain"
+  },
+  {
+   "name": "Imprisoned Merchant",
+   "reason": "first location not a specific mapped place: Mohgwyn Dynasty Mausoleum"
+  },
+  {
+   "name": "Inquisitor Ghiza",
+   "reason": "first location not a specific mapped place: Mt. Gelmir"
+  },
+  {
+   "name": "Isolated Merchant (Dragonbarrow)",
+   "reason": "first location not a specific mapped place: Isolated Merchant's Shack (Dragonbarrow)"
+  },
+  {
+   "name": "Isolated Merchant (Weeping Peninsula)",
+   "reason": "first location not a specific mapped place: Isolated Merchant's Shack (Weeping Peninsula)"
+  },
+  {
+   "name": "Jarwight",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Juno Hoslow, Knight of Blood",
+   "reason": "first location not a specific mapped place: Mountaintops of the Giants"
+  },
+  {
+   "name": "Keeper of Forbidden Lands",
+   "reason": "first location not a specific mapped place: 8 (see list)"
+  },
+  {
+   "name": "Kenneth Haight, Limgrave Heir",
+   "reason": "first location not a specific mapped place: Ruined structure east of Artist's Shack"
+  },
+  {
+   "name": "Knight Diallos",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Knight of the Great Jar",
+   "reason": "first location not a specific mapped place: Caelid"
+  },
+  {
+   "name": "Knight of the Solitary Gaol",
+   "reason": "first location not a specific mapped place: Western Nameless Mausoleum"
+  },
+  {
+   "name": "Lightseeker Hyetta",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Logur, the Beast Claw",
+   "reason": "first location not a specific mapped place: Gravesite Plain"
+  },
+  {
+   "name": "Mad Tongue Alberich",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Madding Hand",
+   "reason": "first location not a specific mapped place: Abyssal Woods"
+  },
+  {
+   "name": "Maleigh Marais, Shaded Castle Castellan",
+   "reason": "first location not a specific mapped place: West of the Shaded Castle"
+  },
+  {
+   "name": "Mary, Eldest Sister",
+   "reason": "first location not a specific mapped place: Swamp of Aeonia (Polyanna)"
+  },
+  {
+   "name": "Maureen, Second Sister",
+   "reason": "first location not a specific mapped place: Swamp of Aeonia (Polyanna)"
+  },
+  {
+   "name": "Melina",
+   "reason": "first location not a specific mapped place: Sites of Grace"
+  },
+  {
+   "name": "Moongrum, Carian Knight",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Nameless White Mask",
+   "reason": "first location not a specific mapped place: Mohgwyn Dynasty Mausoleum, Siofra River"
+  },
+  {
+   "name": "Nomadic Merchant (Altus Plateau)",
+   "reason": "first location not a specific mapped place: Altus Plateau"
+  },
+  {
+   "name": "Nomadic Merchant (Limgrave, east)",
+   "reason": "first location not a specific mapped place: Limgrave, eastern Mistwood"
+  },
+  {
+   "name": "Nomadic Merchant (Limgrave, west)",
+   "reason": "first location not a specific mapped place: Limgrave (west)"
+  },
+  {
+   "name": "Nomadic Merchant (Liurnia, west)",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes (west)"
+  },
+  {
+   "name": "Nomadic Merchant (Mt. Gelmir)",
+   "reason": "first location not a specific mapped place: Mt. Gelmir"
+  },
+  {
+   "name": "Okina",
+   "reason": "first location not a specific mapped place: Caelid"
+  },
+  {
+   "name": "Painter Spirit",
+   "reason": "first location not a specific mapped place: 10 (see list)"
+  },
+  {
+   "name": "Pidia, Carian Servant",
+   "reason": "first location not a specific mapped place: Caria Manor"
+  },
+  {
+   "name": "Polyanna, Youngest Sister",
+   "reason": "first location not a specific mapped place: Swamp of Aeonia (Polyanna)"
+  },
+  {
+   "name": "Potentate Diallos",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Preceptor Miriam",
+   "reason": "first location not a specific mapped place: Carian Study Hall, Liurnia of the Lakes"
+  },
+  {
+   "name": "Preceptor Seluvis",
+   "reason": "first location not a specific mapped place: Seluvis's Rise, Three Sisters"
+  },
+  {
+   "name": "Primeval Sorcerer Azur",
+   "reason": "first location not a specific mapped place: Mt. Gelmir"
+  },
+  {
+   "name": "Rakshasa",
+   "reason": "first location not a specific mapped place: Eastern Nameless Mausoleum"
+  },
+  {
+   "name": "Recusant Henricus",
+   "reason": "first location not a specific mapped place: Limgrave Colosseum"
+  },
+  {
+   "name": "Red Bear",
+   "reason": "first location not a specific mapped place: Northern Nameless Mausoleum"
+  },
+  {
+   "name": "Redmane Freyja",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Rileigh the Idle",
+   "reason": "first location not a specific mapped place: Altus Plateau"
+  },
+  {
+   "name": "Rya the Scout",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Sage Gowry",
+   "reason": "first location not a specific mapped place: Gowry's Shack"
+  },
+  {
+   "name": "Sanguine Noble",
+   "reason": "first location not a specific mapped place: Mountaintops of the Giants"
+  },
+  {
+   "name": "Scribe Corhyn",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Shabriri",
+   "reason": "first location not a specific mapped place: Mountaintops of the Giants"
+  },
+  {
+   "name": "Sir Gideon Ofnir, the All-Knowing",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Smithing Master Hewg",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "Smithing Master Iji",
+   "reason": "first location not a specific mapped place: Kingsrealm Ruins"
+  },
+  {
+   "name": "Sorcerer Thops",
+   "reason": "first location not a specific mapped place: Entrance to Church of Irith"
+  },
+  {
+   "name": "Stranded Souls",
+   "reason": "first location not a specific mapped place: Lands Between"
+  },
+  {
+   "name": "Swordhand of Night Anna",
+   "reason": "first location not a specific mapped place: Rabbath's Rise"
+  },
+  {
+   "name": "Swordhand of Night Jolán",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "The Noble Goldmask",
+   "reason": "first location not a specific mapped place: Altus Plateau"
+  },
+  {
+   "name": "Torrent",
+   "reason": "no location on wiki page"
+  },
+  {
+   "name": "Twin Maiden Husks",
+   "reason": "first location not a specific mapped place: Roundtable Hold"
+  },
+  {
+   "name": "War Counselor Iji",
+   "reason": "first location not a specific mapped place: Kingsrealm Ruins"
+  },
+  {
+   "name": "White Mask Varré",
+   "reason": "first location not a specific mapped place: Limgrave"
+  },
+  {
+   "name": "Yura, Hunter of Bloody Fingers",
+   "reason": "first location not a specific mapped place: South of Dragon-Burnt Ruins"
+  },
+  {
+   "name": "Zorayas the Scout",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "White-Faced Varré",
+   "reason": "first location not a specific mapped place: Limgrave"
+  },
+  {
+   "name": "Thops",
+   "reason": "first location not a specific mapped place: Entrance to Church of Irith"
+  },
+  {
+   "name": "Blackguard Big Boggart",
+   "reason": "first location not a specific mapped place: Liurnia of the Lakes"
+  },
+  {
+   "name": "Seluvis",
+   "reason": "first location not a specific mapped place: Seluvis's Rise, Three Sisters"
+  },
+  {
+   "name": "Puppet of Anna",
+   "reason": "first location not a specific mapped place: Rabbath's Rise"
+  }
+ ]
+}

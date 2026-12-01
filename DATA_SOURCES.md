@@ -9,7 +9,7 @@ All reference data is produced by the pipeline in `pipeline/`, which runs agains
 | [CyberGiant7/Elden-Ring-Automatic-Checklist](https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist) | `be4060d` | MIT | Yes | Game-ID lists for weapons, armor, talismans, Ashes of War, spells, Spirit Ashes, crystal tears, gestures, cookbooks, bell bearings, whetblades, Sites of Grace; boss-defeat flags |
 | [Gobluebro/Elden-Ring-Checklist](https://github.com/Gobluebro/Elden-Ring-Checklist) | `4682d46` | MIT | Yes | Quest steps, collectible pickup locations, legendary-item achievement requirements; boss cross-check |
 | [Elden Ring Wiki on Fandom](https://eldenring.fandom.com) (MediaWiki API) | page revision IDs are stored with each record | CC BY-SA 3.0 | Yes, attributed | Boss encounter list, boss drops/runes, armor sets, key items, NPC index, dungeon categories, achievements |
-| [CreateDDy/EldenRing_MapInteractive](https://github.com/CreateDDy/EldenRing_MapInteractive) | `d91f036` | MIT | Yes | Site of Grace and dungeon positions on the world-map images |
+| [CreateDDy/EldenRing_MapInteractive](https://github.com/CreateDDy/EldenRing_MapInteractive) | `d91f036` | MIT | Yes | Site of Grace, dungeon and evergaol positions on the world-map images |
 | World-map images (Elden Ring Wiki files) | image timestamps recorded in `public/maps/manifest.json` | FromSoftware artwork | **No.** Downloaded locally by `npm run maps`; `public/maps/` and `dist/maps/` are git-ignored | Background for the grace map |
 | [The Grand Archives CT](https://github.com/The-Grand-Archives/Elden-Ring-CT-TGA) | `393c439` | none stated | **No** (audit only) | Boss, grace, cookbook, bell-bearing and whetblade flag tables used to verify completeness |
 | [soulsmods/Paramdex](https://github.com/soulsmods/Paramdex) | `ff7245e` | none stated | **No** (audit only) | `GameAreaParam` boss-arena registry used to verify boss completeness |
@@ -28,6 +28,8 @@ Sources that were evaluated and not used:
 - **Lands Between and Underground:** grace positions are fitted with an affine transform to the 38 graces that also appear on the wiki's own interactive map (`Map:Lands Between`). The median error is 10.8 px on a 9,644 px image. The underground map shares the same frame (identical dimensions, checked visually).
 - **Realm of Shadow:** positions use a uniform-scale fit, chosen so that all 94 DLC graces land on land, with ties broken by nearby wiki markers (`pipeline/calibrate_dlc.py`, parameters stored in `pipeline/sources.json`). They are accurate to within a few hundred image pixels, and the app labels this layer as approximate.
 - **Removed graces:** graces with no known position are removed and listed in `DATA_COVERAGE.md`.
+- **Dungeons (`build_map_places.py`):** placed from the same position data, otherwise at a Site of Grace of the same name, otherwise (legacy dungeons) at the centre of their own graces.
+- **NPCs:** placed at the *first* location in their wiki infobox, only when that names a specific place on the map. That place can be a grace, a dungeon, a sub-area with its own graces, or a place whose graces are named after it ("Redmane Castle" → "Redmane Castle Plaza"). Places whose name repeats (e.g. two "Artist's Shack") are resolved by the NPC's region, or left unpinned. Region-only locations are never pinned.
 
 ## Item hints
 

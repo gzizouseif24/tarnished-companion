@@ -1,6 +1,6 @@
 # Dataset coverage
 
-Generated 2026-12-01T15:35:23Z by `pipeline/audit.py`. Do not edit by hand: run `python3 pipeline/run.py`.
+Generated 2026-12-01T16:04:27Z by `pipeline/audit.py`. Do not edit by hand: run `python3 pipeline/run.py`.
 
 **Status vocabulary**
 
@@ -117,14 +117,14 @@ Generated 2026-12-01T15:35:23Z by `pipeline/audit.py`. Do not edit by hand: run 
 ### Dungeons
 
 - **Missing / excluded:** None found in the game map registry. Fandom-only (overworld-tile) entries kept: Castle Ensis, Lake of Rot, Miquella's Haligtree, Shadow Keep, Church District, Leyndell Catacombs, Subterranean Inquisition Chamber, Fringefolk Hero's Grave, Divine Tower of Liurnia, Divine Tower of West Altus
-- **Sources:** In-game place names (audit), Fandom dungeon categories (CC BY-SA)
-- **Known limitations:** Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox.
+- **Sources:** In-game place names (audit), Fandom dungeon categories (CC BY-SA); map positions from CreateDDy (MIT)
+- **Known limitations:** On the map: 99 of 107 (not placed: Auriza Side Tomb, Auriza Hero's Grave, Sealed Tunnel, War-Dead Catacombs, Divine Tower of Caelid, Leyndell Catacombs, Chapel of Anticipation, Carian Study Hall). Legacy dungeons are pinned at the centre of their own Sites of Grace. Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox.
 
 ### NPCs
 
 - **Missing / excluded:** Generic enemies, spirit summons and cut characters are excluded.
 - **Sources:** Fandom NPCs (CC BY-SA)
-- **Known limitations:** Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game.
+- **Known limitations:** On the map at their first wiki-listed location: 80 of 182. Not pinned when that location is a whole region or area (93, including Roundtable Hold residents) or missing (9). Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game.
 
 ### NPC questlines & endings
 

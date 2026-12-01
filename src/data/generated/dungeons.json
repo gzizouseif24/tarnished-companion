@@ -1,7 +1,7 @@
 {
  "meta": {
   "dataset": "dungeons",
-  "generated": "2026-12-01T15:35:22Z",
+  "generated": "2026-12-01T16:04:25Z",
   "sources": {
    "game": "In-game place-name table (map IDs m10–m43, evergaol names)",
    "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — dungeon categories"
@@ -24,7 +24,6 @@
    "bosses": [
     "boss-30130800"
    ],
-   "map": "m30_13",
    "wiki": "https://eldenring.fandom.com/wiki/Auriza_Side_Tomb"
   },
   {
@@ -42,8 +41,13 @@
    "bosses": [
     "boss-30120800"
    ],
-   "map": "m30_12",
-   "wiki": "https://eldenring.fandom.com/wiki/Unsightly_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Unsightly_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 2154,
+    "y": 3312,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-perfumers-grotto",
@@ -60,8 +64,13 @@
    "bosses": [
     "boss-31180800"
    ],
-   "map": "m31_18",
-   "wiki": "https://eldenring.fandom.com/wiki/Perfumer%27s_Grotto"
+   "wiki": "https://eldenring.fandom.com/wiki/Perfumer%27s_Grotto",
+   "map": {
+    "layer": "surface",
+    "x": 3518,
+    "y": 3434,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-sages-cave",
@@ -79,8 +88,13 @@
     "boss-31190800",
     "boss-31190850"
    ],
-   "map": "m31_19",
-   "wiki": "https://eldenring.fandom.com/wiki/Sage%27s_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Sage%27s_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2522,
+    "y": 3277,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-divine-tower-of-west-altus",
@@ -96,7 +110,13 @@
    "bosses": [
     "boss-34120800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_West_Altus"
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_West_Altus",
+   "map": {
+    "layer": "surface",
+    "x": 3929,
+    "y": 4060,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-golden-lineage-evergaol",
@@ -113,7 +133,13 @@
    "bosses": [
     "boss-1039500800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Golden_Lineage_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Golden_Lineage_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 2883,
+    "y": 3803,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-auriza-heros-grave",
@@ -130,7 +156,6 @@
    "bosses": [
     "boss-30100800"
    ],
-   "map": "m30_10",
    "wiki": "https://eldenring.fandom.com/wiki/Auriza_Hero%27s_Grave"
   },
   {
@@ -148,8 +173,13 @@
    "bosses": [
     "boss-30080800"
    ],
-   "map": "m30_08",
-   "wiki": "https://eldenring.fandom.com/wiki/Sainted_Hero%27s_Grave"
+   "wiki": "https://eldenring.fandom.com/wiki/Sainted_Hero%27s_Grave",
+   "map": {
+    "layer": "surface",
+    "x": 3251,
+    "y": 3190,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-altus-tunnel",
@@ -166,8 +196,13 @@
    "bosses": [
     "boss-32050800"
    ],
-   "map": "m32_05",
-   "wiki": "https://eldenring.fandom.com/wiki/Altus_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Altus_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 3418,
+    "y": 3145,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-old-altus-tunnel",
@@ -184,8 +219,13 @@
    "bosses": [
     "boss-32040800"
    ],
-   "map": "m32_04",
-   "wiki": "https://eldenring.fandom.com/wiki/Old_Altus_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Old_Altus_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 2793,
+    "y": 3040,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-sealed-tunnel",
@@ -200,7 +240,6 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "map": "m34_12",
    "wiki": "https://eldenring.fandom.com/wiki/Sealed_Tunnel"
   },
   {
@@ -218,8 +257,13 @@
    "bosses": [
     "boss-30150800"
    ],
-   "map": "m30_15",
-   "wiki": "https://eldenring.fandom.com/wiki/Caelid_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Caelid_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 5370,
+    "y": 7232,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-minor-erdtree-catacombs",
@@ -236,8 +280,13 @@
    "bosses": [
     "boss-30140800"
    ],
-   "map": "m30_14",
-   "wiki": "https://eldenring.fandom.com/wiki/Minor_Erdtree_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Minor_Erdtree_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 4972,
+    "y": 6196,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-war-dead-catacombs",
@@ -254,7 +303,6 @@
    "bosses": [
     "boss-30160800"
    ],
-   "map": "m30_16",
    "wiki": "https://eldenring.fandom.com/wiki/War-Dead_Catacombs"
   },
   {
@@ -272,8 +320,13 @@
    "bosses": [
     "boss-31200800"
    ],
-   "map": "m31_20",
-   "wiki": "https://eldenring.fandom.com/wiki/Abandoned_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Abandoned_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 6361,
+    "y": 6120,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-dragonbarrow-cave",
@@ -290,8 +343,13 @@
    "bosses": [
     "boss-31100800"
    ],
-   "map": "m31_10",
-   "wiki": "https://eldenring.fandom.com/wiki/Dragonbarrow_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Dragonbarrow_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 6023,
+    "y": 6180,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-gaol-cave",
@@ -308,8 +366,13 @@
    "bosses": [
     "boss-31210800"
    ],
-   "map": "m31_21",
-   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4942,
+    "y": 6764,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-sellia-hideaway",
@@ -326,8 +389,13 @@
    "bosses": [
     "boss-31110800"
    ],
-   "map": "m31_11",
-   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Hideaway"
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Hideaway",
+   "map": {
+    "layer": "surface",
+    "x": 5896,
+    "y": 6453,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-divine-tower-of-caelid",
@@ -344,7 +412,6 @@
    "bosses": [
     "boss-34130800"
    ],
-   "map": "m34_13",
    "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Caelid"
   },
   {
@@ -360,8 +427,13 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m34_15",
-   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Divine_Tower"
+   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Divine_Tower",
+   "map": {
+    "layer": "surface",
+    "x": 6012,
+    "y": 4810,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-sellia-evergaol",
@@ -376,7 +448,13 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 5432,
+    "y": 6534,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-gael-tunnel",
@@ -393,8 +471,13 @@
    "bosses": [
     "boss-32070800"
    ],
-   "map": "m32_07",
-   "wiki": "https://eldenring.fandom.com/wiki/Gael_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Gael_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 4805,
+    "y": 6464,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-sellia-crystal-tunnel",
@@ -411,8 +494,13 @@
    "bosses": [
     "boss-32080800"
    ],
-   "map": "m32_08",
-   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Crystal_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Crystal_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 5527,
+    "y": 6394,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-consecrated-snowfield-catacombs",
@@ -429,8 +517,13 @@
    "bosses": [
     "boss-30190800"
    ],
-   "map": "m30_19",
-   "wiki": "https://eldenring.fandom.com/wiki/Consecrated_Snowfield_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Consecrated_Snowfield_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 5706,
+    "y": 2485,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-cave-of-the-forlorn",
@@ -447,8 +540,13 @@
    "bosses": [
     "boss-31120800"
    ],
-   "map": "m31_12",
-   "wiki": "https://eldenring.fandom.com/wiki/Cave_of_the_Forlorn"
+   "wiki": "https://eldenring.fandom.com/wiki/Cave_of_the_Forlorn",
+   "map": {
+    "layer": "surface",
+    "x": 5723,
+    "y": 2130,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-yelough-anix-tunnel",
@@ -465,8 +563,13 @@
    "bosses": [
     "boss-32110800"
    ],
-   "map": "m32_11",
-   "wiki": "https://eldenring.fandom.com/wiki/Yelough_Anix_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Yelough_Anix_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 5072,
+    "y": 2509,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-crumbling-farum-azula",
@@ -485,8 +588,13 @@
     "boss-13000850",
     "boss-13000800"
    ],
-   "map": "m13_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Crumbling_Farum_Azula"
+   "wiki": "https://eldenring.fandom.com/wiki/Crumbling_Farum_Azula",
+   "map": {
+    "layer": "surface",
+    "x": 8540,
+    "y": 4448,
+    "how": "centre of its 11 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-leyndell-catacombs",
@@ -518,8 +626,13 @@
     "boss-11050800",
     "boss-11050850"
    ],
-   "map": "m11_05",
-   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Ashen_Capital"
+   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Ashen_Capital",
+   "map": {
+    "layer": "surface",
+    "x": 4393,
+    "y": 3584,
+    "how": "centre of its 6 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-leyndell-royal-capital",
@@ -537,8 +650,13 @@
     "boss-11000850",
     "boss-11000800"
    ],
-   "map": "m11_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Royal_Capital"
+   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Royal_Capital",
+   "map": {
+    "layer": "surface",
+    "x": 4343,
+    "y": 3586,
+    "how": "centre of its 9 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-stone-platform",
@@ -555,8 +673,13 @@
    "bosses": [
     "boss-19000800"
    ],
-   "map": "m19_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Stone_Platform"
+   "wiki": "https://eldenring.fandom.com/wiki/Stone_Platform",
+   "map": {
+    "layer": "surface",
+    "x": 4681,
+    "y": 3911,
+    "how": "centre of its 1 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-subterranean-shunning-grounds",
@@ -574,8 +697,13 @@
     "boss-35000850",
     "boss-35000800"
    ],
-   "map": "m35_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Shunning-Grounds"
+   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Shunning-Grounds",
+   "map": {
+    "layer": "surface",
+    "x": 4506,
+    "y": 3432,
+    "how": "centre of its 4 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-deathtouched-catacombs",
@@ -592,8 +720,13 @@
    "bosses": [
     "boss-30110800"
    ],
-   "map": "m30_11",
-   "wiki": "https://eldenring.fandom.com/wiki/Deathtouched_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Deathtouched_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 3867,
+    "y": 6486,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-murkwater-catacombs",
@@ -610,8 +743,13 @@
    "bosses": [
     "boss-30040800"
    ],
-   "map": "m30_04",
-   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 4063,
+    "y": 6739,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-stormfoot-catacombs",
@@ -628,8 +766,13 @@
    "bosses": [
     "boss-30020800"
    ],
-   "map": "m30_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Stormfoot_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Stormfoot_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 3508,
+    "y": 7067,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-coastal-cave",
@@ -646,8 +789,13 @@
    "bosses": [
     "boss-31150800"
    ],
-   "map": "m31_15",
-   "wiki": "https://eldenring.fandom.com/wiki/Coastal_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Coastal_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 3490,
+    "y": 7329,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-groveside-cave",
@@ -664,8 +812,13 @@
    "bosses": [
     "boss-31030800"
    ],
-   "map": "m31_03",
-   "wiki": "https://eldenring.fandom.com/wiki/Groveside_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Groveside_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 3638,
+    "y": 7052,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-highroad-cave",
@@ -682,8 +835,13 @@
    "bosses": [
     "boss-31170800"
    ],
-   "map": "m31_17",
-   "wiki": "https://eldenring.fandom.com/wiki/Highroad_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Highroad_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4015,
+    "y": 6425,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-murkwater-cave",
@@ -700,8 +858,13 @@
    "bosses": [
     "boss-31000800"
    ],
-   "map": "m31_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4048,
+    "y": 6979,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-divine-tower-of-limgrave",
@@ -716,8 +879,13 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m34_10",
-   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Limgrave"
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Limgrave",
+   "map": {
+    "layer": "surface",
+    "x": 4254,
+    "y": 6212,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-forlorn-hound-evergaol",
@@ -734,7 +902,13 @@
    "bosses": [
     "boss-1044350800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Forlorn_Hound_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Forlorn_Hound_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 4208,
+    "y": 7669,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-stormhill-evergaol",
@@ -751,7 +925,13 @@
    "bosses": [
     "boss-1042370800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Stormhill_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Stormhill_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 3644,
+    "y": 7002,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-fringefolk-heros-grave",
@@ -765,7 +945,13 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Fringefolk_Hero%27s_Grave"
+   "wiki": "https://eldenring.fandom.com/wiki/Fringefolk_Hero%27s_Grave",
+   "map": {
+    "layer": "surface",
+    "x": 3763,
+    "y": 7314,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-chapel-of-anticipation",
@@ -782,7 +968,6 @@
    "bosses": [
     "boss-10010800"
    ],
-   "map": "m10_01",
    "wiki": "https://eldenring.fandom.com/wiki/Chapel_of_Anticipation"
   },
   {
@@ -800,8 +985,13 @@
    "bosses": [
     "boss-10000800"
    ],
-   "map": "m10_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Stormveil_Castle"
+   "wiki": "https://eldenring.fandom.com/wiki/Stormveil_Castle",
+   "map": {
+    "layer": "surface",
+    "x": 3132,
+    "y": 6667,
+    "how": "centre of its 7 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-stranded-graveyard",
@@ -818,8 +1008,13 @@
    "bosses": [
     "boss-18000850"
    ],
-   "map": "m18_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Stranded_Graveyard"
+   "wiki": "https://eldenring.fandom.com/wiki/Stranded_Graveyard",
+   "map": {
+    "layer": "surface",
+    "x": 3777,
+    "y": 7353,
+    "how": "centre of its 1 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-limgrave-tunnels",
@@ -836,8 +1031,13 @@
    "bosses": [
     "boss-32010800"
    ],
-   "map": "m32_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Limgrave_Tunnels"
+   "wiki": "https://eldenring.fandom.com/wiki/Limgrave_Tunnels",
+   "map": {
+    "layer": "surface",
+    "x": 3836,
+    "y": 7050,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-black-knife-catacombs",
@@ -855,8 +1055,13 @@
     "boss-30050850",
     "boss-30050800"
    ],
-   "map": "m30_05",
-   "wiki": "https://eldenring.fandom.com/wiki/Black_Knife_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Knife_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 2867,
+    "y": 4113,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-cliffbottom-catacombs",
@@ -873,8 +1078,13 @@
    "bosses": [
     "boss-30060800"
    ],
-   "map": "m30_06",
-   "wiki": "https://eldenring.fandom.com/wiki/Cliffbottom_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Cliffbottom_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 3051,
+    "y": 5960,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-roads-end-catacombs",
@@ -891,8 +1101,13 @@
    "bosses": [
     "boss-30030800"
    ],
-   "map": "m30_03",
-   "wiki": "https://eldenring.fandom.com/wiki/Road%27s_End_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Road%27s_End_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 1377,
+    "y": 5473,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-academy-crystal-cave",
@@ -909,8 +1124,13 @@
    "bosses": [
     "boss-31060800"
    ],
-   "map": "m31_06",
-   "wiki": "https://eldenring.fandom.com/wiki/Academy_Crystal_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Crystal_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 1730,
+    "y": 4865,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-lakeside-crystal-cave",
@@ -927,8 +1147,13 @@
    "bosses": [
     "boss-31050800"
    ],
-   "map": "m31_05",
-   "wiki": "https://eldenring.fandom.com/wiki/Lakeside_Crystal_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Lakeside_Crystal_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2313,
+    "y": 5975,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-stillwater-cave",
@@ -945,8 +1170,13 @@
    "bosses": [
     "boss-31040800"
    ],
-   "map": "m31_04",
-   "wiki": "https://eldenring.fandom.com/wiki/Stillwater_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Stillwater_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2956,
+    "y": 6289,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-carian-study-hall",
@@ -960,7 +1190,6 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "map": "m34_11",
    "wiki": "https://eldenring.fandom.com/wiki/Carian_Study_Hall"
   },
   {
@@ -975,7 +1204,13 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Liurnia"
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Liurnia",
+   "map": {
+    "layer": "surface",
+    "x": 3360,
+    "y": 5132,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-cuckoos-evergaol",
@@ -992,7 +1227,13 @@
    "bosses": [
     "boss-1033450800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Cuckoo%27s_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Cuckoo%27s_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 1373,
+    "y": 5029,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-malefactors-evergaol",
@@ -1009,7 +1250,13 @@
    "bosses": [
     "boss-1038410800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Malefactor%27s_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Malefactor%27s_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 2680,
+    "y": 6119,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-ringleaders-evergaol",
@@ -1024,7 +1271,13 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Ringleader%27s_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Ringleader%27s_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 1372,
+    "y": 5697,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-royal-grave-evergaol",
@@ -1041,7 +1294,13 @@
    "bosses": [
     "boss-1036500800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Royal_Grave_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Royal_Grave_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 2281,
+    "y": 3689,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-academy-of-raya-lucaria",
@@ -1059,8 +1318,13 @@
     "boss-14000850",
     "boss-14000800"
    ],
-   "map": "m14_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Academy_of_Raya_Lucaria"
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_of_Raya_Lucaria",
+   "map": {
+    "layer": "surface",
+    "x": 1890,
+    "y": 4925,
+    "how": "centre of its 4 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-ruin-strewn-precipice",
@@ -1077,8 +1341,13 @@
    "bosses": [
     "boss-39200800"
    ],
-   "map": "m39_20",
-   "wiki": "https://eldenring.fandom.com/wiki/Ruin-Strewn_Precipice"
+   "wiki": "https://eldenring.fandom.com/wiki/Ruin-Strewn_Precipice",
+   "map": {
+    "layer": "surface",
+    "x": 2569,
+    "y": 3611,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-raya-lucaria-crystal-tunnel",
@@ -1095,8 +1364,13 @@
    "bosses": [
     "boss-32020800"
    ],
-   "map": "m32_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Raya_Lucaria_Crystal_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Raya_Lucaria_Crystal_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 2312,
+    "y": 4452,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-elphael-brace-of-the-haligtree",
@@ -1111,8 +1385,13 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "map": "m15_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Elphael%2C_Brace_of_the_Haligtree"
+   "wiki": "https://eldenring.fandom.com/wiki/Elphael%2C_Brace_of_the_Haligtree",
+   "map": {
+    "layer": "surface",
+    "x": 5701,
+    "y": 846,
+    "how": "centre of its 5 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-miquellas-haligtree",
@@ -1129,7 +1408,13 @@
     "boss-15000850",
     "boss-15000800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Miquella%27s_Haligtree"
+   "wiki": "https://eldenring.fandom.com/wiki/Miquella%27s_Haligtree",
+   "map": {
+    "layer": "surface",
+    "x": 5698,
+    "y": 1142,
+    "how": "centre of its 4 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-giants-mountaintop-catacombs",
@@ -1146,8 +1431,13 @@
    "bosses": [
     "boss-30180800"
    ],
-   "map": "m30_18",
-   "wiki": "https://eldenring.fandom.com/wiki/Giants%27_Mountaintop_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Giants%27_Mountaintop_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 5812,
+    "y": 2792,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-hidden-path-to-the-haligtree",
@@ -1164,8 +1454,13 @@
    "bosses": [
     "boss-30200800"
    ],
-   "map": "m30_20",
-   "wiki": "https://eldenring.fandom.com/wiki/Hidden_Path_to_the_Haligtree"
+   "wiki": "https://eldenring.fandom.com/wiki/Hidden_Path_to_the_Haligtree",
+   "map": {
+    "layer": "surface",
+    "x": 5399,
+    "y": 2792,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-spiritcallers-cave",
@@ -1182,8 +1477,13 @@
    "bosses": [
     "boss-31220800"
    ],
-   "map": "m31_22",
-   "wiki": "https://eldenring.fandom.com/wiki/Spiritcaller_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Spiritcaller_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 6530,
+    "y": 2064,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-divine-tower-of-east-altus",
@@ -1200,8 +1500,13 @@
    "bosses": [
     "boss-34140850"
    ],
-   "map": "m34_14",
-   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_East_Altus"
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_East_Altus",
+   "map": {
+    "layer": "surface",
+    "x": 5145,
+    "y": 3861,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-lord-contenders-evergaol",
@@ -1218,7 +1523,13 @@
    "bosses": [
     "boss-1053560800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Lord_Contender%27s_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_Contender%27s_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 6512,
+    "y": 2265,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-giant-conquering-heros-grave",
@@ -1235,8 +1546,13 @@
    "bosses": [
     "boss-30170800"
    ],
-   "map": "m30_17",
-   "wiki": "https://eldenring.fandom.com/wiki/Giant-Conquering_Hero%27s_Grave"
+   "wiki": "https://eldenring.fandom.com/wiki/Giant-Conquering_Hero%27s_Grave",
+   "map": {
+    "layer": "surface",
+    "x": 5696,
+    "y": 2811,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-wyndham-catacombs",
@@ -1253,8 +1569,13 @@
    "bosses": [
     "boss-30070800"
    ],
-   "map": "m30_07",
-   "wiki": "https://eldenring.fandom.com/wiki/Wyndham_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Wyndham_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 2618,
+    "y": 3064,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-seethewater-cave",
@@ -1271,8 +1592,13 @@
    "bosses": [
     "boss-31070800"
    ],
-   "map": "m31_07",
-   "wiki": "https://eldenring.fandom.com/wiki/Seethewater_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Seethewater_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2442,
+    "y": 2800,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-subterranean-inquisition-chamber",
@@ -1286,7 +1612,13 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Inquisition_Chamber"
+   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Inquisition_Chamber",
+   "map": {
+    "layer": "surface",
+    "x": 2372,
+    "y": 2981,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-volcano-cave",
@@ -1303,8 +1635,13 @@
    "bosses": [
     "boss-31090800"
    ],
-   "map": "m31_09",
-   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2367,
+    "y": 2475,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-gelmir-heros-grave",
@@ -1321,8 +1658,13 @@
    "bosses": [
     "boss-30090800"
    ],
-   "map": "m30_09",
-   "wiki": "https://eldenring.fandom.com/wiki/Gelmir_Hero%27s_Grave"
+   "wiki": "https://eldenring.fandom.com/wiki/Gelmir_Hero%27s_Grave",
+   "map": {
+    "layer": "surface",
+    "x": 2539,
+    "y": 2920,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-volcano-manor",
@@ -1339,8 +1681,13 @@
    "bosses": [
     "boss-16000850"
    ],
-   "map": "m16_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Manor"
+   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Manor",
+   "map": {
+    "layer": "surface",
+    "x": 2235,
+    "y": 2873,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-lake-of-rot",
@@ -1357,7 +1704,13 @@
     "boss-12040800",
     "boss-12010850"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Lake_of_Rot"
+   "wiki": "https://eldenring.fandom.com/wiki/Lake_of_Rot",
+   "map": {
+    "layer": "underground",
+    "x": 1761,
+    "y": 4819,
+    "how": "centre of its 2 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-ainsel-river-main",
@@ -1371,8 +1724,13 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m12_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Ainsel_River_Main"
+   "wiki": "https://eldenring.fandom.com/wiki/Ainsel_River_Main",
+   "map": {
+    "layer": "underground",
+    "x": 2462,
+    "y": 4254,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-deeproot-depths",
@@ -1390,8 +1748,13 @@
     "boss-12030800",
     "boss-12030850"
    ],
-   "map": "m12_03",
-   "wiki": "https://eldenring.fandom.com/wiki/Deeproot_Depths"
+   "wiki": "https://eldenring.fandom.com/wiki/Deeproot_Depths",
+   "map": {
+    "layer": "underground",
+    "x": 4042,
+    "y": 3519,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-mohgwyn-palace",
@@ -1407,8 +1770,13 @@
    "bosses": [
     "boss-12050800"
    ],
-   "map": "m12_05",
-   "wiki": "https://eldenring.fandom.com/wiki/Mohgwyn_Palace"
+   "wiki": "https://eldenring.fandom.com/wiki/Mohgwyn_Palace",
+   "map": {
+    "layer": "underground",
+    "x": 5464,
+    "y": 6807,
+    "how": "centre of its 4 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-nokron-eternal-city",
@@ -1425,8 +1793,13 @@
     "boss-12020850",
     "boss-12090800"
    ],
-   "map": "m12_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Nokron%2C_Eternal_City"
+   "wiki": "https://eldenring.fandom.com/wiki/Nokron%2C_Eternal_City",
+   "map": {
+    "layer": "underground",
+    "x": 4307,
+    "y": 6969,
+    "how": "Site of Grace of the same name"
+   }
   },
   {
    "id": "dungeon-siofra-river",
@@ -1443,8 +1816,13 @@
     "boss-12080800",
     "boss-12020830"
    ],
-   "map": "m12_07",
-   "wiki": "https://eldenring.fandom.com/wiki/Siofra_River"
+   "wiki": "https://eldenring.fandom.com/wiki/Siofra_River",
+   "map": {
+    "layer": "underground",
+    "x": 4803,
+    "y": 6740,
+    "how": "centre of its 4 Sites of Grace"
+   }
   },
   {
    "id": "dungeon-impalers-catacombs",
@@ -1461,8 +1839,13 @@
    "bosses": [
     "boss-30010800"
    ],
-   "map": "m30_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Impaler%27s_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Impaler%27s_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 4454,
+    "y": 7881,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-tombsward-catacombs",
@@ -1479,8 +1862,13 @@
    "bosses": [
     "boss-30000800"
    ],
-   "map": "m30_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Catacombs",
+   "map": {
+    "layer": "surface",
+    "x": 3854,
+    "y": 7961,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-earthbore-cave",
@@ -1497,8 +1885,13 @@
    "bosses": [
     "boss-31010800"
    ],
-   "map": "m31_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Earthbore_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Earthbore_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4137,
+    "y": 7872,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-tombsward-cave",
@@ -1515,8 +1908,13 @@
    "bosses": [
     "boss-31020800"
    ],
-   "map": "m31_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Cave",
+   "map": {
+    "layer": "surface",
+    "x": 3605,
+    "y": 8065,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-weeping-evergaol",
@@ -1533,7 +1931,13 @@
    "bosses": [
     "boss-1042330800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Weeping_Evergaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Weeping_Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 3598,
+    "y": 7965,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-morne-tunnel",
@@ -1550,8 +1954,13 @@
    "bosses": [
     "boss-32000800"
    ],
-   "map": "m32_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Morne_Tunnel"
+   "wiki": "https://eldenring.fandom.com/wiki/Morne_Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 4007,
+    "y": 8157,
+    "how": "position data"
+   }
   },
   {
    "id": "dungeon-midras-manse",
@@ -1568,8 +1977,14 @@
    "bosses": [
     "boss-28000800"
    ],
-   "map": "m28_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Midra%27s_Manse"
+   "wiki": "https://eldenring.fandom.com/wiki/Midra%27s_Manse",
+   "map": {
+    "layer": "dlc",
+    "x": 5036,
+    "y": 8430,
+    "how": "centre of its 4 Sites of Grace",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-stone-coffin-fissure",
@@ -1586,8 +2001,14 @@
    "bosses": [
     "boss-22000800"
    ],
-   "map": "m22_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Stone_Coffin_Fissure"
+   "wiki": "https://eldenring.fandom.com/wiki/Stone_Coffin_Fissure",
+   "map": {
+    "layer": "dlc",
+    "x": 4261,
+    "y": 10981,
+    "how": "Site of Grace of the same name",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-enir-ilim",
@@ -1604,8 +2025,14 @@
    "bosses": [
     "boss-20010800"
    ],
-   "map": "m20_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Enir-Ilim"
+   "wiki": "https://eldenring.fandom.com/wiki/Enir-Ilim",
+   "map": {
+    "layer": "dlc",
+    "x": 2181,
+    "y": 6279,
+    "how": "centre of its 6 Sites of Grace",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-fog-rift-catacombs",
@@ -1622,8 +2049,14 @@
    "bosses": [
     "boss-40000800"
    ],
-   "map": "m40_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Fog_Rift_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Fog_Rift_Catacombs",
+   "map": {
+    "layer": "dlc",
+    "x": 3784,
+    "y": 5443,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-dragons-pit",
@@ -1640,8 +2073,14 @@
    "bosses": [
     "boss-43010800"
    ],
-   "map": "m43_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Dragon%27s_Pit"
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon%27s_Pit",
+   "map": {
+    "layer": "dlc",
+    "x": 4351,
+    "y": 7987,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-rivermouth-cave",
@@ -1658,8 +2097,14 @@
    "bosses": [
     "boss-43000800"
    ],
-   "map": "m43_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Rivermouth_Cave"
+   "wiki": "https://eldenring.fandom.com/wiki/Rivermouth_Cave",
+   "map": {
+    "layer": "dlc",
+    "x": 3315,
+    "y": 6068,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-ruined-forge-lava-intake",
@@ -1674,8 +2119,14 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m42_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_Lava_Intake"
+   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_Lava_Intake",
+   "map": {
+    "layer": "dlc",
+    "x": 4306,
+    "y": 7311,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-belurat-gaol",
@@ -1692,8 +2143,14 @@
    "bosses": [
     "boss-41000800"
    ],
-   "map": "m41_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Belurat_Gaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Belurat_Gaol",
+   "map": {
+    "layer": "dlc",
+    "x": 2817,
+    "y": 6596,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-lamenters-gaol",
@@ -1710,8 +2167,14 @@
    "bosses": [
     "boss-41020800"
    ],
-   "map": "m41_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Lamenter%27s_Gaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Lamenter%27s_Gaol",
+   "map": {
+    "layer": "dlc",
+    "x": 3662,
+    "y": 8572,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-belurat-tower-settlement",
@@ -1728,8 +2191,14 @@
    "bosses": [
     "boss-20000800"
    ],
-   "map": "m20_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Belurat%2C_Tower_Settlement"
+   "wiki": "https://eldenring.fandom.com/wiki/Belurat%2C_Tower_Settlement",
+   "map": {
+    "layer": "dlc",
+    "x": 2387,
+    "y": 6712,
+    "how": "Site of Grace of the same name",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-castle-ensis",
@@ -1745,7 +2214,14 @@
    "bosses": [
     "boss-2048440800"
    ],
-   "wiki": "https://eldenring.fandom.com/wiki/Castle_Ensis"
+   "wiki": "https://eldenring.fandom.com/wiki/Castle_Ensis",
+   "map": {
+    "layer": "dlc",
+    "x": 4385,
+    "y": 6282,
+    "how": "centre of its 3 Sites of Grace",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-scorpion-river-catacombs",
@@ -1762,8 +2238,14 @@
    "bosses": [
     "boss-40010800"
    ],
-   "map": "m40_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Scorpion_River_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Scorpion_River_Catacombs",
+   "map": {
+    "layer": "dlc",
+    "x": 2262,
+    "y": 5092,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-taylews-ruined-forge",
@@ -1778,8 +2260,14 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m42_03",
-   "wiki": "https://eldenring.fandom.com/wiki/Taylew%27s_Ruined_Forge"
+   "wiki": "https://eldenring.fandom.com/wiki/Taylew%27s_Ruined_Forge",
+   "map": {
+    "layer": "dlc",
+    "x": 4490,
+    "y": 4394,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-darklight-catacombs",
@@ -1794,8 +2282,14 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m40_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Darklight_Catacombs"
+   "wiki": "https://eldenring.fandom.com/wiki/Darklight_Catacombs",
+   "map": {
+    "layer": "dlc",
+    "x": 6117,
+    "y": 6678,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-ruined-forge-of-starfall-past",
@@ -1810,8 +2304,14 @@
    ],
    "regionFrom": "site-of-grace",
    "bosses": [],
-   "map": "m42_02",
-   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_of_Starfall_Past"
+   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_of_Starfall_Past",
+   "map": {
+    "layer": "dlc",
+    "x": 4689,
+    "y": 6584,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-bonny-gaol",
@@ -1827,8 +2327,14 @@
    "bosses": [
     "boss-41010800"
    ],
-   "map": "m41_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Bonny_Gaol"
+   "wiki": "https://eldenring.fandom.com/wiki/Bonny_Gaol",
+   "map": {
+    "layer": "dlc",
+    "x": 5601,
+    "y": 6973,
+    "how": "position data",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-shadow-keep",
@@ -1845,8 +2351,14 @@
    "bosses": [
     "boss-21000850"
    ],
-   "map": "m21_00",
-   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep"
+   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep",
+   "map": {
+    "layer": "dlc",
+    "x": 4832,
+    "y": 4792,
+    "how": "centre of its 2 Sites of Grace",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-shadow-keep-church-district",
@@ -1860,7 +2372,14 @@
    ],
    "regionFrom": "wiki-infobox",
    "bosses": [],
-   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep%2C_Church_District"
+   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep%2C_Church_District",
+   "map": {
+    "layer": "dlc",
+    "x": 5402,
+    "y": 4501,
+    "how": "centre of its 4 Sites of Grace",
+    "approx": true
+   }
   },
   {
    "id": "dungeon-specimen-storehouse",
@@ -1877,8 +2396,14 @@
    "bosses": [
     "boss-21010800"
    ],
-   "map": "m21_01",
-   "wiki": "https://eldenring.fandom.com/wiki/Specimen_Storehouse"
+   "wiki": "https://eldenring.fandom.com/wiki/Specimen_Storehouse",
+   "map": {
+    "layer": "dlc",
+    "x": 4997,
+    "y": 4447,
+    "how": "centre of its 8 Sites of Grace",
+    "approx": true
+   }
   }
  ]
 }

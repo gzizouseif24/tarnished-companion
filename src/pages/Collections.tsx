@@ -5,7 +5,7 @@ import { achievements, bossById, collectibles, dungeons, graces, hints, itemById
 import { activeProfile, useStore } from '../store';
 import type { ToggleKind } from '../store';
 import { regionActivity } from './Journey';
-import { GraceMap } from './GraceMap';
+import { WorldMap } from './WorldMap';
 import { FilterBar, MoreButton, PageHead, Progress, Section, matches, useDlcFilter, usePaged } from '../ui';
 
 /** A tappable checklist row, optionally with a two-step hint (area first, then the full answer). */
@@ -128,7 +128,7 @@ export function Achievements() {
 }
 
 // ---------------------------------------------------------------- places: graces, dungeons, NPCs
-const TABS = [['graces', 'Sites of Grace'], ['dungeons', 'Dungeons'], ['npcs', 'NPCs']] as const;
+const TABS = [['map', 'Map'], ['graces', 'Graces'], ['dungeons', 'Dungeons'], ['npcs', 'NPCs']] as const;
 
 export function Places() {
   const p = useStore(activeProfile);
@@ -136,7 +136,7 @@ export function Places() {
   const setMany = useStore(s => s.setMany);
   const keep = useDlcFilter();
   const [params, setParams] = useSearchParams();
-  const tab = TABS.find(([t]) => t === params.get('tab'))?.[0] ?? 'graces';
+  const tab = TABS.find(([t]) => t === params.get('tab'))?.[0] ?? (params.get('view') === 'list' ? 'graces' : 'map');
   const q = params.get('q') ?? '';
   const setQ = (v: string) => { const n = new URLSearchParams(params); if (v) n.set('q', v); else n.delete('q'); setParams(n, { replace: true }); };
   const tabs = <div className="segmented" role="tablist">{TABS.map(([k, label]) => (
@@ -144,17 +144,12 @@ export function Places() {
   ))}</div>;
   const kindOf: ToggleKind = tab === 'graces' ? 'graces' : 'dungeons';
   const current = regionActivity(p)[0]?.region ?? 'Limgrave';
-  const view = params.get('view') === 'list' || tab !== 'graces' ? 'list' : 'map';
-  const setView = (v: string) => { const n = new URLSearchParams(params); if (v === 'list') n.set('view', 'list'); else n.delete('view'); setParams(n, { replace: true }); };
   const recs = tab === 'graces' ? graces.filter(keep).filter(g => matches(q, g.name, g.area)) : dungeons.filter(keep).filter(d => matches(q, d.name, d.type));
   return <>
     <PageHead title="Places" />
     {tabs}
-    <FilterBar q={q} onQ={setQ} placeholder={`Search ${TABS.find(([k]) => k === tab)![1].toLowerCase()}`}
-      primary={tab === 'graces' ? <div className="segmented compact" role="tablist" aria-label="View">
-        {(['map', 'list'] as const).map(v => <button key={v} role="tab" aria-selected={view === v} className={view === v ? 'active' : ''} onClick={() => setView(v)}>{v === 'map' ? 'Map' : 'List'}</button>)}
-      </div> : undefined} />
-    {tab === 'graces' && view === 'map' ? <GraceMap q={q} /> : tab === 'npcs' ? <NpcList q={q} /> : <>
+    <FilterBar q={q} onQ={setQ} placeholder={tab === 'map' ? 'Search graces, dungeons and NPCs' : `Search ${TABS.find(([k]) => k === tab)![1].toLowerCase()}`} />
+    {tab === 'map' ? <WorldMap q={q} /> : tab === 'npcs' ? <NpcList q={q} /> : <>
       {recs.length === 0 && <p className="empty">Nothing matches.</p>}
       {sortRegions(recs.map(r => r.region)).map(r => {
         const rr = recs.filter(x => x.region === r);
@@ -181,7 +176,7 @@ function NpcList({ q }: { q: string }) {
   return <>
     <div className="rows grid-rows">{shown.map(n => (
       <a className="row link-row" key={n.id} href={n.wiki} target="_blank" rel="noreferrer">
-        <span className="row-main"><b>{n.name}</b><small>{[n.area, n.region].filter(Boolean).join(' · ') || 'Location not listed'}{n.dlc ? ' · DLC' : ''}</small></span><ExternalLink />
+        <span className="row-main"><b>{n.name}</b><small>{n.firstLocation ?? ([n.area, n.region].filter(Boolean).join(' · ') || 'Location not listed')}{n.map ? ' · on map' : ''}{n.dlc ? ' · DLC' : ''}</small></span><ExternalLink />
       </a>
     ))}</div>
     <MoreButton more={more} showMore={showMore} showAll={showAll} />

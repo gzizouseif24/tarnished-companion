@@ -1,7 +1,7 @@
 {
  "meta": {
   "dataset": "npcs",
-  "generated": "2026-12-01T15:35:22Z",
+  "generated": "2026-12-01T16:04:25Z",
   "sources": {
    "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — NPCs (rev 82108)"
   },
@@ -15,7 +15,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Abandoned_Merchant",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Siofra River"
   },
   {
    "id": "npc-adan-thief-of-fire",
@@ -24,7 +25,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Adan%2C_Thief_of_Fire",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Malefactor's Evergaol",
+   "map": {
+    "layer": "surface",
+    "x": 2680,
+    "y": 6119,
+    "near": "Malefactor's Evergaol",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-alexander-warrior-jar",
@@ -35,7 +44,8 @@
     "fandom-npcs"
    ],
    "area": "Stormhill",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Stormhill"
   },
   {
    "id": "npc-amy-third-sister",
@@ -44,7 +54,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Amy%2C_Third_Sister",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Swamp of Aeonia (Polyanna)"
   },
   {
    "id": "npc-anastasia-tarnished-eater",
@@ -53,7 +64,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Anastasia%2C_Tarnished-Eater",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid"
   },
   {
    "id": "npc-ancient-dragon-man",
@@ -62,7 +74,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Ancient_Dragon-Man",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Dragon's Pit",
+   "map": {
+    "layer": "dlc",
+    "x": 4351,
+    "y": 7987,
+    "near": "Dragon's Pit",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-aurelia",
@@ -82,7 +103,8 @@
     "fandom-npcs"
    ],
    "area": "Mountaintops of the Giants",
-   "region": "Mountaintops of the Giants"
+   "region": "Mountaintops of the Giants",
+   "firstLocation": "Stargazer's Ruins"
   },
   {
    "id": "npc-baleful-shadow",
@@ -91,7 +113,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Baleful_Shadow",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Ainsel River Main"
   },
   {
    "id": "npc-blackguard",
@@ -100,7 +123,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Blackguard",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-blaidd-the-half-wolf",
@@ -111,7 +135,8 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Mistwood Ruins"
   },
   {
    "id": "npc-bloody-finger-hunter-yura",
@@ -122,7 +147,8 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "South of Dragon-Burnt Ruins"
   },
   {
    "id": "npc-bloody-finger-nerijus",
@@ -131,7 +157,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Nerijus",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Spawns near Murkwater Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4048,
+    "y": 6979,
+    "near": "Murkwater Cave",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-bloody-finger-okina",
@@ -140,7 +174,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Okina",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid"
   },
   {
    "id": "npc-bloody-finger-ravenmount-assassin",
@@ -149,7 +184,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Ravenmount_Assassin",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-boc-the-seamster",
@@ -160,7 +196,15 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Southeast of Agheel Lake North",
+   "map": {
+    "layer": "surface",
+    "x": 3902,
+    "y": 6993,
+    "near": "Agheel Lake North",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-brother-corhyn",
@@ -171,7 +215,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-castellan-edgar",
@@ -182,7 +227,15 @@
     "fandom-npcs"
    ],
    "area": "Weeping Peninsula",
-   "region": "Weeping Peninsula"
+   "region": "Weeping Peninsula",
+   "firstLocation": "Castle Morne",
+   "map": {
+    "layer": "surface",
+    "x": 4188,
+    "y": 8380,
+    "near": "Castle Morne",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-castellan-jerren",
@@ -193,7 +246,15 @@
     "fandom-npcs"
    ],
    "area": "Caelid",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Redmane Castle",
+   "map": {
+    "layer": "surface",
+    "x": 6110,
+    "y": 7294,
+    "near": "Redmane Castle",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-chief-guardian-arghanthy",
@@ -202,7 +263,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Chief_Guardian_Arghanthy",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mountaintops of the Giants"
   },
   {
    "id": "npc-count-ymir-high-priest",
@@ -212,7 +274,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Cathedral of Manus Metyr",
+   "map": {
+    "layer": "dlc",
+    "x": 6027,
+    "y": 5790,
+    "near": "Cathedral of Manus Metyr",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-count-ymir-mother-of-fingers",
@@ -221,7 +292,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Count_Ymir%2C_Mother_of_Fingers",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Cathedral of Manus Metyr",
+   "map": {
+    "layer": "dlc",
+    "x": 6027,
+    "y": 5790,
+    "near": "Cathedral of Manus Metyr",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-d-beholder-of-death",
@@ -232,7 +312,8 @@
     "fandom-npcs"
    ],
    "area": "Nokron, Eternal City",
-   "region": "Underground"
+   "region": "Underground",
+   "firstLocation": "Siofra Aqueduct"
   },
   {
    "id": "npc-d-hunter-of-the-dead",
@@ -243,7 +324,8 @@
     "fandom-npcs"
    ],
    "area": "Stormhill",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "West of Summonwater Village (initially)"
   },
   {
    "id": "npc-dancer-of-ranah",
@@ -261,7 +343,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Demi-Human_Boc",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Southeast of Agheel Lake North",
+   "map": {
+    "layer": "surface",
+    "x": 3902,
+    "y": 6993,
+    "near": "Agheel Lake North",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-dolores-the-sleeping-arrow",
@@ -270,7 +360,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Dolores_the_Sleeping_Arrow",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Three Sisters"
   },
   {
    "id": "npc-dragon-communion-priestess",
@@ -280,7 +371,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Grand Altar of Dragon Communion",
+   "map": {
+    "layer": "dlc",
+    "x": 5299,
+    "y": 9342,
+    "near": "Grand Altar of Dragon Communion",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-drake-warrior-igon",
@@ -290,7 +390,8 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Gravesite Plain"
   },
   {
    "id": "npc-dryleaf-dane",
@@ -311,7 +412,8 @@
     "fandom-npcs"
    ],
    "area": "Altus Plateau",
-   "region": "Altus Plateau"
+   "region": "Altus Plateau",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-edgar-the-revenger",
@@ -320,7 +422,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Edgar_the_Revenger",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Castle Morne",
+   "map": {
+    "layer": "surface",
+    "x": 4188,
+    "y": 8380,
+    "near": "Castle Morne",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-eleonora-violet-bloody-finger",
@@ -329,7 +439,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Eleonora%2C_Violet_Bloody_Finger",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Altus Plateau"
   },
   {
    "id": "npc-ensha-of-the-royal-remains",
@@ -340,7 +451,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-errant-sorcerer-wilhelm",
@@ -349,7 +461,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Errant_Sorcerer_Wilhelm",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Fortified Manor",
+   "map": {
+    "layer": "surface",
+    "x": 4188,
+    "y": 3580,
+    "near": "Fortified Manor",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-esgar-priest-of-blood",
@@ -358,7 +478,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Esgar%2C_Priest_of_Blood",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Leyndell Catacombs"
   },
   {
    "id": "npc-festering-fingerprint-vyke",
@@ -367,7 +488,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Festering_Fingerprint_Vyke",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Church of Inhibition",
+   "map": {
+    "layer": "surface",
+    "x": 2505,
+    "y": 4004,
+    "near": "Church of Inhibition",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-fias-champions",
@@ -376,7 +505,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Fia%27s_Champions",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Deeproot Depths"
   },
   {
    "id": "npc-fia-deathbed-companion",
@@ -387,7 +517,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-finger-maiden",
@@ -405,7 +536,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Finger_Maiden_Hyetta",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-finger-maiden-therolina",
@@ -427,7 +559,8 @@
     "fandom-npcs"
    ],
    "area": "Stormhill",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "8 (see list)"
   },
   {
    "id": "npc-finger-reader-enia",
@@ -438,7 +571,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-fire-knight-queelign",
@@ -447,7 +581,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Fire_Knight_Queelign",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Belurat, Tower Settlement",
+   "map": {
+    "layer": "dlc",
+    "x": 2387,
+    "y": 6712,
+    "near": "Belurat, Tower Settlement",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-flame-guardian",
@@ -456,7 +599,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Flame_Guardian",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Guardians' Garrison"
   },
   {
    "id": "npc-forager-brood",
@@ -466,7 +610,8 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Realm of Shadow"
   },
   {
    "id": "npc-fractured-marika",
@@ -475,7 +620,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Fractured_Marika",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Stone Platform (inside the Erdtree)",
+   "map": {
+    "layer": "surface",
+    "x": 4681,
+    "y": 3911,
+    "near": "Stone Platform",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-gatekeeper-gostoc",
@@ -486,7 +639,15 @@
     "fandom-npcs"
    ],
    "area": "Stormveil Castle",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Entrance to Stormveil Castle",
+   "map": {
+    "layer": "surface",
+    "x": 3132,
+    "y": 6667,
+    "near": "Stormveil Castle",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-godrick-the-grafted",
@@ -495,7 +656,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Godrick_the_Grafted",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Stormveil Castle",
+   "map": {
+    "layer": "surface",
+    "x": 3132,
+    "y": 6667,
+    "near": "Stormveil Castle",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-godwyns-wet-nurse",
@@ -504,7 +673,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Godwyn%27s_Wet_Nurse",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "8 (see list)"
   },
   {
    "id": "npc-great-horned-tragoth",
@@ -513,7 +683,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Great_Horned_Tragoth",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-great-jar",
@@ -524,7 +695,8 @@
     "fandom-npcs"
    ],
    "area": "Greyoll's Dragonbarrow",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Caelid"
   },
   {
    "id": "npc-greater-potentate",
@@ -533,7 +705,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Greater_Potentate",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Bonny Village",
+   "map": {
+    "layer": "dlc",
+    "x": 5387,
+    "y": 6376,
+    "near": "Bonny Village",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-gurranq-beast-clergyman",
@@ -544,7 +725,15 @@
     "fandom-npcs"
    ],
    "area": "Greyoll's Dragonbarrow",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Bestial Sanctum",
+   "map": {
+    "layer": "surface",
+    "x": 5988,
+    "y": 5494,
+    "near": "Bestial Sanctum",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-heartbroken-maiden",
@@ -553,7 +742,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Heartbroken_Maiden",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Stormhill Shack (initially)",
+   "map": {
+    "layer": "surface",
+    "x": 3486,
+    "y": 6779,
+    "near": "Stormhill Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-hermit-merchant-ainsel-river",
@@ -562,7 +759,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Ainsel_River%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Uhl Palace Ruins"
   },
   {
    "id": "npc-hermit-merchant-altus-plateau",
@@ -571,7 +769,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Altus_Plateau%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Hermit Merchant's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 3991,
+    "y": 2914,
+    "near": "Hermit Merchant's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-hermit-merchant-mountaintops-of-the-giants",
@@ -580,7 +786,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Mountaintops_of_the_Giants%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mountaintops of the Giants"
   },
   {
    "id": "npc-hornsent-npc",
@@ -589,7 +796,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Hornsent_%28NPC%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Three Paths Cross, Gravesite Plain",
+   "map": {
+    "layer": "dlc",
+    "x": 3435,
+    "y": 7301,
+    "near": "Three-Path Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-hornsent-grandam",
@@ -599,7 +815,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Storeroom, Belurat, Tower Settlement",
+   "map": {
+    "layer": "dlc",
+    "x": 2387,
+    "y": 6712,
+    "near": "Belurat, Tower Settlement",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-igon",
@@ -608,7 +833,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Igon",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Gravesite Plain"
   },
   {
    "id": "npc-imprisoned-merchant",
@@ -617,7 +843,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Imprisoned_Merchant",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mohgwyn Dynasty Mausoleum"
   },
   {
    "id": "npc-inaba-disciple-of-okina",
@@ -626,7 +853,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Inaba%2C_Disciple_of_Okina",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Spiritcaller Cave",
+   "map": {
+    "layer": "surface",
+    "x": 6530,
+    "y": 2064,
+    "near": "Spiritcaller's Cave",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-inquisitor-ghiza",
@@ -635,7 +870,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Inquisitor_Ghiza",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mt. Gelmir"
   },
   {
    "id": "npc-irina-of-morne",
@@ -646,7 +882,15 @@
     "fandom-npcs"
    ],
    "area": "Weeping Peninsula",
-   "region": "Weeping Peninsula"
+   "region": "Weeping Peninsula",
+   "firstLocation": "Weeping Peninsula, south of Bridge of Sacrifice",
+   "map": {
+    "layer": "surface",
+    "x": 4337,
+    "y": 7819,
+    "near": "Bridge of Sacrifice",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-isolated-merchant-dragonbarrow",
@@ -655,7 +899,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Dragonbarrow%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Isolated Merchant's Shack (Dragonbarrow)"
   },
   {
    "id": "npc-isolated-merchant-liurnia-of-the-lakes",
@@ -664,7 +909,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Liurnia_of_the_Lakes%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Academy of Raya Lucaria (exterior)",
+   "map": {
+    "layer": "surface",
+    "x": 1890,
+    "y": 4925,
+    "near": "Academy of Raya Lucaria",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-isolated-merchant-weeping-peninsula",
@@ -673,7 +926,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Weeping_Peninsula%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Isolated Merchant's Shack (Weeping Peninsula)"
   },
   {
    "id": "npc-jar-bairn",
@@ -684,7 +938,15 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Jarburg",
+   "map": {
+    "layer": "surface",
+    "x": 3004,
+    "y": 5296,
+    "near": "Jarburg",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-jarwight",
@@ -703,7 +965,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Cathedral of Manus Metyr",
+   "map": {
+    "layer": "dlc",
+    "x": 6027,
+    "y": 5790,
+    "near": "Cathedral of Manus Metyr",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-juno-hoslow-knight-of-blood",
@@ -712,7 +983,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Juno_Hoslow%2C_Knight_of_Blood",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mountaintops of the Giants"
   },
   {
    "id": "npc-keeper-of-forbidden-lands",
@@ -721,7 +993,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Keeper_of_Forbidden_Lands",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "8 (see list)"
   },
   {
    "id": "npc-kenneth-haight-limgrave-heir",
@@ -730,7 +1003,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Kenneth_Haight%2C_Limgrave_Heir",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Ruined structure east of Artist's Shack"
   },
   {
    "id": "npc-knight-bernahl",
@@ -741,7 +1015,15 @@
     "fandom-npcs"
    ],
    "area": "Stormhill",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Warmaster's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 3696,
+    "y": 6702,
+    "near": "Warmaster's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-knight-diallos",
@@ -752,7 +1034,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-knight-of-the-great-jar",
@@ -761,7 +1044,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Knight_of_the_Great_Jar",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid"
   },
   {
    "id": "npc-knight-of-the-solitary-gaol",
@@ -770,7 +1054,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Knight_of_the_Solitary_Gaol",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Western Nameless Mausoleum"
   },
   {
    "id": "npc-lamenter",
@@ -779,7 +1064,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Lamenter",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Lamenter's Gaol",
+   "map": {
+    "layer": "dlc",
+    "x": 3662,
+    "y": 8572,
+    "near": "Lamenter's Gaol",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-lanya",
@@ -788,7 +1082,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Lanya",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Academy Gate Town",
+   "map": {
+    "layer": "surface",
+    "x": 2392,
+    "y": 5334,
+    "near": "Academy Gate Town",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-latenna-the-albinauric",
@@ -799,7 +1101,15 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Slumbering Wolf's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 2295,
+    "y": 6077,
+    "near": "Slumbering Wolf's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-lightseeker-hyetta",
@@ -810,7 +1120,8 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-lionel-the-lionhearted",
@@ -819,7 +1130,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Lionel_the_Lionhearted",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Redmane Castle",
+   "map": {
+    "layer": "surface",
+    "x": 6110,
+    "y": 7294,
+    "near": "Redmane Castle",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-lobo",
@@ -828,7 +1147,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Lobo",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Slumbering Wolf's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 2295,
+    "y": 6077,
+    "near": "Slumbering Wolf's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-logur-the-beast-claw",
@@ -837,7 +1164,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Logur%2C_the_Beast_Claw",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Gravesite Plain"
   },
   {
    "id": "npc-mad-tongue-alberich",
@@ -846,7 +1174,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Mad_Tongue_Alberich",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-madding-hand",
@@ -855,7 +1184,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Madding_Hand",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Abyssal Woods"
   },
   {
    "id": "npc-maleigh-marais-shaded-castle-castellan",
@@ -864,7 +1194,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Maleigh_Marais%2C_Shaded_Castle_Castellan",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "West of the Shaded Castle"
   },
   {
    "id": "npc-mary-eldest-sister",
@@ -873,7 +1204,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Mary%2C_Eldest_Sister",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Swamp of Aeonia (Polyanna)"
   },
   {
    "id": "npc-maureen-second-sister",
@@ -882,7 +1214,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Maureen%2C_Second_Sister",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Swamp of Aeonia (Polyanna)"
   },
   {
    "id": "npc-melina",
@@ -893,7 +1226,8 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Sites of Grace"
   },
   {
    "id": "npc-merchant-kal",
@@ -904,7 +1238,15 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Church of Elleh",
+   "map": {
+    "layer": "surface",
+    "x": 3677,
+    "y": 7231,
+    "near": "Church of Elleh",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-millicent",
@@ -915,7 +1257,15 @@
     "fandom-npcs"
    ],
    "area": "Caelid",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Church of the Plague",
+   "map": {
+    "layer": "surface",
+    "x": 5787,
+    "y": 6653,
+    "near": "Church of the Plague",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-miriel-pastor-of-vows",
@@ -926,7 +1276,15 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Church of Vows",
+   "map": {
+    "layer": "surface",
+    "x": 2379,
+    "y": 4722,
+    "near": "Church of Vows",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-moongrum-carian-knight",
@@ -935,7 +1293,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Moongrum%2C_Carian_Knight",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-moonrithyll-carian-knight",
@@ -944,7 +1303,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Moonrithyll%2C_Carian_Knight",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Castle Ensis",
+   "map": {
+    "layer": "dlc",
+    "x": 4385,
+    "y": 6282,
+    "near": "Castle Ensis",
+    "via": "dungeon",
+    "approx": true
+   }
   },
   {
    "id": "npc-moore",
@@ -954,7 +1322,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Main Gate Cross",
+   "map": {
+    "layer": "dlc",
+    "x": 2701,
+    "y": 7249,
+    "near": "Main Gate Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-morgott-the-omen-king",
@@ -963,7 +1340,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Morgott%2C_the_Omen_King",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Leyndell, Royal Capital",
+   "map": {
+    "layer": "surface",
+    "x": 4343,
+    "y": 3586,
+    "near": "Leyndell, Royal Capital",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-nameless-white-mask",
@@ -972,7 +1357,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nameless_White_Mask",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mohgwyn Dynasty Mausoleum, Siofra River"
   },
   {
    "id": "npc-nanaya",
@@ -981,7 +1367,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nanaya",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Midra's Manse",
+   "map": {
+    "layer": "dlc",
+    "x": 5036,
+    "y": 8430,
+    "near": "Midra's Manse",
+    "via": "dungeon",
+    "approx": true
+   }
   },
   {
    "id": "npc-necromancer-garris",
@@ -990,7 +1385,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Necromancer_Garris",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Sage's Cave",
+   "map": {
+    "layer": "surface",
+    "x": 2522,
+    "y": 3277,
+    "near": "Sage's Cave",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-needle-knight-leda",
@@ -1000,7 +1403,15 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Cocoon of the Empyrean",
+   "map": {
+    "layer": "underground",
+    "x": 5291,
+    "y": 6785,
+    "near": "Cocoon of the Empyrean",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-nepheli-loux-warrior",
@@ -1011,7 +1422,15 @@
     "fandom-npcs"
    ],
    "area": "Stormveil Castle",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Stormveil Castle",
+   "map": {
+    "layer": "surface",
+    "x": 3132,
+    "y": 6667,
+    "near": "Stormveil Castle",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-nomadic-merchant-altus-plateau",
@@ -1020,7 +1439,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Altus_Plateau%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Altus Plateau"
   },
   {
    "id": "npc-nomadic-merchant-caelid-highway-north",
@@ -1029,7 +1449,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Caelid_Highway_North%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid, east of the Astray from Caelid Highway North Site of Grace",
+   "map": {
+    "layer": "surface",
+    "x": 5168,
+    "y": 6766,
+    "near": "Astray from Caelid Highway North",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-nomadic-merchant-southern-caelid",
@@ -1038,7 +1466,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Southern_Caelid%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid, south-west of Southern Aeonia Swamp Bank Site of Grace",
+   "map": {
+    "layer": "surface",
+    "x": 5511,
+    "y": 6987,
+    "near": "Southern Aeonia Swamp Bank",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-nomadic-merchant-eastern-limgrave",
@@ -1047,7 +1483,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Eastern_Limgrave%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Limgrave, eastern Mistwood"
   },
   {
    "id": "npc-nomadic-merchant-northern-limgrave",
@@ -1056,7 +1493,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Northern_Limgrave%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Limgrave, east of Saintsbridge Site of Grace",
+   "map": {
+    "layer": "surface",
+    "x": 3989,
+    "y": 6529,
+    "near": "Saintsbridge",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-nomadic-merchant-western-limgrave",
@@ -1065,7 +1510,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Western_Limgrave%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Limgrave (west)"
   },
   {
    "id": "npc-nomadic-merchant-northern-liurnia",
@@ -1074,7 +1520,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Northern_Liurnia%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes, Bellum Church",
+   "map": {
+    "layer": "surface",
+    "x": 2189,
+    "y": 4050,
+    "near": "Bellum Church",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-nomadic-merchant-liurnia-lake-shore",
@@ -1083,7 +1537,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Liurnia_Lake_Shore%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes (west)"
   },
   {
    "id": "npc-nomadic-merchant-mt-gelmir",
@@ -1092,7 +1547,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Mt._Gelmir%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mt. Gelmir"
   },
   {
    "id": "npc-nomadic-merchant-weeping-peninsula",
@@ -1101,7 +1557,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Weeping_Peninsula%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Right next to the Castle Morne Rampart site of grace",
+   "map": {
+    "layer": "surface",
+    "x": 4301,
+    "y": 8172,
+    "near": "Castle Morne Rampart",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-okina",
@@ -1110,7 +1574,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Okina",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Caelid"
   },
   {
    "id": "npc-old-albus",
@@ -1121,7 +1586,15 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Village of the Albinaurics, Liurnia of the Lakes",
+   "map": {
+    "layer": "surface",
+    "x": 1710,
+    "y": 5838,
+    "near": "Village of the Albinaurics",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-old-knight-istvan",
@@ -1130,7 +1603,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Old_Knight_Istvan",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Coastal Cave",
+   "map": {
+    "layer": "surface",
+    "x": 3490,
+    "y": 7329,
+    "near": "Coastal Cave",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-painter-spirit",
@@ -1139,7 +1620,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Painter_Spirit",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "10 (see list)"
   },
   {
    "id": "npc-patches",
@@ -1150,7 +1632,15 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Murkwater Cave",
+   "map": {
+    "layer": "surface",
+    "x": 4048,
+    "y": 6979,
+    "near": "Murkwater Cave",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-phillia-towering-little-sister",
@@ -1161,7 +1651,15 @@
     "fandom-npcs"
    ],
    "area": "Consecrated Snowfield",
-   "region": "Consecrated Snowfield"
+   "region": "Consecrated Snowfield",
+   "firstLocation": "Apostate Derelict",
+   "map": {
+    "layer": "surface",
+    "x": 5068,
+    "y": 1673,
+    "near": "Apostate Derelict",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-pidia-carian-servant",
@@ -1172,7 +1670,8 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Caria Manor"
   },
   {
    "id": "npc-polyanna-youngest-sister",
@@ -1181,7 +1680,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Polyanna%2C_Youngest_Sister",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Swamp of Aeonia (Polyanna)"
   },
   {
    "id": "npc-potentate-diallos",
@@ -1190,7 +1690,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Potentate_Diallos",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-preceptor-miriam",
@@ -1199,7 +1700,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Preceptor_Miriam",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Carian Study Hall, Liurnia of the Lakes"
   },
   {
    "id": "npc-preceptor-seluvis",
@@ -1208,7 +1710,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Preceptor_Seluvis",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Seluvis's Rise, Three Sisters"
   },
   {
    "id": "npc-primeval-sorcerer-azur",
@@ -1219,7 +1722,8 @@
     "fandom-npcs"
    ],
    "area": "Altus Plateau",
-   "region": "Altus Plateau"
+   "region": "Altus Plateau",
+   "firstLocation": "Mt. Gelmir"
   },
   {
    "id": "npc-primeval-sorcerer-lusat",
@@ -1230,7 +1734,15 @@
     "fandom-npcs"
    ],
    "area": "Caelid",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Sellia Hideaway",
+   "map": {
+    "layer": "surface",
+    "x": 5896,
+    "y": 6453,
+    "near": "Sellia Hideaway",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-pureblood-knight-ansbach",
@@ -1239,7 +1751,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Pureblood_Knight_Ansbach",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Three-Path Cross, Gravesite Plain",
+   "map": {
+    "layer": "dlc",
+    "x": 3435,
+    "y": 7301,
+    "near": "Three-Path Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-rakshasa",
@@ -1248,7 +1769,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Rakshasa",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Eastern Nameless Mausoleum"
   },
   {
    "id": "npc-ranni-the-witch",
@@ -1259,7 +1781,15 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Church of Elleh (as \"Renna\")",
+   "map": {
+    "layer": "surface",
+    "x": 3677,
+    "y": 7231,
+    "near": "Church of Elleh",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-recusant-henricus",
@@ -1268,7 +1798,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Recusant_Henricus",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Limgrave Colosseum"
   },
   {
    "id": "npc-recusant-bernahl",
@@ -1277,7 +1808,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Recusant_Bernahl",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Warmaster's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 3696,
+    "y": 6702,
+    "near": "Warmaster's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-red-bear",
@@ -1286,7 +1825,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Red_Bear",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Northern Nameless Mausoleum"
   },
   {
    "id": "npc-redmane-freyja",
@@ -1305,7 +1845,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Renna_the_Witch",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Church of Elleh (as \"Renna\")",
+   "map": {
+    "layer": "surface",
+    "x": 3677,
+    "y": 7231,
+    "near": "Church of Elleh",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-rennala-queen-of-the-full-moon",
@@ -1316,7 +1864,15 @@
     "fandom-npcs"
    ],
    "area": "Academy of Raya Lucaria",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Raya Lucaria Grand Library (Academy of Raya Lucaria)",
+   "map": {
+    "layer": "surface",
+    "x": 1854,
+    "y": 4823,
+    "near": "Raya Lucaria Grand Library",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-rileigh-the-idle",
@@ -1325,7 +1881,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Rileigh_the_Idle",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Altus Plateau"
   },
   {
    "id": "npc-roderika",
@@ -1334,7 +1891,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Roderika",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Stormhill Shack (initially)",
+   "map": {
+    "layer": "surface",
+    "x": 3486,
+    "y": 6779,
+    "near": "Stormhill Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-roderika-spirit-tuner",
@@ -1345,7 +1910,15 @@
     "fandom-npcs"
    ],
    "area": "Stormhill",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Stormhill Shack (initially)",
+   "map": {
+    "layer": "surface",
+    "x": 3486,
+    "y": 6779,
+    "near": "Stormhill Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-roundtable-knight-vyke",
@@ -1354,7 +1927,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Roundtable_Knight_Vyke",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Church of Inhibition",
+   "map": {
+    "layer": "surface",
+    "x": 2505,
+    "y": 4004,
+    "near": "Church of Inhibition",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-rya-the-scout",
@@ -1365,7 +1946,8 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-sage-gowry",
@@ -1376,7 +1958,8 @@
     "fandom-npcs"
    ],
    "area": "Caelid",
-   "region": "Caelid"
+   "region": "Caelid",
+   "firstLocation": "Gowry's Shack"
   },
   {
    "id": "npc-sanguine-noble-invader",
@@ -1385,7 +1968,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Sanguine_Noble_%28invader%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Mountaintops of the Giants"
   },
   {
    "id": "npc-sanguine-noble-nataan",
@@ -1394,7 +1978,16 @@
    "wiki": "https://eldenring.fandom.com/wiki/Sanguine_Noble_Nataan",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Enir-Ilim",
+   "map": {
+    "layer": "dlc",
+    "x": 2181,
+    "y": 6279,
+    "near": "Enir-Ilim",
+    "via": "dungeon",
+    "approx": true
+   }
   },
   {
    "id": "npc-scribe-corhyn",
@@ -1403,7 +1996,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Scribe_Corhyn",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-shabriri",
@@ -1414,7 +2008,8 @@
     "fandom-npcs"
    ],
    "area": "Mountaintops of the Giants",
-   "region": "Mountaintops of the Giants"
+   "region": "Mountaintops of the Giants",
+   "firstLocation": "Mountaintops of the Giants"
   },
   {
    "id": "npc-silver-tear-npc",
@@ -1423,7 +2018,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Silver_Tear_%28NPC%29",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Nokron, Eternal City",
+   "map": {
+    "layer": "underground",
+    "x": 4307,
+    "y": 6969,
+    "near": "Nokron, Eternal City",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-sir-ansbach",
@@ -1433,7 +2036,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Three-Path Cross, Gravesite Plain",
+   "map": {
+    "layer": "dlc",
+    "x": 3435,
+    "y": 7301,
+    "near": "Three-Path Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-sir-gideon-ofnir-the-all-knowing",
@@ -1444,7 +2056,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-smithing-master-hewg",
@@ -1455,7 +2068,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-smithing-master-iji",
@@ -1464,7 +2078,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Smithing_Master_Iji",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Kingsrealm Ruins"
   },
   {
    "id": "npc-sorcerer-rogier",
@@ -1475,7 +2090,15 @@
     "fandom-npcs"
    ],
    "area": "Stormveil Castle",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Castleward Tunnel",
+   "map": {
+    "layer": "surface",
+    "x": 3371,
+    "y": 6789,
+    "near": "Castleward Tunnel",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-sorcerer-thops",
@@ -1484,7 +2107,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Sorcerer_Thops",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Entrance to Church of Irith"
   },
   {
    "id": "npc-sorceress-sellen",
@@ -1495,7 +2119,15 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Waypoint Ruins cellar",
+   "map": {
+    "layer": "surface",
+    "x": 4247,
+    "y": 7269,
+    "near": "Waypoint Ruins Cellar",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-st-trina",
@@ -1505,7 +2137,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Garden of Deep Purple, Stone Coffin Fissure",
+   "map": {
+    "layer": "dlc",
+    "x": 4886,
+    "y": 10983,
+    "near": "Garden of Deep Purple",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-stranded-souls",
@@ -1516,7 +2157,8 @@
     "fandom-npcs"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Lands Between"
   },
   {
    "id": "npc-swordhand-of-night-anna",
@@ -1525,7 +2167,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Swordhand_of_Night_Anna",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Rabbath's Rise"
   },
   {
    "id": "npc-swordhand-of-night-jol-n",
@@ -1543,7 +2186,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Tanith%27s_Knight",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Stormveil Castle",
+   "map": {
+    "layer": "surface",
+    "x": 3132,
+    "y": 6667,
+    "near": "Stormveil Castle",
+    "via": "dungeon"
+   }
   },
   {
    "id": "npc-tanith-volcano-manor-proprietress",
@@ -1554,7 +2205,15 @@
     "fandom-npcs"
    ],
    "area": "Volcano Manor",
-   "region": "Mt. Gelmir"
+   "region": "Mt. Gelmir",
+   "firstLocation": "Volcano Manor",
+   "map": {
+    "layer": "surface",
+    "x": 2235,
+    "y": 2873,
+    "near": "Volcano Manor",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-goldmask",
@@ -1565,7 +2224,8 @@
     "fandom-npcs"
    ],
    "area": "Altus Plateau",
-   "region": "Altus Plateau"
+   "region": "Altus Plateau",
+   "firstLocation": "Altus Plateau"
   },
   {
    "id": "npc-two-fingers",
@@ -1574,7 +2234,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Two_Fingers",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Cathedral of Manus Celes",
+   "map": {
+    "layer": "surface",
+    "x": 1894,
+    "y": 5785,
+    "near": "Cathedral of Manus Celes",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-three-fingers",
@@ -1583,7 +2251,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Three_Fingers",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Frenzied Flame Proscription",
+   "map": {
+    "layer": "surface",
+    "x": 4631,
+    "y": 3375,
+    "near": "Frenzied Flame Proscription",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-thiollier",
@@ -1593,7 +2269,16 @@
    "sources": [
     "fandom-npcs"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Pillar Path Cross",
+   "map": {
+    "layer": "dlc",
+    "x": 4631,
+    "y": 7104,
+    "near": "Pillar Path Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-torrent",
@@ -1613,7 +2298,8 @@
     "fandom-npcs"
    ],
    "area": "Roundtable Hold",
-   "region": "Roundtable Hold"
+   "region": "Roundtable Hold",
+   "firstLocation": "Roundtable Hold"
   },
   {
    "id": "npc-vargram-the-raging-wolf",
@@ -1622,7 +2308,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Vargram_the_Raging_Wolf",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Fortified Manor",
+   "map": {
+    "layer": "surface",
+    "x": 4188,
+    "y": 3580,
+    "near": "Fortified Manor",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-volcano-manor-apparition",
@@ -1633,7 +2327,15 @@
     "fandom-npcs"
    ],
    "area": "Volcano Manor",
-   "region": "Mt. Gelmir"
+   "region": "Mt. Gelmir",
+   "firstLocation": "Volcano Manor",
+   "map": {
+    "layer": "surface",
+    "x": 2235,
+    "y": 2873,
+    "near": "Volcano Manor",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-vykes-finger-maiden",
@@ -1642,7 +2344,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Vyke%27s_Finger_Maiden",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Church of Inhibition",
+   "map": {
+    "layer": "surface",
+    "x": 2505,
+    "y": 4004,
+    "near": "Church of Inhibition",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-war-counselor-iji",
@@ -1653,7 +2363,8 @@
     "fandom-npcs"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Kingsrealm Ruins"
   },
   {
    "id": "npc-white-mask-varr",
@@ -1662,7 +2373,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/White_Mask_Varr%C3%A9",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Limgrave"
   },
   {
    "id": "npc-witch-hunter-jerren",
@@ -1671,7 +2383,15 @@
    "wiki": "https://eldenring.fandom.com/wiki/Witch-Hunter_Jerren",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Redmane Castle",
+   "map": {
+    "layer": "surface",
+    "x": 6110,
+    "y": 7294,
+    "near": "Redmane Castle",
+    "via": "graces-named-after-place"
+   }
   },
   {
    "id": "npc-yura-hunter-of-bloody-fingers",
@@ -1680,7 +2400,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Yura%2C_Hunter_of_Bloody_Fingers",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "South of Dragon-Burnt Ruins"
   },
   {
    "id": "npc-zorayas-the-scout",
@@ -1689,7 +2410,8 @@
    "wiki": "https://eldenring.fandom.com/wiki/Zorayas_the_Scout",
    "sources": [
     "fandom-npcs"
-   ]
+   ],
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-white-faced-varr",
@@ -1700,7 +2422,8 @@
     "fandom-npcs-gallery"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Limgrave"
   },
   {
    "id": "npc-kenneth-haight",
@@ -1711,7 +2434,15 @@
     "fandom-npcs-gallery"
    ],
    "area": "Limgrave",
-   "region": "Limgrave"
+   "region": "Limgrave",
+   "firstLocation": "Ruined structure east of Artist's Shack",
+   "map": {
+    "layer": "surface",
+    "x": 4218,
+    "y": 6807,
+    "near": "Artist's Shack",
+    "via": "grace"
+   }
   },
   {
    "id": "npc-thops",
@@ -1722,7 +2453,8 @@
     "fandom-npcs-gallery"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Entrance to Church of Irith"
   },
   {
    "id": "npc-blackguard-big-boggart",
@@ -1733,7 +2465,8 @@
     "fandom-npcs-gallery"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Liurnia of the Lakes"
   },
   {
    "id": "npc-seluvis",
@@ -1744,7 +2477,8 @@
     "fandom-npcs-gallery"
    ],
    "area": "Liurnia of the Lakes",
-   "region": "Liurnia of the Lakes"
+   "region": "Liurnia of the Lakes",
+   "firstLocation": "Seluvis's Rise, Three Sisters"
   },
   {
    "id": "npc-fire-knight-queelign-npc",
@@ -1754,7 +2488,16 @@
    "sources": [
     "fandom-npcs-gallery"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Belurat, Tower Settlement",
+   "map": {
+    "layer": "dlc",
+    "x": 2387,
+    "y": 6712,
+    "near": "Belurat, Tower Settlement",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-hornsent-character",
@@ -1764,7 +2507,16 @@
    "sources": [
     "fandom-npcs-gallery"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Three Paths Cross, Gravesite Plain",
+   "map": {
+    "layer": "dlc",
+    "x": 3435,
+    "y": 7301,
+    "near": "Three-Path Cross",
+    "via": "grace",
+    "approx": true
+   }
   },
   {
    "id": "npc-puppet-of-anna",
@@ -1774,7 +2526,8 @@
    "sources": [
     "fandom-npcs-gallery"
    ],
-   "region": "Realm of Shadow"
+   "region": "Realm of Shadow",
+   "firstLocation": "Rabbath's Rise"
   }
  ]
 }

@@ -85,7 +85,7 @@ def fandom_pages(titles: list[str], refresh: bool = False) -> dict[str, dict]:
             tt = alias.get(t, t); tt = redir.get(tt, tt)
             p = pages.get(tt)
             rec = {"requested": t, "title": tt, "missing": True}
-            if p and not p.get("missing"):
+            if p and not p.get("missing") and not p.get("invalid") and p.get("revisions"):
                 rev = p["revisions"][0]
                 rec = {"requested": t, "title": tt, "missing": False, "pageid": p["pageid"], "revid": rev["revid"],
                        "timestamp": rev["timestamp"], "retrieved": now(), "wikitext": rev["slots"]["main"]["content"]}

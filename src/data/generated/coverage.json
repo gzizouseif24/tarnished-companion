@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:35:23Z",
+ "generated": "2026-12-01T16:04:27Z",
  "rows": [
   {
    "cat": "Boss encounters",
@@ -149,7 +149,7 @@
    "dlc": 19,
    "expected": "In-game place-name table: map IDs m10–m43 + evergaol names; plus Fandom dungeon categories",
    "missing": "None found in the game map registry. Fandom-only (overworld-tile) entries kept: Castle Ensis, Lake of Rot, Miquella's Haligtree, Shadow Keep, Church District, Leyndell Catacombs, Subterranean Inquisition Chamber, Fringefolk Hero's Grave, Divine Tower of Liurnia, Divine Tower of West Altus",
-   "limits": "Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox."
+   "limits": "On the map: 99 of 107 (not placed: Auriza Side Tomb, Auriza Hero's Grave, Sealed Tunnel, War-Dead Catacombs, Divine Tower of Caelid, Leyndell Catacombs, Chapel of Anticipation, Carian Study Hall). Legacy dungeons are pinned at the centre of their own Sites of Grace. Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox."
   },
   {
    "cat": "NPCs",
@@ -159,7 +159,7 @@
    "dlc": 16,
    "expected": "No authoritative total; Fandom 'NPCs' list (named characters)",
    "missing": "Generic enemies, spirit summons and cut characters are excluded.",
-   "limits": "Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game."
+   "limits": "On the map at their first wiki-listed location: 80 of 182. Not pinned when that location is a whole region or area (93, including Roundtable Hold residents) or missing (9). Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game."
   },
   {
    "cat": "NPC questlines & endings",

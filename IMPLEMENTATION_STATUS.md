@@ -23,7 +23,13 @@ The app has six pages in the main navigation: Overview, Bosses, Quests, Places, 
 - **Overview:** the next objective (rule-based, with its reason shown), four totals, one progress line per region, and the quests you are following.
 - **Bosses:** compact rows grouped into collapsible regions, with your most active region opened first. Tap the circle to mark a boss defeated, use the dropdown for other statuses, and tap the name for drops, runes and the wiki link. Search and region are always visible. Status, type and site sit behind a Filters button that shows how many filters are on.
 - **Quests:** collapsed cards sorted by status. Expanding a card shows its status and steps; spoilers default to "next step only". Ticking a step never overrides a failed, skipped or blocked status.
-- **Places:** Sites of Grace on a zoomable world map with three layers (Lands Between, Underground, Realm of Shadow). Tap a marker to mark it found; search flies to a grace or area; graces at the same spot share a marker. A List view (with mark-all per region) remains. Dungeons show linked boss progress, plus the NPC index. Only graces with a known map position are shown (407 of 419).
+- **Places → Map:** one zoomable world map with three layers (Lands Between, Underground, Realm of Shadow), showing three kinds of marker that can each be toggled:
+  - **Sites of Grace:** circles; tap to mark found. Only graces with a known position are shown (407 of 419).
+  - **Dungeons:** gold pins with a gate icon; tap to mark cleared, with boss progress (99 of 107 placed).
+  - **NPCs:** pale pins at their first wiki-listed location, with a wiki link (80 of 182 placed; NPCs whose first location is only a region, or Roundtable Hold, are not pinned).
+
+  Tapping any marker lists everything at that spot. Search covers all three kinds and prefers exact names.
+- **Places → Graces / Dungeons / NPCs:** list views (graces with mark-all per region).
 - **Hints:** key items and legendary items have a lightbulb. One tap shows the area, a second shows exactly where (from the wiki). Items can be filtered to "With hints".
 - **Items:** one category picker covers the 12 item categories plus the 11 collectible types, with type or armor-set and acquired/missing filters. Collectibles are listed per pickup location, by region.
 - **Achievements:** boss and item achievements tick themselves from your progress; the rest are ticked manually.
@@ -31,11 +37,12 @@ The app has six pages in the main navigation: Overview, Bosses, Quests, Places, 
 - **Search:** global search (Ctrl K) over about 3,100 records, respecting the DLC setting.
 - **Old links:** URLs from earlier versions (`/collections`, `/collectibles`, `/world`) redirect.
 - **Persistence:** versioned (v2), with migration of v1 saves and validated backup import.
-- **Tests:** 17 unit tests, plus a browser run of every page and its main interactions at desktop and 375px widths.
+- **Tests:** 18 unit tests, plus a browser run of every page and its main interactions at desktop and 375px widths.
 
 ## Not yet implemented
 
-- Map markers for bosses, dungeons and collectibles (only graces are on the map).
+- Map markers for bosses and collectibles.
+- Map pins for NPCs whose first location is a whole region or a landmark without a known position.
 - Exact positions for Realm of Shadow graces (currently approximate).
 - Per-item acquisition locations.
 - Merchant inventories.
