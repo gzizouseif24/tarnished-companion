@@ -24,7 +24,9 @@ The Sites of Grace map uses the official world-map images from the Elden Ring Wi
 npm run maps
 ```
 
-This downloads the three maps (Lands Between, Underground, Realm of Shadow) and cuts them into about 6,000 tiles (around 50 MB) in `public/maps/`. Until you run it, the Places page shows instructions and the List view still works.
+This downloads the three maps (Lands Between, Underground, Realm of Shadow) and cuts them into about 6,000 tiles (around 50 MB) in `public/maps/`.
+
+If the wiki's image server refuses the download from your network (HTTP 403), the command prints three links instead. Open each one in your browser, save the image into the `maps-download` folder under the name it gives, and run `npm run maps` again. Until you run it, the Places page shows instructions and the List view still works.
 
 ## Game data
 
