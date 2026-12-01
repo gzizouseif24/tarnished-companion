@@ -124,6 +124,7 @@ You don't need to run `npm run maps` again unless the map changes; running it ag
 - **"Pillow is not installed":** run the exact command it prints (normally `py -m pip install pillow`).
 - **`npm run maps` says `Missing script`:** your copy is out of date. Run `git pull origin main`, then `npm install`.
 - **`git pull` refuses because of local changes:** if you didn't change anything on purpose, discard them with `git restore .`, then pull again.
+- **`npm run dev` or the first page load feels slow:** the first start after `npm install` does a one-time "optimizing dependencies" step, which can take 10–30 seconds on Windows. Later starts take a few seconds. Dev mode also serves the app unbundled (about 50 files, including the game data), so the first page load takes a moment. For the fastest load, use `npm run build` then `npm run preview`. If it stays slow, add the project folder to Windows Defender's exclusions (Windows Security → Virus & threat protection → Exclusions), because scanning the 6,000 map tiles slows things down.
 - **Port 5173 is already in use:** another dev server is running. Close that window, or use the address Vite prints (it picks the next free port).
 
 ## macOS / Linux
