@@ -69,14 +69,19 @@ type State = {
   toggle: (kind: ToggleKind, id: string) => void; setMany: (kind: ToggleKind, ids: string[], value: boolean) => void;
   updateProfile: (p: Partial<Profile>) => void; importData: (profiles: Profile[]) => void;
   setSearchOpen: (v: boolean) => void; clearToast: () => void;
+  /** App-wide preferences (not part of a playthrough). */
+  showDlc: boolean; spoilers: Spoilers; setShowDlc: (v: boolean) => void; setSpoilers: (v: Spoilers) => void;
 };
+export type Spoilers = 'none' | 'hints' | 'full';
 
 const first = makeProfile();
 const onActive = (s: State, f: (p: Profile) => Profile) => s.profiles.map(p => (p.id === s.activeId ? f(p) : p));
 const LABEL: Record<ToggleKind, string> = { items: 'Collection updated', graces: 'Site of Grace updated', dungeons: 'Dungeon updated', collectibles: 'Collectible updated', achievements: 'Achievement updated' };
 
 export const useStore = create<State>()(persist((set) => ({
-  profiles: [first], activeId: first.id, searchOpen: false, toast: '',
+  profiles: [first], activeId: first.id, searchOpen: false, toast: '', showDlc: true, spoilers: 'hints',
+  setShowDlc: (v) => set({ showDlc: v, toast: v ? 'Shadow of the Erdtree content shown' : 'Shadow of the Erdtree content hidden' }),
+  setSpoilers: (v) => set({ spoilers: v }),
   setActive: (id) => set({ activeId: id, toast: 'Playthrough changed' }),
   createProfile: (character) => set(s => {
     const p = makeProfile(character, `Journey ${s.profiles.length + 1}`);
@@ -113,13 +118,13 @@ export const useStore = create<State>()(persist((set) => ({
   name: 'tarnished-companion-v1',
   version: 2,
   storage: createJSONStorage(() => localStorage),
-  partialize: (s) => ({ profiles: s.profiles, activeId: s.activeId }),
+  partialize: (s) => ({ profiles: s.profiles, activeId: s.activeId, showDlc: s.showDlc, spoilers: s.spoilers }),
   migrate: (persisted) => {
     const st = isObj(persisted) ? persisted : {};
     const profiles = (Array.isArray(st.profiles) ? st.profiles : []).map(normalizeProfile).filter((p): p is Profile => !!p);
     if (!profiles.length) profiles.push(makeProfile());
     const activeId = profiles.some(p => p.id === st.activeId) ? (st.activeId as string) : profiles[0].id;
-    return { profiles, activeId } as unknown as State;
+    return { profiles, activeId, showDlc: true, spoilers: 'hints' } as unknown as State;
   },
 }));
 export const activeProfile = (s: State) => s.profiles.find(p => p.id === s.activeId) ?? s.profiles[0];

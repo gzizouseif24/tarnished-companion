@@ -1,34 +1,28 @@
-import { useMemo, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
-import { BookOpen, Check, CircleDot, Crown, ExternalLink, Feather, Flame, Plus, Search, Skull, Sparkles, Swords } from 'lucide-react';
+import { useState } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Check, ChevronDown, ExternalLink } from 'lucide-react';
 import { bossRegions, bosses, graces, items, quests, regionRank, sortRegions } from '../data';
 import { activeProfile, useStore } from '../store';
-import type { Boss, BossStatus, Profile, QuestStatus } from '../types';
-import { MoreButton, PageHead, Progress, fmt, matches, usePaged } from '../ui';
+import type { Boss, BossStatus, Profile, Quest, QuestStatus } from '../types';
+import { FilterBar, MoreButton, PageHead, Progress, Section, fmt, matches, useDlcFilter, usePaged } from '../ui';
 
 // ---------------------------------------------------------------- guidance
-type Objective = { title: string; body: string; reason: string; path: string; cta: string };
+type Objective = { title: string; body: string; reason: string; path: string };
 
-/** Transparent rule-based suggestion; every rule is stated in the `reason` shown to the player. */
-export function nextObjective(p: Profile): Objective {
-  const active = quests.find(q => p.quests[q.id]?.status === 'in-progress');
+/** Transparent rule-based suggestion; the rule used is stated in `reason`. */
+export function nextObjective(p: Profile, keep: (r: { dlc: boolean }) => boolean = () => true): Objective {
+  const active = quests.find(q => keep(q) && p.quests[q.id]?.status === 'in-progress');
   if (active) {
     const step = active.steps.find(s => !p.quests[active.id]?.steps[s.id]);
-    if (step) return { title: active.name, body: step.text, reason: 'Next unchecked step of an in-progress quest in your journal.', path: `/quests?q=${encodeURIComponent(active.name)}`, cta: 'Open quest' };
+    if (step) return { title: active.name, body: step.text, reason: 'Next step of a quest you are following', path: `/quests?q=${encodeURIComponent(active.name)}` };
   }
-  const activity = regionActivity(p);
-  const region = activity[0]?.region ?? 'Limgrave';
-  const target = bosses.filter(b => b.region === region && !b.dlc).concat(bosses.filter(b => b.region === region))
-    .find(b => !['defeated', 'skipped'].includes(p.bosses[b.id] ?? 'unseen'));
-  if (target) return {
-    title: target.name, body: `${target.location}, ${target.area}. ${p.bosses[target.id] === 'encountered' ? 'You have encountered this boss but not felled it.' : 'Not yet defeated.'}`,
-    reason: activity.length ? `Unfinished encounter in ${region}, the region where you have logged the most progress.` : 'No progress logged yet, so this starts with the first region.',
-    path: `/bosses?q=${encodeURIComponent(target.name)}`, cta: 'View encounter',
-  };
-  return { title: 'Region complete', body: `Every encounter in ${region} is logged.`, reason: 'All bosses in your most active region are defeated or skipped.', path: '/bosses', cta: 'Choose a new region' };
+  const region = regionActivity(p)[0]?.region ?? 'Limgrave';
+  const target = bosses.filter(b => keep(b) && b.region === region).find(b => !['defeated', 'skipped'].includes(p.bosses[b.id] ?? 'unseen'));
+  if (target) return { title: target.name, body: `${target.location} · ${target.region}`, reason: `Unfinished boss in ${region}, where you have made the most progress`, path: `/bosses?q=${encodeURIComponent(target.name)}` };
+  return { title: `${region} is complete`, body: 'Every boss here is defeated or skipped.', reason: 'Pick a new region on the Bosses page', path: '/bosses' };
 }
 
-/** Regions ranked by the amount of logged progress (defeated bosses + discovered graces). */
+/** Regions ranked by logged progress (defeated/encountered bosses + discovered graces). */
 export function regionActivity(p: Profile) {
   const score = new Map<string, number>();
   for (const b of bosses) if (p.bosses[b.id] === 'defeated' || p.bosses[b.id] === 'encountered') score.set(b.region, (score.get(b.region) ?? 0) + 1);
@@ -38,123 +32,111 @@ export function regionActivity(p: Profile) {
 
 export function Dashboard() {
   const p = useStore(activeProfile);
+  const keep = useDlcFilter();
   const navigate = useNavigate();
-  const defeated = bosses.filter(b => p.bosses[b.id] === 'defeated').length;
-  const acquired = items.filter(i => p.items[i.id]).length;
-  const found = graces.filter(g => p.graces[g.id]).length;
-  const activeQ = quests.filter(q => p.quests[q.id]?.status === 'in-progress');
-  const obj = nextObjective(p);
-  const activity = regionActivity(p);
-  const regions = sortRegions([...activity.map(a => a.region), ...bossRegions]).slice(0, activity.length > 6 ? activity.length : 6);
+  const B = bosses.filter(keep), I = items.filter(keep), G = graces.filter(keep), Q = quests.filter(keep);
+  const obj = nextObjective(p, keep);
+  const activeQ = Q.filter(q => p.quests[q.id]?.status === 'in-progress');
+  const stats = [
+    ['/bosses', 'Bosses', B.filter(b => p.bosses[b.id] === 'defeated').length, B.length],
+    ['/items', 'Items', I.filter(i => p.items[i.id]).length, I.length],
+    ['/places', 'Graces', G.filter(g => p.graces[g.id]).length, G.length],
+    ['/quests', 'Quests done', Q.filter(q => p.quests[q.id]?.status === 'completed').length, Q.length],
+  ] as const;
   return <>
-    <PageHead eyebrow={`Journey ${p.journey} · ${p.className}`} title={`Rise, ${p.character.split(',')[0]}.`} copy="Your path through the Lands Between and the Realm of Shadow, kept on this device."
-      actions={<button className="gold-btn" onClick={() => navigate('/bosses')}><Plus /> Log progress</button>} />
-    <section className="hero-grid">
-      <div className="hero-card">
-        <div className="rune-ring"><span>{p.level}</span><small>LEVEL</small></div>
-        <div className="hero-copy">
-          <small>THE TARNISHED</small><h2>{p.character}</h2><p>{p.className} · Journey {p.journey}</p>
-          {activity[0] && <div className="region-tag"><Flame /> Most progress logged in {activity[0].region}</div>}
-        </div>
-      </div>
-      <div className="objective-card">
-        <span className="card-label">Guidance of grace</span><h3>{obj.title}</h3><p>{obj.body}</p>
-        <div className="reason"><Sparkles /> {obj.reason}</div>
-        <button onClick={() => navigate(obj.path)}>{obj.cta}</button>
-      </div>
-    </section>
-    <section className="metric-grid">
-      <button onClick={() => navigate('/bosses')}><Skull /><div><strong>{defeated}</strong><small>Bosses defeated</small></div><span>of {fmt(bosses.length)} encounters</span></button>
-      <button onClick={() => navigate('/collections')}><Swords /><div><strong>{fmt(acquired)}</strong><small>Items acquired</small></div><span>of {fmt(items.length)} tracked items</span></button>
-      <button onClick={() => navigate('/world')}><Flame /><div><strong>{found}</strong><small>Sites of Grace</small></div><span>of {graces.length} discovered</span></button>
-      <button onClick={() => navigate('/quests')}><BookOpen /><div><strong>{activeQ.length}</strong><small>Active quests</small></div><span>{quests.length} questlines and endings</span></button>
-    </section>
-    <div className="dashboard-cols">
-      <section className="panel">
-        <div className="panel-title"><div><small>REGIONAL PROGRESS</small><h2>The road ahead</h2></div><button onClick={() => navigate('/world')}>All regions</button></div>
-        {regions.map(r => {
-          const rb = bosses.filter(b => b.region === r); const rg = graces.filter(g => g.region === r);
-          const d = rb.filter(b => p.bosses[b.id] === 'defeated').length; const g = rg.filter(x => p.graces[x.id]).length;
-          return <Progress key={r} value={d + g} total={rb.length + rg.length} label={r} note={`${d}/${rb.length} bosses · ${g}/${rg.length} graces`} />;
+    <PageHead title={`Welcome back, ${p.character.split(',')[0]}`} />
+    <button className="objective" onClick={() => navigate(obj.path)}>
+      <small>Up next</small><b>{obj.title}</b><span>{obj.body}</span><em>{obj.reason} →</em>
+    </button>
+    <div className="stats">{stats.map(([to, label, v, t]) => (
+      <Link key={to} to={to} className="stat-tile"><b>{fmt(v)}</b><span>{label}</span><small>of {fmt(t)}</small></Link>
+    ))}</div>
+    <div className="two-col">
+      <section className="card">
+        <h2>Regions</h2>
+        {sortRegions(B.map(b => b.region)).map(r => {
+          const rb = B.filter(b => b.region === r), rg = G.filter(g => g.region === r);
+          return <Progress key={r} label={r} value={rb.filter(b => p.bosses[b.id] === 'defeated').length + rg.filter(g => p.graces[g.id]).length} total={rb.length + rg.length} />;
         })}
+        <p className="hint">Bosses defeated plus graces found.</p>
       </section>
-      <section className="panel">
-        <div className="panel-title"><div><small>ACTIVE THREADS</small><h2>Quest journal</h2></div><button onClick={() => navigate('/quests')}>All quests</button></div>
-        {activeQ.length ? activeQ.slice(0, 6).map(q => (
-          <div className="quest-mini" key={q.id}><div className="portrait"><Feather /></div>
-            <div><b>{q.name}</b><span>{q.kind}{q.dlc ? ' · Shadow of the Erdtree' : ''}</span><small>{q.steps.filter(s => p.quests[q.id].steps[s.id]).length} of {q.steps.length} steps</small></div></div>
-        )) : <p className="disclaimer">No quest marked in progress yet.</p>}
-        {p.notes && <div className="note"><b>Personal note</b><p>{p.notes}</p></div>}
+      <section className="card">
+        <h2>Following</h2>
+        {activeQ.length ? activeQ.map(q => (
+          <Link className="mini-row" key={q.id} to={`/quests?q=${encodeURIComponent(q.name)}`}>
+            <b>{q.name}</b><small>{q.steps.filter(s => p.quests[q.id].steps[s.id]).length}/{q.steps.length}</small>
+          </Link>
+        )) : <p className="hint">No quests in progress. Set a quest to “In progress” to follow it here.</p>}
       </section>
     </div>
   </>;
 }
 
 // ---------------------------------------------------------------- bosses
-const STATUS_LABEL: Record<BossStatus, string> = { unseen: 'Not encountered', encountered: 'Encountered', defeated: 'Defeated', skipped: 'Skipped' };
+const STATUS: [BossStatus, string][] = [['unseen', 'Not met'], ['encountered', 'Encountered'], ['defeated', 'Defeated'], ['skipped', 'Skipped']];
 
 export function Bosses() {
   const p = useStore(activeProfile);
   const update = useStore(s => s.updateBoss);
+  const keep = useDlcFilter();
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
   const [region, setRegion] = useState('all');
   const [site, setSite] = useState('all');
-  const [game, setGame] = useState('all');
   const [status, setStatus] = useState('all');
   const [tag, setTag] = useState('all');
-  const sites = useMemo(() => [...new Set(bosses.map(b => b.site))].sort(), []);
-  const shown = bosses.filter(b => (region === 'all' || b.region === region) && (site === 'all' || b.site === site)
-    && (game === 'all' || (game === 'dlc') === b.dlc) && (status === 'all' || (p.bosses[b.id] ?? 'unseen') === status)
+  const pool = bosses.filter(keep);
+  const sites = [...new Set(pool.map(b => b.site))].sort();
+  const shown = pool.filter(b => (region === 'all' || b.region === region) && (site === 'all' || b.site === site)
+    && (status === 'all' || (p.bosses[b.id] ?? 'unseen') === status)
     && (tag === 'all' || !!b[tag as 'remembrance' | 'shardbearer' | 'achievement']) && matches(q, b.name, b.location, b.area, ...(b.drops ?? [])));
-  const grouped = sortRegions(shown.map(b => b.region)).map(r => [r, shown.filter(b => b.region === r)] as const);
-  const count = (s: BossStatus) => bosses.filter(b => (p.bosses[b.id] ?? 'unseen') === s).length;
+  const filtering = !!q || region !== 'all' || site !== 'all' || status !== 'all' || tag !== 'all';
+  const current = regionActivity(p)[0]?.region ?? bossRegions[0];
+  const defeated = pool.filter(b => p.bosses[b.id] === 'defeated').length;
   return <>
-    <PageHead eyebrow="Journey · Encounters" title="Boss Chronicle" copy={`${bosses.length} individual encounters. Repeated bosses at different locations are separate entries.`} />
-    <div className="toolbar">
-      <label><Search /><input placeholder="Search bosses, locations or drops" value={q} onChange={e => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })} /></label>
-      <select aria-label="Region" value={region} onChange={e => setRegion(e.target.value)}><option value="all">All regions</option>{bossRegions.map(r => <option key={r}>{r}</option>)}</select>
-      <select aria-label="Site type" value={site} onChange={e => setSite(e.target.value)}><option value="all">All site types</option>{sites.map(s => <option key={s}>{s}</option>)}</select>
-      <select aria-label="Game" value={game} onChange={e => setGame(e.target.value)}><option value="all">Base game + DLC</option><option value="base">Base game</option><option value="dlc">Shadow of the Erdtree</option></select>
-      <select aria-label="Status" value={status} onChange={e => setStatus(e.target.value)}><option value="all">Any status</option>{Object.entries(STATUS_LABEL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-      <select aria-label="Category" value={tag} onChange={e => setTag(e.target.value)}><option value="all">All bosses</option><option value="remembrance">Remembrance</option><option value="shardbearer">Shardbearers</option><option value="achievement">Achievement bosses</option></select>
-    </div>
-    <div className="summary-strip">
-      <span><b>{count('defeated')}</b> defeated</span><span><b>{count('encountered')}</b> encountered</span>
-      <span><b>{count('unseen')}</b> not encountered</span><span><b>{count('skipped')}</b> skipped</span><span><b>{shown.length}</b> shown</span>
-    </div>
-    {grouped.length === 0 && <p className="empty">No encounter matches these filters.</p>}
-    {grouped.map(([r, list]) => <BossRegion key={r} region={r} list={list} p={p} update={update} />)}
+    <PageHead title="Bosses" actions={<span className="head-count">{defeated}/{pool.length} defeated</span>} />
+    <FilterBar q={q} onQ={v => setParams(v ? { q: v } : {}, { replace: true })} placeholder="Search bosses, places, drops"
+      active={[site, status, tag].filter(x => x !== 'all').length}
+      primary={<select aria-label="Region" value={region} onChange={e => setRegion(e.target.value)}><option value="all">All regions</option>{sortRegions(pool.map(b => b.region)).map(r => <option key={r}>{r}</option>)}</select>}>
+      <label>Status<select value={status} onChange={e => setStatus(e.target.value)}><option value="all">Any</option>{STATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
+      <label>Type<select value={tag} onChange={e => setTag(e.target.value)}><option value="all">All bosses</option><option value="remembrance">Remembrance</option><option value="shardbearer">Shardbearers</option><option value="achievement">Achievement bosses</option></select></label>
+      <label>Site<select value={site} onChange={e => setSite(e.target.value)}><option value="all">Any site</option>{sites.map(s => <option key={s}>{s}</option>)}</select></label>
+    </FilterBar>
+    {shown.length === 0 && <p className="empty">No boss matches. Try clearing the filters.</p>}
+    {sortRegions(shown.map(b => b.region)).map(r => {
+      const list = shown.filter(b => b.region === r);
+      return <Section key={r + filtering} title={r} done={list.filter(b => p.bosses[b.id] === 'defeated').length} total={list.length} defaultOpen={filtering || r === current}>
+        <BossRows list={list} p={p} update={update} />
+      </Section>;
+    })}
   </>;
 }
 
-function BossRegion({ region, list, p, update }: { region: string; list: readonly Boss[]; p: Profile; update: (id: string, s: BossStatus) => void }) {
-  const done = list.filter(b => p.bosses[b.id] === 'defeated').length;
-  const { shown, more, showMore, showAll } = usePaged([...list], 40, region + list.length);
-  return <section className="region-block">
-    <h2 className="region-head"><span>{region}</span><small>{done} / {list.length} defeated</small></h2>
-    <div className="boss-list">
-      {shown.map(b => {
-        const st = p.bosses[b.id] ?? 'unseen';
-        return <article className={`boss ${st}`} key={b.id}>
-          <div className="boss-art"><Skull />{b.dlc && <small>ERDTREE</small>}</div>
-          <div className="boss-main">
-            <div className="tags"><span>{b.site}</span><span>{b.area}</span>{b.remembrance && <span>Remembrance</span>}{b.shardbearer && <span>Shardbearer</span>}{!b.flag && <span title="No boss-defeat flag in the game registries">wiki-listed</span>}</div>
-            <h2>{b.name}</h2><p>{b.location}{b.location !== b.area ? ` · ${b.area}` : ''}</p>
-            {(b.drops?.length || b.runes) && <div className="reward"><Crown /> {[...(b.drops ?? []), b.runes ? `${fmt(b.runes)} runes` : ''].filter(Boolean).join(' · ')}</div>}
-            {b.wiki?.[0] && <a className="source-link" href={b.wiki[0]} target="_blank" rel="noreferrer">Wiki <ExternalLink /></a>}
-          </div>
-          <div className="status-control"><small>ENCOUNTER STATUS</small>
-            <select aria-label={`${b.name} (${b.location}) status`} value={st} onChange={e => update(b.id, e.target.value as BossStatus)}>
-              {Object.entries(STATUS_LABEL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-            </select>
-            {st === 'defeated' && <span className="defeated-mark"><Check /> Felled</span>}
-          </div>
-        </article>;
-      })}
-    </div>
+function BossRows({ list, p, update }: { list: Boss[]; p: Profile; update: (id: string, s: BossStatus) => void }) {
+  const [open, setOpen] = useState<string | null>(null);
+  const { shown, more, showMore, showAll } = usePaged(list, 50, String(list.length));
+  return <div className="rows">
+    {shown.map(b => {
+      const st = p.bosses[b.id] ?? 'unseen';
+      const extra = [...(b.drops ?? []), b.runes ? `${fmt(b.runes)} runes` : ''].filter(Boolean).join(' · ');
+      return <div key={b.id} className={`row ${st}`}>
+        <button className="tick" aria-pressed={st === 'defeated'} aria-label={`Mark ${b.name} (${b.location}) ${st === 'defeated' ? 'not defeated' : 'defeated'}`}
+          onClick={() => update(b.id, st === 'defeated' ? 'unseen' : 'defeated')}><Check /></button>
+        <button className="row-main" aria-expanded={open === b.id} onClick={() => setOpen(open === b.id ? null : b.id)}>
+          <b>{b.name}</b><small>{b.location}{b.dlc ? ' · DLC' : ''}</small>
+        </button>
+        <select className="mini-select" aria-label={`${b.name} status`} value={st} onChange={e => update(b.id, e.target.value as BossStatus)}>
+          {STATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+        </select>
+        {open === b.id && <div className="row-detail">
+          <p>{[b.site, b.area !== b.location ? b.area : '', b.remembrance ? 'Remembrance' : '', b.shardbearer ? 'Shardbearer' : ''].filter(Boolean).join(' · ')}</p>
+          {extra && <p>Rewards: {extra}</p>}
+          {b.wiki?.[0] && <a href={b.wiki[0]} target="_blank" rel="noreferrer">Open wiki page <ExternalLink /></a>}
+        </div>}
+      </div>;
+    })}
     <MoreButton more={more} showMore={showMore} showAll={showAll} />
-  </section>;
+  </div>;
 }
 
 // ---------------------------------------------------------------- quests
@@ -162,47 +144,56 @@ const QSTATUS: [QuestStatus, string][] = [['not-started', 'Not started'], ['avai
 
 export function Quests() {
   const p = useStore(activeProfile);
-  const updateQuest = useStore(s => s.updateQuest);
-  const toggle = useStore(s => s.toggleQuestStep);
+  const keep = useDlcFilter();
+  const spoilers = useStore(s => s.spoilers);
+  const setSpoilers = useStore(s => s.setSpoilers);
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
-  const [spoiler, setSpoiler] = useState<'none' | 'hints' | 'full'>('hints');
-  const [kind, setKind] = useState('all');
-  const [game, setGame] = useState('all');
   const [status, setStatus] = useState('all');
-  const shown = quests.filter(x => (kind === 'all' || x.kind === kind) && (game === 'all' || (game === 'dlc') === x.dlc)
-    && (status === 'all' || (p.quests[x.id]?.status ?? 'not-started') === status) && matches(q, x.name));
+  const [kind, setKind] = useState('all');
+  const pool = quests.filter(keep);
+  const shown = pool.filter(x => (kind === 'all' || x.kind === kind) && (status === 'all' || (p.quests[x.id]?.status ?? 'not-started') === status) && matches(q, x.name))
+    .sort((a, b) => rank(p, a) - rank(p, b));
   return <>
-    <PageHead eyebrow="Journey · Guidance" title="Quest Journal" copy="Steps are manual and reversible. Outcomes are never inferred: mark failed or skipped questlines yourself."
-      actions={<div className="spoiler"><span>Spoilers</span>{(['none', 'hints', 'full'] as const).map(x => <button key={x} className={spoiler === x ? 'active' : ''} onClick={() => setSpoiler(x)}>{x}</button>)}</div>} />
-    <div className="toolbar">
-      <label><Search /><input placeholder="Search questlines" value={q} onChange={e => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })} /></label>
-      <select aria-label="Kind" value={kind} onChange={e => setKind(e.target.value)}><option value="all">Questlines & endings</option><option>NPC questline</option><option>Ending</option></select>
-      <select aria-label="Game" value={game} onChange={e => setGame(e.target.value)}><option value="all">Base game + DLC</option><option value="base">Base game</option><option value="dlc">Shadow of the Erdtree</option></select>
-      <select aria-label="Status" value={status} onChange={e => setStatus(e.target.value)}><option value="all">Any status</option>{QSTATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-    </div>
-    {shown.length === 0 && <p className="empty">No questline matches these filters.</p>}
-    <div className="quest-grid">{shown.map(x => {
-      const st = p.quests[x.id] ?? { status: 'not-started' as QuestStatus, steps: {} };
-      const lastDone = x.steps.reduce((last, s, i) => (st.steps[s.id] ? i : last), -1);
-      const sealed = spoiler === 'none' && st.status === 'not-started';
-      const done = x.steps.filter(s => st.steps[s.id]).length;
-      return <article className="quest-card" key={x.id}>
-        <div className="quest-top">
-          <div><small>{x.dlc ? 'SHADOW OF THE ERDTREE' : x.kind.toUpperCase()}</small><h2>{sealed ? 'Unknown thread' : x.name}</h2><p>{done} of {x.steps.length} steps</p></div>
-          <select aria-label={`${x.name} status`} value={st.status} onChange={e => updateQuest(x.id, e.target.value as QuestStatus)}>{QSTATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-        </div>
-        {sealed ? <div className="sealed"><CircleDot /><p>Steps are sealed until you begin this quest.</p></div> :
-          <div className="steps">{x.steps.map((s, i) => {
-            const hidden = spoiler === 'hints' && i > lastDone + 1;
-            return <label className={hidden ? 'hidden-step' : ''} key={s.id}>
-              <input type="checkbox" checked={!!st.steps[s.id]} onChange={() => toggle(x.id, s.id, x.steps.map(y => y.id))} />
-              <span><i>{st.steps[s.id] ? <Check /> : i + 1}</i>{hidden ? 'A later step remains veiled' : s.text}</span>
-            </label>;
-          })}</div>}
-      </article>;
-    })}</div>
-    <p className="disclaimer">Quest steps: Gobluebro/Elden-Ring-Checklist (MIT). {quests.reduce((n, x) => n + x.steps.length, 0)} steps across {quests.length} questlines.</p>
+    <PageHead title="Quests" actions={<span className="head-count">{pool.filter(x => p.quests[x.id]?.status === 'completed').length}/{pool.length} completed</span>} />
+    <FilterBar q={q} onQ={v => setParams(v ? { q: v } : {}, { replace: true })} placeholder="Search quests" active={[status, kind].filter(x => x !== 'all').length + (spoilers !== 'hints' ? 1 : 0)}
+      primary={<select aria-label="Status" value={status} onChange={e => setStatus(e.target.value)}><option value="all">Any status</option>{QSTATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>}>
+      <label>Show<select value={kind} onChange={e => setKind(e.target.value)}><option value="all">Questlines & endings</option><option>NPC questline</option><option>Ending</option></select></label>
+      <label>Spoilers<select value={spoilers} onChange={e => setSpoilers(e.target.value as typeof spoilers)}><option value="none">Hide unstarted quests</option><option value="hints">Show next step only</option><option value="full">Show all steps</option></select></label>
+    </FilterBar>
+    {shown.length === 0 && <p className="empty">No quest matches.</p>}
+    <div className="rows quest-rows">{shown.map(x => <QuestCard key={x.id} quest={x} p={p} spoilers={spoilers} startOpen={!!q && shown.length === 1} />)}</div>
   </>;
 }
+const rank = (p: Profile, q: Quest) => ({ 'in-progress': 0, available: 1, blocked: 2, 'not-started': 3, completed: 4, failed: 5, skipped: 6 })[p.quests[q.id]?.status ?? 'not-started'];
 
+function QuestCard({ quest: x, p, spoilers, startOpen }: { quest: Quest; p: Profile; spoilers: string; startOpen: boolean }) {
+  const [open, setOpen] = useState(startOpen);
+  const updateQuest = useStore(s => s.updateQuest);
+  const toggle = useStore(s => s.toggleQuestStep);
+  const st = p.quests[x.id] ?? { status: 'not-started' as QuestStatus, steps: {} };
+  const done = x.steps.filter(s => st.steps[s.id]).length;
+  const sealed = spoilers === 'none' && st.status === 'not-started';
+  const nextIdx = x.steps.findIndex(s => !st.steps[s.id]);
+  const visible = spoilers === 'full' ? x.steps : x.steps.filter((s, i) => st.steps[s.id] || i === nextIdx);
+  const hidden = x.steps.length - visible.length;
+  return <div className={`quest ${st.status} ${open ? 'open' : ''}`}>
+    <button className="quest-head" aria-expanded={open} onClick={() => setOpen(!open)}>
+      <span><b>{sealed ? 'Unknown quest' : x.name}</b><small>{QSTATUS.find(([k]) => k === st.status)![1]}{x.kind === 'Ending' ? ' · Ending' : ''}{x.dlc ? ' · DLC' : ''}</small></span>
+      <span className="section-count">{done}/{x.steps.length}</span><ChevronDown className="chev" />
+    </button>
+    {open && <div className="quest-body">
+      <label className="inline-field">Status<select value={st.status} onChange={e => updateQuest(x.id, e.target.value as QuestStatus)}>{QSTATUS.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
+      {sealed ? <p className="hint">Start this quest to reveal its steps, or change spoilers in Filters.</p> : <ol className="steps">
+        {visible.map(s => {
+          const i = x.steps.indexOf(s);
+          return <li key={s.id}><label className={st.steps[s.id] ? 'done' : ''}>
+            <input type="checkbox" checked={!!st.steps[s.id]} onChange={() => toggle(x.id, s.id, x.steps.map(y => y.id))} />
+            <span><i>{i + 1}</i>{s.text}</span>
+          </label></li>;
+        })}
+        {hidden > 0 && <li className="hint">{hidden} later step{hidden > 1 ? 's' : ''} hidden. Tick the current step to reveal the next.</li>}
+      </ol>}
+    </div>}
+  </div>;
+}

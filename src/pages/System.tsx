@@ -1,9 +1,10 @@
 import { useRef } from 'react';
-import { BookOpen, Check, CircleDot, Download, Flame, Map, PackageSearch, Plus, Upload, UserRound, X } from 'lucide-react';
+import { Check, Download, Plus, Upload, X } from 'lucide-react';
 import { coverage, totals } from '../data';
 import { activeProfile, normalizeProfile, useStore } from '../store';
 import type { Profile, Stats } from '../types';
-import { PageHead, Progress, fmt } from '../ui';
+import { PageHead, fmt } from '../ui';
+import type { Spoilers } from '../store';
 
 const CLASSES = ['Vagabond', 'Warrior', 'Hero', 'Bandit', 'Astrologer', 'Prophet', 'Samurai', 'Prisoner', 'Confessor', 'Wretch'];
 /** Equip-load bands (percentage of maximum load): light < 30, medium < 70, heavy < 100, overloaded ≥ 100. */
@@ -18,10 +19,9 @@ export function Character() {
   const load = p.maxEquipLoad > 0 ? (p.equipmentWeight / p.maxEquipLoad) * 100 : 0;
   const cls = loadClass(p.equipmentWeight, p.maxEquipLoad);
   return <>
-    <PageHead eyebrow="Character · Status" title={p.character} copy="A manual profile for planning and reference. No connection to the game process." />
+    <PageHead title="Character" />
     <div className="character-layout">
       <section className="status-card">
-        <div className="crest"><UserRound /></div>
         <label>Character name<input value={p.character} onChange={e => update({ character: e.target.value })} /></label>
         <div className="field-row">
           <label>Class<select value={p.className} onChange={e => update({ className: e.target.value })}>{CLASSES.map(c => <option key={c}>{c}</option>)}</select></label>
@@ -35,25 +35,14 @@ export function Character() {
         ))}
       </section>
       <section className="build-card">
-        <small>LOADOUT FORECAST</small><h2>Equip load</h2>
+        <h2>Equip load</h2>
         <div className="load-orb"><strong>{load.toFixed(1)}%</strong><span>{cls} load</span></div>
         <div className="load-inputs">
           <label>Equipped weight<input type="number" step="0.1" min={0} value={p.equipmentWeight} onChange={e => update({ equipmentWeight: Math.max(0, +e.target.value || 0) })} /></label>
           <label>Maximum load<input type="number" step="0.1" min={0.1} value={p.maxEquipLoad} onChange={e => update({ maxEquipLoad: Math.max(0.1, +e.target.value || 0.1) })} /></label>
         </div>
-        <Progress value={Math.round(p.equipmentWeight * 10)} total={Math.round(p.maxEquipLoad * 10)} label={`${cls} load`} />
         <p className="disclaimer">Bands: light below 30%, medium below 70%, heavy below 100%, overloaded at 100% or more of maximum load.</p>
       </section>
-    </div>
-  </>;
-}
-
-export function MapPage() {
-  return <>
-    <PageHead eyebrow="Journey · Cartography" title="World Map" copy="Regional tracking is available on the Graces, Dungeons & NPCs page." />
-    <div className="map-placeholder"><div className="map-lines" /><Map /><h2>Map tiles and coordinates not bundled</h2>
-      <p>No openly licensed source of map imagery with verified marker coordinates was found, so this build does not draw a map or place markers. Bosses, graces and dungeons are grouped by region instead.</p>
-      <div><span><CircleDot /> {totals.bosses} boss encounters</span><span><Flame /> {totals.graces} Sites of Grace</span><span><BookOpen /> {totals.dungeons} dungeons</span></div>
     </div>
   </>;
 }
@@ -65,7 +54,7 @@ export function Profiles() {
   const create = useStore(s => s.createProfile);
   const remove = useStore(s => s.deleteProfile);
   return <>
-    <PageHead eyebrow="System · Journeys" title="Playthroughs" copy="Keep independent progression for every Tarnished."
+    <PageHead title="Playthroughs"
       actions={<button className="gold-btn" onClick={() => create(`Tarnished ${profiles.length + 1}`)}><Plus /> New playthrough</button>} />
     <div className="profiles">{profiles.map(p => (
       <article key={p.id} className={p.id === active ? 'active' : ''}>
@@ -93,6 +82,10 @@ export function parseBackup(d: unknown): { profiles: Profile[] } | { error: stri
 export function SettingsPage() {
   const profiles = useStore(s => s.profiles);
   const importData = useStore(s => s.importData);
+  const showDlc = useStore(s => s.showDlc);
+  const setShowDlc = useStore(s => s.setShowDlc);
+  const spoilers = useStore(s => s.spoilers);
+  const setSpoilers = useStore(s => s.setSpoilers);
   const input = useRef<HTMLInputElement>(null);
   const download = () => {
     const blob = new Blob([JSON.stringify({ format: 'tarnished-companion', version: 2, exportedAt: new Date().toISOString(), profiles }, null, 2)], { type: 'application/json' });
@@ -108,22 +101,33 @@ export function SettingsPage() {
     if (confirm(`Replace all local playthroughs with the ${r.profiles.length} in this backup?`)) importData(r.profiles);
   };
   return <>
-    <PageHead eyebrow="System · Stewardship" title="Data & Settings" copy="Your progression remains in this browser unless you export it." />
-    <div className="settings-grid">
-      <section className="panel"><Download /><h2>Export a complete backup</h2><p>Download all playthroughs, progression and notes as readable JSON.</p><button className="gold-btn" onClick={download}>Export backup</button></section>
-      <section className="panel"><Upload /><h2>Restore from backup</h2><p>Every playthrough is validated first. Existing progress is replaced only after confirmation.</p>
-        <input ref={input} hidden type="file" accept="application/json" onChange={upload} /><button onClick={() => input.current?.click()}>Choose backup file</button></section>
-      <section className="panel"><PackageSearch /><h2>Reference data</h2><p>{fmt(totals.bosses)} boss encounters, {fmt(totals.items)} items, {totals.graces} Sites of Grace, {totals.dungeons} dungeons, {totals.npcs} NPCs, {totals.quests} questlines, {totals.collectibles} collectible locations and {totals.achievements} achievements.</p></section>
-    </div>
-    <section className="panel coverage-panel">
-      <div className="panel-title"><div><small>AUDITED {coverage.generated.slice(0, 10)}</small><h2>Dataset coverage</h2></div></div>
-      <table className="coverage">
-        <thead><tr><th>Category</th><th>Status</th><th>Base</th><th>DLC</th><th>Reference</th></tr></thead>
-        <tbody>{coverage.rows.map(r => (
-          <tr key={r.cat}><td>{r.cat}</td><td className={r.status.startsWith('Complete') ? 'ok' : 'partial'}>{r.status}</td><td>{fmt(r.base)}</td><td>{fmt(r.dlc)}</td><td>{r.expected}<small>{r.missing}</small></td></tr>
-        ))}</tbody>
-      </table>
-      <p className="disclaimer">Sources: game-ID lists from CyberGiant7/Elden-Ring-Automatic-Checklist (MIT); quest steps and collectible locations from Gobluebro/Elden-Ring-Checklist (MIT); boss pages, NPC, dungeon, armor-set, key-item and achievement lists from the Elden Ring Wiki on Fandom (CC BY-SA 3.0). Elden Ring is a trademark of FromSoftware / Bandai Namco; this is an unofficial fan tool.</p>
+    <PageHead title="Settings" />
+    <section className="card settings">
+      <h2>Content</h2>
+      <label className="switch-row"><span><b>Show Shadow of the Erdtree content</b><small>Turn off to hide DLC bosses, items, places and quests everywhere.</small></span>
+        <input type="checkbox" role="switch" checked={showDlc} onChange={e => setShowDlc(e.target.checked)} /></label>
+      <label className="switch-row"><span><b>Quest spoilers</b><small>How much of each quest the journal reveals.</small></span>
+        <select value={spoilers} onChange={e => setSpoilers(e.target.value as Spoilers)}><option value="none">Hide unstarted quests</option><option value="hints">Next step only</option><option value="full">All steps</option></select></label>
     </section>
+    <section className="card settings">
+      <h2>Backup</h2>
+      <p className="hint">Progress is saved in this browser only. Export a backup before clearing browser data or switching devices.</p>
+      <div className="btn-row">
+        <button className="gold-btn" onClick={download}><Download /> Export backup</button>
+        <button className="plain-btn" onClick={() => input.current?.click()}><Upload /> Restore backup</button>
+        <input ref={input} hidden type="file" accept="application/json" onChange={upload} />
+      </div>
+    </section>
+    <details className="card settings">
+      <summary><h2>About the data</h2><small>{fmt(totals.bosses)} bosses · {fmt(totals.items)} items · {totals.graces} graces · {totals.dungeons} dungeons</small></summary>
+      <p className="hint">No map is included: no openly licensed map with verified coordinates exists. Item acquisition locations are not included. Audited {coverage.generated.slice(0, 10)}.</p>
+      <div className="table-wrap"><table className="coverage">
+        <thead><tr><th>Category</th><th>Status</th><th>Base</th><th>DLC</th></tr></thead>
+        <tbody>{coverage.rows.map(r => (
+          <tr key={r.cat}><td>{r.cat}</td><td className={r.status.startsWith('Complete') ? 'ok' : 'partial'}>{r.status}</td><td>{fmt(r.base)}</td><td>{fmt(r.dlc)}</td></tr>
+        ))}</tbody>
+      </table></div>
+      <p className="hint">Sources: CyberGiant7/Elden-Ring-Automatic-Checklist and Gobluebro/Elden-Ring-Checklist (MIT); Elden Ring Wiki on Fandom (CC BY-SA 3.0). Elden Ring is a trademark of FromSoftware / Bandai Namco; this is an unofficial fan tool.</p>
+    </details>
   </>;
 }

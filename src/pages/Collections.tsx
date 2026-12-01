@@ -1,94 +1,95 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Boxes, Check, ExternalLink, Flame, Plus, Search, Sparkles, Swords, Trophy } from 'lucide-react';
-import { achievements, bossById, collectibles, dungeons, graceRegions, graces, itemById, itemCategories, npcs, sortRegions } from '../data';
+import { Check, ExternalLink } from 'lucide-react';
+import { achievements, bossById, collectibles, dungeons, graces, itemById, itemCategories, npcs, sortRegions } from '../data';
 import { activeProfile, useStore } from '../store';
-import type { Item } from '../types';
-import { MoreButton, PageHead, Progress, fmt, matches, usePaged } from '../ui';
+import type { ToggleKind } from '../store';
+import { regionActivity } from './Journey';
+import { FilterBar, MoreButton, PageHead, Progress, Section, matches, useDlcFilter, usePaged } from '../ui';
 
-const icon = (i: Item) => i.category === 'Weapon' ? <Swords /> : i.category === 'Talisman' ? <Sparkles /> : <Boxes />;
+/** A tappable checklist row. */
+function CheckRow({ done, onToggle, title, sub, label }: { done: boolean; onToggle: () => void; title: string; sub?: string; label: string }) {
+  return <div className={`row ${done ? 'defeated' : ''}`}>
+    <button className="tick" aria-pressed={done} aria-label={label} onClick={onToggle}><Check /></button>
+    <button className="row-main" onClick={onToggle} tabIndex={-1}><b>{title}</b>{sub && <small>{sub}</small>}</button>
+  </div>;
+}
 
-// ---------------------------------------------------------------- armory & items
-export function Collections() {
+const collectibleKinds = [...new Set(collectibles.map(c => c.kind))];
+const GROUPS: [string, string[]][] = [
+  ['Equipment', ['weapons', 'armor', 'talismans', 'ashes', 'spirit']],
+  ['Magic & tears', ['spells', 'tears']],
+  ['Key items', ['key', 'cookbooks', 'bells', 'whetblades', 'gestures']],
+];
+
+// ---------------------------------------------------------------- items (equipment, key items, collectibles)
+export function Items() {
+  const [params, setParams] = useSearchParams();
+  const cat = params.get('cat') ?? 'weapons';
+  const q = params.get('q') ?? '';
+  const setQ = (v: string) => { const n = new URLSearchParams(params); if (v) n.set('q', v); else n.delete('q'); setParams(n, { replace: true }); };
+  const picker = <select aria-label="Category" value={cat} onChange={e => setParams({ cat: e.target.value }, { replace: true })}>
+    {GROUPS.map(([g, keys]) => <optgroup key={g} label={g}>{keys.map(k => <option key={k} value={k}>{itemCategories.find(c => c.key === k)!.label}</option>)}</optgroup>)}
+    <optgroup label="Collectibles">{collectibleKinds.map(k => <option key={k} value={k}>{k}</option>)}</optgroup>
+  </select>;
+  return collectibleKinds.includes(cat)
+    ? <CollectibleList kind={cat} q={q} setQ={setQ} picker={picker} />
+    : <ItemList cat={cat} q={q} setQ={setQ} picker={picker} />;
+}
+
+function ItemList({ cat, q, setQ, picker }: { cat: string; q: string; setQ: (v: string) => void; picker: React.ReactNode }) {
   const p = useStore(activeProfile);
   const toggle = useStore(s => s.toggle);
-  const [params, setParams] = useSearchParams();
-  const tab = itemCategories.find(c => c.key === params.get('tab')) ?? itemCategories[0];
-  const q = params.get('q') ?? '';
+  const keep = useDlcFilter();
+  const tab = itemCategories.find(c => c.key === cat) ?? itemCategories[0];
   const [sub, setSub] = useState('all');
-  const [game, setGame] = useState('all');
   const [state, setState] = useState('all');
-  const subs = useMemo(() => [...new Set(tab.items.map(i => i.set ? undefined : i.subcategory).filter(Boolean) as string[])].sort(), [tab]);
-  const sets = useMemo(() => [...new Set(tab.items.map(i => i.set).filter(Boolean) as string[])].sort(), [tab]);
-  const set = (k: string, v: string) => { const n = new URLSearchParams(params); if (v) n.set(k, v); else n.delete(k); setParams(n, { replace: true }); };
-  const rows = tab.items.filter(i => (sub === 'all' || i.subcategory === sub || i.set === sub) && (game === 'all' || (game === 'dlc') === i.dlc)
-    && (state === 'all' || (state === 'have') === !!p.items[i.id]) && matches(q, i.name, i.subcategory, i.set));
-  const { shown, more, showMore, showAll } = usePaged(rows, 60, tab.key + q + sub + game + state);
-  const have = tab.items.filter(i => p.items[i.id]).length;
+  const pool = tab.items.filter(keep);
+  const subs = useMemo(() => [...new Set(pool.map(i => i.subcategory).filter(Boolean) as string[])].sort(), [pool]);
+  const sets = useMemo(() => [...new Set(pool.map(i => i.set).filter(Boolean) as string[])].sort(), [pool]);
+  const rows = pool.filter(i => (sub === 'all' || i.subcategory === sub || i.set === sub) && (state === 'all' || (state === 'have') === !!p.items[i.id]) && matches(q, i.name, i.subcategory, i.set));
+  const { shown, more, showMore, showAll } = usePaged(rows, 80, tab.key + q + sub + state);
   return <>
-    <PageHead eyebrow="Collections · Archive" title="Armory & Relics" copy={`${fmt(itemCategories.reduce((n, c) => n + c.items.length, 0))} items tracked by game ID across ${itemCategories.length} categories, base game and Shadow of the Erdtree.`} />
-    <div className="tabs" role="tablist">{itemCategories.map(c => {
-      const h = c.items.filter(i => p.items[i.id]).length;
-      return <button key={c.key} role="tab" aria-selected={c.key === tab.key} className={c.key === tab.key ? 'active' : ''} onClick={() => { setSub('all'); setParams({ tab: c.key }, { replace: true }); }}>{c.label} <small>{h}/{c.items.length}</small></button>;
-    })}</div>
-    <Progress value={have} total={tab.items.length} label={tab.label} />
-    <div className="toolbar">
-      <label><Search /><input placeholder={`Search ${tab.label.toLowerCase()}`} value={q} onChange={e => set('q', e.target.value)} /></label>
-      {(subs.length > 1 || sets.length > 0) && <select aria-label="Type" value={sub} onChange={e => setSub(e.target.value)}>
-        <option value="all">All types</option>
+    <PageHead title="Items" />
+    <FilterBar q={q} onQ={setQ} placeholder={`Search ${tab.label.toLowerCase()}`} primary={picker} active={[sub, state].filter(x => x !== 'all').length}>
+      {(subs.length > 1 || sets.length > 0) && <label>Type<select value={sub} onChange={e => setSub(e.target.value)}>
+        <option value="all">All</option>
         {subs.length > 1 && <optgroup label="Type">{subs.map(s => <option key={s}>{s}</option>)}</optgroup>}
         {sets.length > 0 && <optgroup label="Armor set">{sets.map(s => <option key={s}>{s}</option>)}</optgroup>}
-      </select>}
-      <select aria-label="Game" value={game} onChange={e => setGame(e.target.value)}><option value="all">Base game + DLC</option><option value="base">Base game</option><option value="dlc">Shadow of the Erdtree</option></select>
-      <select aria-label="Acquired" value={state} onChange={e => setState(e.target.value)}><option value="all">Acquired + missing</option><option value="have">Acquired</option><option value="missing">Missing</option></select>
-    </div>
-    <p className="disclaimer">{fmt(rows.length)} shown. Acquisition locations are not bundled; use the wiki link from search results or a guide.</p>
-    {rows.length === 0 && <p className="empty">No item matches these filters.</p>}
-    <div className="item-grid">{shown.map(i => (
-      <article key={i.id} className={p.items[i.id] ? 'acquired' : ''}>
-        <div className="item-icon">{icon(i)}</div>
-        <div><small>{[i.subcategory ?? i.category, i.set, i.altered ? 'Altered' : '', i.default ? 'Default' : ''].filter(Boolean).join(' · ')}</small><h3>{i.name}</h3>{i.dlc && <span className="dlc">Shadow of the Erdtree</span>}</div>
-        <button aria-pressed={!!p.items[i.id]} onClick={() => toggle('items', i.id)}>{p.items[i.id] ? <><Check /> Acquired</> : <><Plus /> Mark acquired</>}</button>
-      </article>
+      </select></label>}
+      <label>Show<select value={state} onChange={e => setState(e.target.value)}><option value="all">Everything</option><option value="have">Acquired</option><option value="missing">Missing</option></select></label>
+    </FilterBar>
+    <Progress label={tab.label} value={pool.filter(i => p.items[i.id]).length} total={pool.length} />
+    {rows.length === 0 && <p className="empty">No item matches.</p>}
+    <div className="rows grid-rows">{shown.map(i => (
+      <CheckRow key={i.id} done={!!p.items[i.id]} onToggle={() => toggle('items', i.id)} label={`${i.name}: ${p.items[i.id] ? 'acquired' : 'not acquired'}`}
+        title={i.name} sub={[i.set ?? i.subcategory, i.altered ? 'Altered' : '', i.dlc ? 'DLC' : ''].filter(Boolean).join(' · ')} />
     ))}</div>
     <MoreButton more={more} showMore={showMore} showAll={showAll} />
   </>;
 }
 
-// ---------------------------------------------------------------- collectibles
-export function Collectibles() {
+function CollectibleList({ kind, q, setQ, picker }: { kind: string; q: string; setQ: (v: string) => void; picker: React.ReactNode }) {
   const p = useStore(activeProfile);
   const toggle = useStore(s => s.toggle);
-  const [params, setParams] = useSearchParams();
-  const kinds = useMemo(() => [...new Set(collectibles.map(c => c.kind))], []);
-  const kind = params.get('kind') && kinds.includes(params.get('kind')!) ? params.get('kind')! : kinds[0];
-  const [region, setRegion] = useState('all');
-  const list = collectibles.filter(c => c.kind === kind);
-  const regions = sortRegions(list.map(c => c.region ?? 'Unspecified'));
-  const total = list.reduce((n, c) => n + c.quantity, 0);
-  const got = list.filter(c => p.collectibles[c.id]).reduce((n, c) => n + c.quantity, 0);
+  const keep = useDlcFilter();
+  const list = collectibles.filter(c => c.kind === kind && keep(c));
+  const rows = list.filter(c => matches(q, c.where, c.region, c.name));
+  const qty = (l: typeof list) => l.reduce((n, c) => n + c.quantity, 0);
   return <>
-    <PageHead eyebrow="Collections · Pickups" title="Collectibles" copy="Upgrade materials and unique pickups, one entry per location. Stacked pickups count their full quantity." />
-    <div className="tabs" role="tablist">{kinds.map(k => {
-      const l = collectibles.filter(c => c.kind === k);
-      return <button key={k} role="tab" aria-selected={k === kind} className={k === kind ? 'active' : ''} onClick={() => { setRegion('all'); setParams({ kind: k }, { replace: true }); }}>{k} <small>{l.filter(c => p.collectibles[c.id]).reduce((n, c) => n + c.quantity, 0)}/{l.reduce((n, c) => n + c.quantity, 0)}</small></button>;
-    })}</div>
-    <Progress value={got} total={total} label={kind} />
-    <div className="toolbar"><select aria-label="Region" value={region} onChange={e => setRegion(e.target.value)}><option value="all">All regions</option>{regions.map(r => <option key={r}>{r}</option>)}</select></div>
-    {regions.filter(r => region === 'all' || r === region).map(r => {
-      const rows = list.filter(c => (c.region ?? 'Unspecified') === r);
-      return <section className="region-block" key={r}>
-        <h2 className="region-head"><span>{r}</span><small>{rows.filter(c => p.collectibles[c.id]).reduce((n, c) => n + c.quantity, 0)} / {rows.reduce((n, c) => n + c.quantity, 0)}</small></h2>
-        <div className="check-list">{rows.map(c => (
-          <label key={c.id} className={p.collectibles[c.id] ? 'done' : ''}>
-            <input type="checkbox" checked={!!p.collectibles[c.id]} onChange={() => toggle('collectibles', c.id)} />
-            <span><b>{c.name}{c.quantity > 1 ? ` ×${c.quantity}` : ''}</b>{c.where && <small>{c.where}</small>}</span>
-            {c.dlc && <em className="dlc">DLC</em>}
-          </label>
+    <PageHead title="Items" />
+    <FilterBar q={q} onQ={setQ} placeholder="Search locations" primary={picker} />
+    <Progress label={kind} value={qty(list.filter(c => p.collectibles[c.id]))} total={qty(list)} />
+    {list.length === 0 && <p className="empty">Only found in Shadow of the Erdtree. Turn on DLC content in Settings.</p>}
+    {sortRegions(rows.map(c => c.region ?? 'Other')).map((r, i) => {
+      const rr = rows.filter(c => (c.region ?? 'Other') === r);
+      return <Section key={r + kind + !!q} title={r} done={qty(rr.filter(c => p.collectibles[c.id]))} total={qty(rr)} defaultOpen={!!q || i === 0}>
+        <div className="rows">{rr.map(c => (
+          <CheckRow key={c.id} done={!!p.collectibles[c.id]} onToggle={() => toggle('collectibles', c.id)} label={`${c.name}, ${c.where || r}`}
+            title={`${c.name}${c.quantity > 1 ? ` ×${c.quantity}` : ''}`} sub={c.where} />
         ))}</div>
-      </section>;
+      </Section>;
     })}
-    <p className="disclaimer">Locations: Gobluebro/Elden-Ring-Checklist (MIT).</p>
   </>;
 }
 
@@ -97,96 +98,74 @@ export function Achievements() {
   const p = useStore(activeProfile);
   const toggle = useStore(s => s.toggle);
   const rows = achievements.map(a => {
-    if (a.bosses?.length) { const done = a.bosses.every(id => p.bosses[id] === 'defeated'); return { a, done, auto: true, detail: a.bosses.map(id => bossById.get(id)?.name).join(', ') }; }
-    if (a.items?.length) { const have = a.items.filter(id => p.items[id]).length; return { a, done: have === a.items.length, auto: true, detail: `${have} / ${a.items.length} items acquired`, missing: a.items.filter(id => !p.items[id]).map(id => itemById.get(id)?.name) }; }
-    return { a, done: !!p.achievements[a.id], auto: false, detail: 'Confirm manually' };
+    if (a.bosses?.length) return { a, done: a.bosses.every(id => p.bosses[id] === 'defeated'), auto: true, sub: `Defeat ${a.bosses.map(id => bossById.get(id)?.name).join(', ')}` };
+    if (a.items?.length) {
+      const missing = a.items.filter(id => !p.items[id]).map(id => itemById.get(id)?.name);
+      return { a, done: missing.length === 0, auto: true, sub: missing.length ? `${a.items.length - missing.length}/${a.items.length} · missing ${missing.slice(0, 4).join(', ')}${missing.length > 4 ? '…' : ''}` : 'All acquired' };
+    }
+    return { a, done: !!p.achievements[a.id], auto: false, sub: a.description };
   });
-  const done = rows.filter(r => r.done).length;
   return <>
-    <PageHead eyebrow="Collections · Trophies" title="Achievements" copy="Boss and legendary-item achievements update from your logged progress. Endings and other milestones are confirmed manually." />
-    <Progress value={done} total={rows.length} label="Achievements" />
-    <div className="item-grid">{rows.map(({ a, done, auto, detail, missing }) => (
-      <article key={a.id} className={done ? 'acquired' : ''}>
-        <div className="item-icon"><Trophy /></div>
-        <div><small>{a.trophy} · {auto ? 'Tracked automatically' : 'Manual'}</small><h3>{a.name}</h3><p>{a.description}</p><p className="detail">{detail}</p>
-          {missing && missing.length > 0 && missing.length <= 8 && <p className="detail">Missing: {missing.join(', ')}</p>}</div>
-        {!auto && <button aria-pressed={done} onClick={() => toggle('achievements', a.id)}>{done ? <><Check /> Unlocked</> : <><Plus /> Mark unlocked</>}</button>}
-      </article>
-    ))}</div>
+    <PageHead title="Achievements" actions={<span className="head-count">{rows.filter(r => r.done).length}/{rows.length} unlocked</span>} />
+    <p className="hint">Boss and item achievements tick themselves from your progress. Tick the others yourself.</p>
+    <div className="rows">{rows.map(({ a, done, auto, sub }) => auto
+      ? <div key={a.id} className={`row ${done ? 'defeated' : ''}`}><span className="tick static" aria-hidden><Check /></span><div className="row-main"><b>{a.name}</b><small>{sub}</small></div></div>
+      : <CheckRow key={a.id} done={done} onToggle={() => toggle('achievements', a.id)} label={`${a.name}: ${done ? 'unlocked' : 'locked'}`} title={a.name} sub={sub} />)}</div>
   </>;
 }
 
-// ---------------------------------------------------------------- world: graces, dungeons, NPCs
-export function World() {
+// ---------------------------------------------------------------- places: graces, dungeons, NPCs
+const TABS = [['graces', 'Sites of Grace'], ['dungeons', 'Dungeons'], ['npcs', 'NPCs']] as const;
+
+export function Places() {
   const p = useStore(activeProfile);
   const toggle = useStore(s => s.toggle);
   const setMany = useStore(s => s.setMany);
+  const keep = useDlcFilter();
   const [params, setParams] = useSearchParams();
-  const tab = (['graces', 'dungeons', 'npcs'] as const).find(t => t === params.get('tab')) ?? 'graces';
+  const tab = TABS.find(([t]) => t === params.get('tab'))?.[0] ?? 'graces';
   const q = params.get('q') ?? '';
-  const [region, setRegion] = useState('all');
-  const [game, setGame] = useState('all');
-  const set = (k: string, v: string) => { const n = new URLSearchParams(params); if (v) n.set(k, v); else n.delete(k); setParams(n, { replace: true }); };
-  const g = (dlc: boolean) => game === 'all' || (game === 'dlc') === dlc;
-  const tabs = [['graces', 'Sites of Grace', graces.filter(x => p.graces[x.id]).length, graces.length], ['dungeons', 'Dungeons', dungeons.filter(x => p.dungeons[x.id]).length, dungeons.length], ['npcs', 'NPCs', null, npcs.length]] as const;
-  const regionList = tab === 'graces' ? graceRegions : tab === 'dungeons' ? sortRegions(dungeons.map(d => d.region)) : sortRegions(npcs.map(n => n.region ?? 'Unknown location'));
+  const setQ = (v: string) => { const n = new URLSearchParams(params); if (v) n.set('q', v); else n.delete('q'); setParams(n, { replace: true }); };
+  const tabs = <div className="segmented" role="tablist">{TABS.map(([k, label]) => (
+    <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'active' : ''} onClick={() => setParams({ tab: k }, { replace: true })}>{label}</button>
+  ))}</div>;
+  const kindOf: ToggleKind = tab === 'graces' ? 'graces' : 'dungeons';
+  const current = regionActivity(p)[0]?.region ?? 'Limgrave';
+  const recs = tab === 'graces' ? graces.filter(keep).filter(g => matches(q, g.name, g.area)) : dungeons.filter(keep).filter(d => matches(q, d.name, d.type));
   return <>
-    <PageHead eyebrow="Journey · World" title="Graces, Dungeons & NPCs" copy="Sites of Grace and dungeons are grouped by region from game data. Mark them as you discover and clear them." />
-    <div className="tabs" role="tablist">{tabs.map(([k, label, h, t]) => (
-      <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'active' : ''} onClick={() => { setRegion('all'); setParams({ tab: k }, { replace: true }); }}>{label} <small>{h === null ? t : `${h}/${t}`}</small></button>
-    ))}</div>
-    <div className="toolbar">
-      <label><Search /><input placeholder="Search by name" value={q} onChange={e => set('q', e.target.value)} /></label>
-      <select aria-label="Region" value={region} onChange={e => setRegion(e.target.value)}><option value="all">All regions</option>{regionList.map(r => <option key={r}>{r}</option>)}</select>
-      <select aria-label="Game" value={game} onChange={e => setGame(e.target.value)}><option value="all">Base game + DLC</option><option value="base">Base game</option><option value="dlc">Shadow of the Erdtree</option></select>
-    </div>
-    {tab === 'graces' && regionList.filter(r => region === 'all' || r === region).map(r => {
-      const rows = graces.filter(x => x.region === r && g(x.dlc) && matches(q, x.name, x.area));
-      if (!rows.length) return null;
-      const areas = [...new Set(rows.map(x => x.area))];
-      return <section className="region-block" key={r}>
-        <h2 className="region-head"><span>{r}</span><small>{rows.filter(x => p.graces[x.id]).length} / {rows.length} discovered</small></h2>
-        {areas.map(a => {
-          const ar = rows.filter(x => x.area === a);
-          const all = ar.every(x => p.graces[x.id]);
-          return <div className="area-block" key={a}>
-            <div className="area-head"><Flame /><b>{a}</b><button onClick={() => setMany('graces', ar.map(x => x.id), !all)}>{all ? 'Clear all' : 'Mark all'}</button></div>
-            <div className="check-list">{ar.map(x => (
-              <label key={x.id} className={p.graces[x.id] ? 'done' : ''}><input type="checkbox" checked={!!p.graces[x.id]} onChange={() => toggle('graces', x.id)} /><span><b>{x.name}</b></span>{x.dlc && <em className="dlc">DLC</em>}</label>
-            ))}</div>
-          </div>;
-        })}
-      </section>;
-    })}
-    {tab === 'dungeons' && regionList.filter(r => region === 'all' || r === region).map(r => {
-      const rows = dungeons.filter(x => x.region === r && g(x.dlc) && matches(q, x.name, x.type));
-      if (!rows.length) return null;
-      return <section className="region-block" key={r}>
-        <h2 className="region-head"><span>{r}</span><small>{rows.filter(x => p.dungeons[x.id]).length} / {rows.length} cleared</small></h2>
-        <div className="check-list">{rows.map(x => {
-          const bs = x.bosses.map(id => bossById.get(id)).filter(Boolean);
-          const felled = bs.filter(b => p.bosses[b!.id] === 'defeated').length;
-          return <label key={x.id} className={p.dungeons[x.id] ? 'done' : ''}>
-            <input type="checkbox" checked={!!p.dungeons[x.id]} onChange={() => toggle('dungeons', x.id)} />
-            <span><b>{x.name}</b><small>{x.type}{bs.length ? ` · bosses ${felled}/${bs.length} defeated: ${bs.map(b => b!.name).join(', ')}` : ''}</small></span>
-            {x.dlc && <em className="dlc">DLC</em>}
-          </label>;
-        })}</div>
-      </section>;
-    })}
-    {tab === 'npcs' && <NpcList q={q} region={region} game={game} regionList={regionList} />}
+    <PageHead title="Places" />
+    {tabs}
+    <FilterBar q={q} onQ={setQ} placeholder={`Search ${TABS.find(([k]) => k === tab)![1].toLowerCase()}`} />
+    {tab === 'npcs' ? <NpcList q={q} /> : <>
+      {recs.length === 0 && <p className="empty">Nothing matches.</p>}
+      {sortRegions(recs.map(r => r.region)).map(r => {
+        const rr = recs.filter(x => x.region === r);
+        const isDone = (id: string) => !!p[kindOf][id];
+        return <Section key={r + tab + !!q} title={r} done={rr.filter(x => isDone(x.id)).length} total={rr.length} defaultOpen={!!q || r === current}>
+          {tab === 'graces' && <button className="link-btn" onClick={() => setMany('graces', rr.map(x => x.id), !rr.every(x => isDone(x.id)))}>{rr.every(x => isDone(x.id)) ? 'Clear all in region' : 'Mark all in region'}</button>}
+          <div className="rows grid-rows">{rr.map(x => {
+            const sub = 'area' in x && tab === 'graces' ? x.area : 'type' in x ? (() => {
+              const bs = x.bosses.map(id => bossById.get(id)!).filter(Boolean);
+              return [x.type, bs.length ? `${bs.filter(b => p.bosses[b.id] === 'defeated').length}/${bs.length} bosses` : ''].filter(Boolean).join(' · ');
+            })() : '';
+            return <CheckRow key={x.id} done={isDone(x.id)} onToggle={() => toggle(kindOf, x.id)} label={`${x.name}: ${isDone(x.id) ? 'done' : 'not done'}`} title={x.name} sub={`${sub}${x.dlc ? ' · DLC' : ''}`} />;
+          })}</div>
+        </Section>;
+      })}
+    </>}
   </>;
 }
 
-function NpcList({ q, region, game, regionList }: { q: string; region: string; game: string; regionList: string[] }) {
-  const rows = npcs.filter(n => (region === 'all' || (n.region ?? 'Unknown location') === region) && (game === 'all' || (game === 'dlc') === n.dlc) && matches(q, n.name, n.area));
-  const { shown, more, showMore, showAll } = usePaged(rows, 80, q + region + game);
+function NpcList({ q }: { q: string }) {
+  const keep = useDlcFilter();
+  const rows = npcs.filter(keep).filter(n => matches(q, n.name, n.area, n.region));
+  const { shown, more, showMore, showAll } = usePaged(rows, 80, q);
   return <>
-    <p className="disclaimer">{rows.length} named characters from the Elden Ring Wiki NPC index (CC BY-SA). Locations are given where the wiki maps the character to a region. {regionList.length} groups.</p>
-    <div className="check-list npc-list">{shown.map(n => (
-      <a key={n.id} href={n.wiki} target="_blank" rel="noreferrer"><span><b>{n.name}</b><small>{[n.area, n.region].filter(Boolean).join(' · ') || 'Location not mapped'}</small></span>{n.dlc && <em className="dlc">DLC</em>}<ExternalLink /></a>
+    <div className="rows grid-rows">{shown.map(n => (
+      <a className="row link-row" key={n.id} href={n.wiki} target="_blank" rel="noreferrer">
+        <span className="row-main"><b>{n.name}</b><small>{[n.area, n.region].filter(Boolean).join(' · ') || 'Location not listed'}{n.dlc ? ' · DLC' : ''}</small></span><ExternalLink />
+      </a>
     ))}</div>
     <MoreButton more={more} showMore={showMore} showAll={showAll} />
   </>;
 }
-
