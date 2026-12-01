@@ -2,44 +2,161 @@
 
 A local-first, offline-capable Elden Ring playthrough companion. Player data stays in the browser and can be exported as JSON.
 
-## Windows setup
+## Set up on a new computer
 
-1. Install Node.js 20 or newer from nodejs.org.
-2. Open PowerShell in this folder.
-3. Run `npm install`.
-4. Run `npm run dev` and open the displayed local address.
-5. To create a production build, run `npm run build`, then `npm run preview`.
+These steps take you from an empty Windows PC to the running app. Run every command in **PowerShell**. (macOS/Linux differences are noted at the end.)
 
-The installed PWA works offline after its first successful load. Use the browser's **Install app** action to add it to Windows.
+### 1. Install the tools (once per computer)
 
-## Privacy and backups
+You need Git, Node.js 20 or newer, and Python 3.9 or newer. The quickest way is `winget`, which is built into Windows 10 and 11:
 
-Progress is stored in local browser storage. Use **Data & Settings → Export backup** regularly, especially before clearing browser data or changing browsers.
-
-## World map (one-time setup)
-
-The Sites of Grace map uses the official world-map images from the Elden Ring Wiki. They are FromSoftware artwork, so they are downloaded to your computer only and never committed to the repository. Run this once (it needs Python 3.9+ with Pillow; on Windows: `py -m pip install pillow`, elsewhere `python3 -m pip install pillow`):
-
+```powershell
+winget install --id Git.Git -e
 ```
+
+```powershell
+winget install --id OpenJS.NodeJS.LTS -e
+```
+
+```powershell
+winget install --id Python.Python.3.12 -e
+```
+
+Or download the installers from git-scm.com, nodejs.org (LTS) and python.org. With the Python installer, tick **"Add python.exe to PATH"**.
+
+**Close and reopen PowerShell** afterwards so it picks up the new tools, then check them:
+
+```powershell
+git --version
+```
+
+```powershell
+node --version
+```
+
+```powershell
+py --version
+```
+
+### 2. Get the code
+
+Go to the folder where you keep projects (any folder works), then clone:
+
+```powershell
+git clone https://github.com/gzizouseif24/tarnished-companion.git
+```
+
+```powershell
+cd tarnished-companion
+```
+
+### 3. Install dependencies
+
+```powershell
+npm install
+```
+
+```powershell
+py -m pip install pillow
+```
+
+### 4. Download the world map (once)
+
+```powershell
 npm run maps
 ```
 
-This downloads the three maps (Lands Between, Underground, Realm of Shadow) and cuts them into about 6,000 tiles (around 50 MB) in `public/maps/`.
+This takes about a minute and about 50 MB of disk. It downloads the three map images from the Elden Ring Wiki and cuts them into tiles in `public/maps/`. The images are FromSoftware artwork, so they stay on your computer and are never committed.
 
-If the wiki's image server refuses the download from your network (HTTP 403), the command prints three links instead. Open each one in your browser, save the image into the `maps-download` folder under the name it gives, and run `npm run maps` again. Until you run it, the Places page shows instructions and the List view still works.
+If it prints *"The wiki's image server refused the download"*:
+
+1. Open each printed link in your browser.
+2. Right-click the image and choose **Save image as** into the `maps-download` folder, using the name it shows. `.jpg` and `.webp` both work.
+3. Run `npm run maps` again.
+
+### 5. Start the app
+
+```powershell
+npm run dev
+```
+
+Open the address it prints, normally http://localhost:5173. Stop the server with `Ctrl + C`.
+
+Because the dev server listens on your network, you can also open the "Network" address it prints from your phone on the same Wi-Fi.
+
+## Bring your progress to this computer
+
+Progress is saved in the browser, not in the repository, so a fresh clone starts empty. To carry it over:
+
+1. On the old computer: **Settings → Backup → Export backup**. This saves `tarnished-companion-backup.json`.
+2. Copy that file to the new computer (USB stick, cloud drive, email).
+3. On the new computer: **Settings → Backup → Restore backup** and pick the file.
+
+Do this whenever you switch computers. Each computer and browser keeps its own copy.
+
+## Update to the latest version
+
+From the project folder:
+
+```powershell
+git pull origin main
+```
+
+```powershell
+npm install
+```
+
+```powershell
+npm run dev
+```
+
+You don't need to run `npm run maps` again unless the map changes; running it again is harmless.
+
+## Troubleshooting (Windows)
+
+- **`npm.ps1 cannot be loaded because running scripts is disabled`:** allow local scripts for your user once:
+
+  ```powershell
+  Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+  ```
+
+- **`'py' is not recognized` or "Python 3.9+ was not found":** reinstall Python with **Add python.exe to PATH** ticked, then reopen PowerShell.
+- **"Pillow is not installed":** run the exact command it prints (normally `py -m pip install pillow`).
+- **`npm run maps` says `Missing script`:** your copy is out of date. Run `git pull origin main`, then `npm install`.
+- **`git pull` refuses because of local changes:** if you didn't change anything on purpose, discard them with `git restore .`, then pull again.
+- **Port 5173 is already in use:** another dev server is running. Close that window, or use the address Vite prints (it picks the next free port).
+
+## macOS / Linux
+
+The steps are the same, except:
+
+- Install Git, Node.js and Python with your package manager (for example `brew install git node python`).
+- Use `python3 -m pip install pillow` instead of `py -m pip install pillow`.
+
+## Production build and offline use
+
+```powershell
+npm run build
+```
+
+```powershell
+npm run preview
+```
+
+The installed app works offline after its first successful load: use the browser's **Install app** action. The world map works offline for the areas you have already viewed.
 
 ## Game data
 
-The app bundles 217 boss encounters, 2,124 items, 419 Sites of Grace, 107 dungeons, 182 NPCs, 43 questlines, 189 collectible locations and 42 achievements. This covers the base game and *Shadow of the Erdtree*. All of it is generated from pinned, licensed sources by the pipeline in `pipeline/`:
+The app bundles 217 boss encounters, 2,124 items, 407 Sites of Grace (all placed on the map), 107 dungeons, 182 NPCs, 43 questlines, 189 collectible locations and 42 achievements. This covers the base game and *Shadow of the Erdtree*. All of it is generated from pinned, licensed sources by the pipeline in `pipeline/`:
 
-```
-python3 pipeline/run.py
+```powershell
+py pipeline/run.py
 ```
 
-This fetches the sources (cached), builds the datasets, verifies them, and rewrites `DATA_COVERAGE.md`. See `DATA_SOURCES.md` for sources and licences, and `DATA_COVERAGE.md` for what is complete, what is partial, and why.
+(`python3 pipeline/run.py` on macOS/Linux.) This fetches the sources (cached), builds the datasets, verifies them, and rewrites `DATA_COVERAGE.md`. See `DATA_SOURCES.md` for sources and licences, and `DATA_COVERAGE.md` for what is complete, what is partial, and why.
 
 ## Verification
 
 - `npm run build` — type-check and production build
 - `npm test` — unit tests (data integrity, save migration, backup validation, progress tracking)
-- `python3 pipeline/run.py` — rebuild and re-audit the reference data
+- `py pipeline/run.py` (Windows) or `python3 pipeline/run.py` — rebuild and re-audit the reference data. You only need this to regenerate the data; the app already includes it.
