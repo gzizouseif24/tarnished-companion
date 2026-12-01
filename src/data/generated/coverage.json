@@ -1,0 +1,197 @@
+{
+ "generated": "2026-12-01T13:15:31Z",
+ "rows": [
+  {
+   "cat": "Boss encounters",
+   "status": "Complete (registered encounters)",
+   "actual": 217,
+   "base": 167,
+   "dlc": 50,
+   "expected": "209 registered boss-defeat flags (167 base / 42 DLC) — union of TGA flag table (207), CyberGiant7 flags (167) and GameAreaParam arena rows (210); Fandom lists 166 base + 42 DLC",
+   "missing": "None of the registered flags. 8 DLC fights without a defeat flag are included from Fandom (Furnace Golems ×7, Tibia Mariner at Charo's Hidden Grave). Fandom's 22 'unmarked' special enemies are not boss-bar encounters and are excluded.",
+   "limits": "Runes/drops attached to 110/217 encounters (only where the wiki gives per-location or single-encounter values). Some DLC field bosses resolve only to region level. Two-phase fights are one encounter."
+  },
+  {
+   "cat": "Weapons & shields",
+   "status": "Complete vs source; 10 unconfirmed",
+   "actual": 479,
+   "base": 377,
+   "dlc": 102,
+   "expected": "Every obtainable weapons & shields ID named in the in-game text",
+   "missing": "in game text, not imported (cut or unconfirmed): 10 (Abundance Twinblade, Abundance and Decay Twinblade, Buckshot Crossbow, Burial Axe, Father Marika's Hammer, Heretic's Hook, Holy Inferno Greatsword, Igon's Harpoon, Royal Soldier Straight Sword, Sharktooth Curved Sword); ammunition (not tracked): 68",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form)."
+  },
+  {
+   "cat": "Armor pieces",
+   "status": "Complete vs source; 21 unconfirmed",
+   "actual": 704,
+   "base": 571,
+   "dlc": 133,
+   "expected": "Every obtainable armor pieces ID named in the in-game text",
+   "missing": "placeholder/dummy entries: 26; in game text, not imported (cut or unconfirmed): 21 (Brave's Battlewear, Brave's Battlewear (Altered), Brave's Bracer, Brave's Cord Circlet, Brave's Leather Helm, Brave's Legwraps, Deathbed Smalls, Golden Prosthetic, Grass Hair Ornament, Millicent's Boots, Millicent's Gloves, Millicent's Robe…)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). Includes 88 altered pieces; 663 pieces grouped into 155 Fandom armor sets."
+  },
+  {
+   "cat": "Talismans",
+   "status": "Complete vs source; 3 unconfirmed",
+   "actual": 154,
+   "base": 115,
+   "dlc": 39,
+   "expected": "Every obtainable talismans ID named in the in-game text",
+   "missing": "in game text, not imported (cut or unconfirmed): 3 (Broken Finger Stalker Contract, Entwining Umbilical Cord, Petition for Help); placeholder/dummy entries: 1",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form)."
+  },
+  {
+   "cat": "Ashes of War",
+   "status": "Complete vs source; 7 unconfirmed",
+   "actual": 116,
+   "base": 91,
+   "dlc": 25,
+   "expected": "Every obtainable ashes of war ID named in the in-game text",
+   "missing": "placeholder/dummy entries: 3; in game text, not imported (cut or unconfirmed): 7 (Ash of War: Buckler Parry, Ash of War: Firebreather, Ash of War: Parry, Ash of War: Spinning Chain, Ash of War: Torch Attack, Ashes of War: Invisible Arrow, Ashes of War: Wicked Stance)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). TGA duplication-menu flags: 117."
+  },
+  {
+   "cat": "Sorceries & incantations",
+   "status": "Complete (ID-verified)",
+   "actual": 213,
+   "base": 171,
+   "dlc": 42,
+   "expected": "Every obtainable sorceries & incantations ID named in the in-game text",
+   "missing": "None",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). Sorceries 84, incantations 129."
+  },
+  {
+   "cat": "Spirit Ashes",
+   "status": "Complete (ID-verified)",
+   "actual": 84,
+   "base": 64,
+   "dlc": 20,
+   "expected": "Every obtainable spirit ashes ID named in the in-game text",
+   "missing": "None",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form)."
+  },
+  {
+   "cat": "Crystal Tears",
+   "status": "Complete (ID-verified)",
+   "actual": 40,
+   "base": 32,
+   "dlc": 8,
+   "expected": "Every obtainable crystal tears ID named in the in-game text",
+   "missing": "None",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form)."
+  },
+  {
+   "cat": "Gestures",
+   "status": "Complete vs source; 2 unconfirmed",
+   "actual": 53,
+   "base": 48,
+   "dlc": 5,
+   "expected": "Every obtainable gestures ID named in the in-game text",
+   "missing": "in game text, not imported (cut or unconfirmed): 2 (Fetal Position, The Carian Oath)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form)."
+  },
+  {
+   "cat": "Sites of Grace",
+   "status": "Complete (flag-verified)",
+   "actual": 419,
+   "base": 314,
+   "dlc": 105,
+   "expected": "TGA flag table: 419",
+   "missing": "None",
+   "limits": "Grouped by sub-area and region. No map coordinates."
+  },
+  {
+   "cat": "Cookbooks",
+   "status": "Complete (flag-verified)",
+   "actual": 104,
+   "base": 59,
+   "dlc": 45,
+   "expected": "TGA flag table: 105; Fandom states 59 base + 45 DLC",
+   "missing": "None",
+   "limits": ""
+  },
+  {
+   "cat": "Bell Bearings",
+   "status": "Complete (flag-verified)",
+   "actual": 62,
+   "base": 52,
+   "dlc": 10,
+   "expected": "TGA flag table: 62; Fandom states 51 base + 10 DLC",
+   "missing": "None",
+   "limits": "Fandom's base count (51) differs by one from the game flag tables (52)."
+  },
+  {
+   "cat": "Whetblades",
+   "status": "Complete (flag-verified)",
+   "actual": 6,
+   "base": 6,
+   "dlc": 0,
+   "expected": "TGA flag table: 6",
+   "missing": "None",
+   "limits": ""
+  },
+  {
+   "cat": "Key items",
+   "status": "Partial (source-limited)",
+   "actual": 109,
+   "base": 91,
+   "dlc": 18,
+   "expected": "No complete independent count available; Fandom 'Key Items' list used",
+   "missing": "Not verified against game data for: Lord of Blood's Favor (Soaked). Cookbooks, bell bearings, crystal tears and whetblades are tracked as their own categories.",
+   "limits": "Coverage equals the Fandom list; generic consumable keys (e.g. Stonesword Key) are not tracked as unique items."
+  },
+  {
+   "cat": "Dungeons",
+   "status": "Complete (game registry)",
+   "actual": 107,
+   "base": 88,
+   "dlc": 19,
+   "expected": "In-game place-name table: map IDs m10–m43 + evergaol names; plus Fandom dungeon categories",
+   "missing": "None found in the game map registry. Fandom-only (overworld-tile) entries kept: Castle Ensis, Lake of Rot, Miquella's Haligtree, Shadow Keep, Church District, Leyndell Catacombs, Subterranean Inquisition Chamber, Fringefolk Hero's Grave, Divine Tower of Liurnia, Divine Tower of West Altus",
+   "limits": "Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox."
+  },
+  {
+   "cat": "NPCs",
+   "status": "Partial (source-limited)",
+   "actual": 182,
+   "base": 166,
+   "dlc": 16,
+   "expected": "No authoritative total; Fandom 'NPCs' list (named characters)",
+   "missing": "Generic enemies, spirit summons and cut characters are excluded.",
+   "limits": "Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game."
+  },
+  {
+   "cat": "NPC questlines & endings",
+   "status": "Partial (source-limited)",
+   "actual": 43,
+   "base": 29,
+   "dlc": 14,
+   "expected": "No authoritative total; Gobluebro checklist",
+   "missing": "Minor NPC interactions without a multi-step quest are not listed.",
+   "limits": "481 manual steps. Failure conditions are described in step text but are not modelled as rules."
+  },
+  {
+   "cat": "Achievements",
+   "status": "Complete",
+   "actual": 42,
+   "base": 42,
+   "dlc": 0,
+   "expected": "Fandom states 42 (Shadow of the Erdtree added none)",
+   "missing": "None",
+   "limits": ""
+  },
+  {
+   "cat": "Major collectibles",
+   "status": "Partial (source-limited)",
+   "actual": 189,
+   "base": 113,
+   "dlc": 76,
+   "expected": "Fandom states 10 Hefty Cracked Pots and 9 Prattling Pates; no stated totals for the others",
+   "missing": "Talisman Pouches, Stonesword Keys and Larval Tears are not tracked as collectible locations.",
+   "limits": "Golden Seed: 42 (42 locations); Sacred Tear: 12 (12 locations); Scadutree Fragment: 50 (42 locations); Revered Spirit Ash: 25 (23 locations); Cracked Pot: 20 (14 locations); Perfume Bottle: 10 (10 locations); Ritual Pot: 10 (10 locations); Deathroot: 9 (9 locations); Memory Stone: 8 (8 locations); Hefty Cracked Pot: 10 (10 locations); Prattling Pate: 9 (9 locations). Counted as quantity per pickup location."
+  }
+ ],
+ "checksPassed": 21,
+ "checksTotal": 21
+}

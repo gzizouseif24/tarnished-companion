@@ -1,0 +1,1708 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "talismans"
+ },
+ "records": [
+  {
+   "id": "talisman-536871912",
+   "gameId": 536871912,
+   "name": "Crimson Amber Medallion",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871913",
+   "gameId": 536871913,
+   "name": "Crimson Amber Medallion +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871914",
+   "gameId": 536871914,
+   "name": "Crimson Amber Medallion +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871922",
+   "gameId": 536871922,
+   "name": "Cerulean Amber Medallion",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871923",
+   "gameId": 536871923,
+   "name": "Cerulean Amber Medallion +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871924",
+   "gameId": 536871924,
+   "name": "Cerulean Amber Medallion +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871932",
+   "gameId": 536871932,
+   "name": "Viridian Amber Medallion",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871933",
+   "gameId": 536871933,
+   "name": "Viridian Amber Medallion +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871934",
+   "gameId": 536871934,
+   "name": "Viridian Amber Medallion +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871942",
+   "gameId": 536871942,
+   "name": "Arsenal Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871943",
+   "gameId": 536871943,
+   "name": "Arsenal Charm +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871944",
+   "gameId": 536871944,
+   "name": "Great-Jar's Arsenal",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871952",
+   "gameId": 536871952,
+   "name": "Erdtree's Favor",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871953",
+   "gameId": 536871953,
+   "name": "Erdtree's Favor +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871954",
+   "gameId": 536871954,
+   "name": "Erdtree's Favor +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871962",
+   "gameId": 536871962,
+   "name": "Radagon's Scarseal",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871963",
+   "gameId": 536871963,
+   "name": "Radagon's Soreseal",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871972",
+   "gameId": 536871972,
+   "name": "Starscourge Heirloom",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871982",
+   "gameId": 536871982,
+   "name": "Prosthesis-Wearer Heirloom",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536871992",
+   "gameId": 536871992,
+   "name": "Stargazer Heirloom",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872002",
+   "gameId": 536872002,
+   "name": "Two Fingers Heirloom",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872012",
+   "gameId": 536872012,
+   "name": "Silver Scarab",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872022",
+   "gameId": 536872022,
+   "name": "Gold Scarab",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872052",
+   "gameId": 536872052,
+   "name": "Moon of Nokstella",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872062",
+   "gameId": 536872062,
+   "name": "Green Turtle Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872072",
+   "gameId": 536872072,
+   "name": "Stalwart Horn Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872073",
+   "gameId": 536872073,
+   "name": "Stalwart Horn Charm +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872082",
+   "gameId": 536872082,
+   "name": "Immunizing Horn Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872083",
+   "gameId": 536872083,
+   "name": "Immunizing Horn Charm +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872092",
+   "gameId": 536872092,
+   "name": "Clarifying Horn Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872093",
+   "gameId": 536872093,
+   "name": "Clarifying Horn Charm +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872102",
+   "gameId": 536872102,
+   "name": "Prince of Death's Pustule",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872103",
+   "gameId": 536872103,
+   "name": "Prince of Death's Cyst",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872112",
+   "gameId": 536872112,
+   "name": "Mottled Necklace",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872113",
+   "gameId": 536872113,
+   "name": "Mottled Necklace +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872122",
+   "gameId": 536872122,
+   "name": "Bull-Goat's Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872132",
+   "gameId": 536872132,
+   "name": "Marika's Scarseal",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872133",
+   "gameId": 536872133,
+   "name": "Marika's Soreseal",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872142",
+   "gameId": 536872142,
+   "name": "Warrior Jar Shard",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872143",
+   "gameId": 536872143,
+   "name": "Shard of Alexander",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872162",
+   "gameId": 536872162,
+   "name": "Millicent's Prosthesis",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872912",
+   "gameId": 536872912,
+   "name": "Magic Scorpion Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872922",
+   "gameId": 536872922,
+   "name": "Lightning Scorpion Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872932",
+   "gameId": 536872932,
+   "name": "Fire Scorpion Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872942",
+   "gameId": 536872942,
+   "name": "Sacred Scorpion Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872952",
+   "gameId": 536872952,
+   "name": "Red-Feathered Branchsword",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872962",
+   "gameId": 536872962,
+   "name": "Ritual Sword Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872972",
+   "gameId": 536872972,
+   "name": "Spear Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872982",
+   "gameId": 536872982,
+   "name": "Hammer Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872992",
+   "gameId": 536872992,
+   "name": "Winged Sword Insignia",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536872993",
+   "gameId": 536872993,
+   "name": "Rotten Winged Sword Insignia",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873002",
+   "gameId": 536873002,
+   "name": "Dagger Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873012",
+   "gameId": 536873012,
+   "name": "Arrow's Reach Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873022",
+   "gameId": 536873022,
+   "name": "Blue Dancer Charm",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873032",
+   "gameId": 536873032,
+   "name": "Twinblade Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873042",
+   "gameId": 536873042,
+   "name": "Axe Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873052",
+   "gameId": 536873052,
+   "name": "Lance Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873062",
+   "gameId": 536873062,
+   "name": "Arrow's Sting Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873072",
+   "gameId": 536873072,
+   "name": "Lord of Blood's Exultation",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873082",
+   "gameId": 536873082,
+   "name": "Kindred of Rot's Exultation",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873092",
+   "gameId": 536873092,
+   "name": "Claw Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873102",
+   "gameId": 536873102,
+   "name": "Roar Medallion",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873112",
+   "gameId": 536873112,
+   "name": "Curved Sword Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873122",
+   "gameId": 536873122,
+   "name": "Companion Jar",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873132",
+   "gameId": 536873132,
+   "name": "Perfumer's Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873912",
+   "gameId": 536873912,
+   "name": "Graven-School Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873913",
+   "gameId": 536873913,
+   "name": "Graven-Mass Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873952",
+   "gameId": 536873952,
+   "name": "Faithful's Canvas Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873962",
+   "gameId": 536873962,
+   "name": "Flock's Canvas Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873972",
+   "gameId": 536873972,
+   "name": "Old Lord's Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873982",
+   "gameId": 536873982,
+   "name": "Radagon Icon",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536873992",
+   "gameId": 536873992,
+   "name": "Primal Glintstone Blade",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874002",
+   "gameId": 536874002,
+   "name": "Godfrey Icon",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874912",
+   "gameId": 536874912,
+   "name": "Dragoncrest Shield Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874913",
+   "gameId": 536874913,
+   "name": "Dragoncrest Shield Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874914",
+   "gameId": 536874914,
+   "name": "Dragoncrest Shield Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874915",
+   "gameId": 536874915,
+   "name": "Dragoncrest Greatshield Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874922",
+   "gameId": 536874922,
+   "name": "Spelldrake Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874923",
+   "gameId": 536874923,
+   "name": "Spelldrake Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874924",
+   "gameId": 536874924,
+   "name": "Spelldrake Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874932",
+   "gameId": 536874932,
+   "name": "Flamedrake Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874933",
+   "gameId": 536874933,
+   "name": "Flamedrake Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874934",
+   "gameId": 536874934,
+   "name": "Flamedrake Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874942",
+   "gameId": 536874942,
+   "name": "Boltdrake Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874943",
+   "gameId": 536874943,
+   "name": "Boltdrake Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874944",
+   "gameId": 536874944,
+   "name": "Boltdrake Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874952",
+   "gameId": 536874952,
+   "name": "Haligdrake Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874953",
+   "gameId": 536874953,
+   "name": "Haligdrake Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874954",
+   "gameId": 536874954,
+   "name": "Haligdrake Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874962",
+   "gameId": 536874962,
+   "name": "Pearldrake Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874963",
+   "gameId": 536874963,
+   "name": "Pearldrake Talisman +1",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874964",
+   "gameId": 536874964,
+   "name": "Pearldrake Talisman +2",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874972",
+   "gameId": 536874972,
+   "name": "Crucible Scale Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874982",
+   "gameId": 536874982,
+   "name": "Crucible Feather Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536874992",
+   "gameId": 536874992,
+   "name": "Blue-Feathered Branchsword",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875002",
+   "gameId": 536875002,
+   "name": "Ritual Shield Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875012",
+   "gameId": 536875012,
+   "name": "Greatshield Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875022",
+   "gameId": 536875022,
+   "name": "Crucible Knot Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875912",
+   "gameId": 536875912,
+   "name": "Crimson Seed Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875922",
+   "gameId": 536875922,
+   "name": "Cerulean Seed Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875932",
+   "gameId": 536875932,
+   "name": "Blessed Dew Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875942",
+   "gameId": 536875942,
+   "name": "Taker's Cameo",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875952",
+   "gameId": 536875952,
+   "name": "Godskin Swaddling Cloth",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875962",
+   "gameId": 536875962,
+   "name": "Assassin's Crimson Dagger",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536875972",
+   "gameId": 536875972,
+   "name": "Assassin's Cerulean Dagger",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876912",
+   "gameId": 536876912,
+   "name": "Crepus's Vial",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876922",
+   "gameId": 536876922,
+   "name": "Concealing Veil",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876932",
+   "gameId": 536876932,
+   "name": "Carian Filigreed Crest",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876952",
+   "gameId": 536876952,
+   "name": "Longtail Cat Talisman",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876962",
+   "gameId": 536876962,
+   "name": "Shabriri's Woe",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876972",
+   "gameId": 536876972,
+   "name": "Daedicar's Woe",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876982",
+   "gameId": 536876982,
+   "name": "Sacrificial Twig",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536876992",
+   "gameId": 536876992,
+   "name": "Furled Finger's Trick-Mirror",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877002",
+   "gameId": 536877002,
+   "name": "Host's Trick-Mirror",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877022",
+   "gameId": 536877022,
+   "name": "Ancestral Spirit's Horn",
+   "category": "Talisman",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879112",
+   "gameId": 536879112,
+   "name": "Talisman of Lord's Bestowal",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879122",
+   "gameId": 536879122,
+   "name": "Verdigris Discus",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879142",
+   "gameId": 536879142,
+   "name": "Blade of Mercy",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879152",
+   "gameId": 536879152,
+   "name": "Talisman of All Crucibles",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877912",
+   "gameId": 536877912,
+   "name": "Crimson Amber Medallion +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877922",
+   "gameId": 536877922,
+   "name": "Cerulean Amber Medallion +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877932",
+   "gameId": 536877932,
+   "name": "Viridian Amber Medallion +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877942",
+   "gameId": 536877942,
+   "name": "Two-Headed Turtle Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877952",
+   "gameId": 536877952,
+   "name": "Stalwart Horn Charm +2",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877962",
+   "gameId": 536877962,
+   "name": "Immunizing Horn Charm +2",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877972",
+   "gameId": 536877972,
+   "name": "Clarifying Horn Charm +2",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536877992",
+   "gameId": 536877992,
+   "name": "Mottled Necklace +2",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878002",
+   "gameId": 536878002,
+   "name": "Spelldrake Talisman +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878012",
+   "gameId": 536878012,
+   "name": "Flamedrake Talisman +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878022",
+   "gameId": 536878022,
+   "name": "Boltdrake Talisman +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878032",
+   "gameId": 536878032,
+   "name": "Golden Braid",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878042",
+   "gameId": 536878042,
+   "name": "Pearldrake Talisman +3",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878052",
+   "gameId": 536878052,
+   "name": "Crimson Seed Talisman +1",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878062",
+   "gameId": 536878062,
+   "name": "Cerulean Seed Talisman +1",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878912",
+   "gameId": 536878912,
+   "name": "Blessed Blue Dew Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878922",
+   "gameId": 536878922,
+   "name": "Fine Crucible Feather Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878932",
+   "gameId": 536878932,
+   "name": "Outer God Heirloom",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878942",
+   "gameId": 536878942,
+   "name": "Shattered Stone Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878952",
+   "gameId": 536878952,
+   "name": "Two-Handed Sword Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878962",
+   "gameId": 536878962,
+   "name": "Crusade Insignia",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878972",
+   "gameId": 536878972,
+   "name": "Aged One's Exultation",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536878982",
+   "gameId": 536878982,
+   "name": "Arrow's Soaring Sting Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879002",
+   "gameId": 536879002,
+   "name": "Pearl Shield Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879012",
+   "gameId": 536879012,
+   "name": "Dried Bouquet",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879022",
+   "gameId": 536879022,
+   "name": "Smithing Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879032",
+   "gameId": 536879032,
+   "name": "Ailment Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879042",
+   "gameId": 536879042,
+   "name": "Retaliatory Crossed-Tree",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879052",
+   "gameId": 536879052,
+   "name": "Lacerating Crossed-Tree",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879062",
+   "gameId": 536879062,
+   "name": "Sharpshot Talisman",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879072",
+   "gameId": 536879072,
+   "name": "St. Trina's Smile",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879082",
+   "gameId": 536879082,
+   "name": "Talisman of the Dread",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879092",
+   "gameId": 536879092,
+   "name": "Enraged Divine Beast",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879102",
+   "gameId": 536879102,
+   "name": "Beloved Stardust",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "talisman-536879132",
+   "gameId": 536879132,
+   "name": "Rellana's Cameo",
+   "category": "Talisman",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  }
+ ]
+}

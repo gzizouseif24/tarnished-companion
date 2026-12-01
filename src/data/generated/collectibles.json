@@ -1,0 +1,2421 @@
+{
+ "meta": {
+  "dataset": "collectibles",
+  "generated": "2026-12-01T13:15:29Z",
+  "sources": {
+   "gobluebro": "https://github.com/Gobluebro/Elden-Ring-Checklist.git@4682d46f1e"
+  },
+  "license": "Location descriptions © Griffin Strayer and contributors, MIT License (Gobluebro/Elden-Ring-Checklist)."
+ },
+ "records": [
+  {
+   "id": "col-6fdb9041-88be-43ed-8789-a08e4eb72934",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Optional: Select as a Keepsake",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "region": "Character creation",
+   "keepsake": true
+  },
+  {
+   "id": "col-72013d37-b80f-4690-806f-a71f219b063c",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Stormhill: On the path from Stormgate to Stormhill Shack",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-1af082a1-cd98-4456-9a2e-f88509173094",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Stormhill Shack: Where Roderika was once the player rests in Liurnia or gives her Chrysalids' Memento",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-0a5107da-a70e-42ea-be73-eb3540558d37",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Mistwood: In front of the entrance to Fort Haight",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-1a29d16b-0045-4b0e-ac0e-be89f01491e6",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Weeping Peninsula: On a ridge along the road to Castle Morne under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-6895be25-269c-4616-b3cd-770e9a506a69",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Optional: Dropped from Kenneth Haight when killed (You will ruin multiple questlines by doing this.)",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-3b5ea50c-2fab-41d6-ae91-ac6d387aa7a7",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Third Church of Marika",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-2788bbbf-3fac-4880-bb5b-d0c2920b5a8b",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Callu Baptismal Church",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "col-67ab2cfa-0b3b-46e8-b7f7-9f1103bd3978",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Church of Pilgrimage",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "col-a15b57b9-0dcb-4647-93eb-2d5759db3fbc",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Fourth Church of Marika",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "col-792e32be-886a-4d9b-8037-b786fdebc270",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Secluded Cell: In the room where the player meets Nepheli",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-c85e4539-9400-47a7-ba64-297da641a5cb",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Liftside Chamber: Defeat the Lesser Ulcerated Tree Spirit in the hidden underground area.",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-75bc7276-be24-43af-a221-6c47ac16796b",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Academy Gate Town: Northwest of the broken bridge leading to the Academy's southern gate",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-fd83f744-dc4f-43b5-a341-a757031988b6",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Raya Lucaria Academy: West of the Academy's courtyard",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-cb6ea1b0-b0a3-4e91-a8b0-3857f4233c8b",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Caria Manor: In the manor's upper level under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-35a42e27-0f42-4681-9aea-61a21473ea6c",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Main Academy Gate: At the end of the broken bridge to the north under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-4575bb54-91e9-415a-ad76-d3285898a996",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Ravine-Veiled Village: To the southwest of this grace under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-1eab7945-d4fb-4108-b076-d415c168cf7d",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Church of Irith",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-1774f563-e8fc-4a6a-b0a8-a9315c1ab875",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Bellum Church",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-4e1a0263-85f4-4654-a34f-f4862c37a744",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Church of Inhibition",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-100c4c3c-a115-4f9e-9391-31074d242a5a",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "After acquiring Moon of Nokstella, exit the temple south and take the elevator",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ainsel River",
+   "region": "Underground"
+  },
+  {
+   "id": "col-d8867ee8-1312-48fd-b309-ea5619ca4d17",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Worshipper's Woods: To the north and slightly west of this grace, across the bridge",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Siofra River",
+   "region": "Underground"
+  },
+  {
+   "id": "col-949e932f-18db-4640-a0fc-d67c6d2bcd2a",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Outer Wall Phantom Tree: Two are found inside the western gate under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-5677cb95-2358-4de1-946b-e531f1ef10bc",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Capital Outskirts: Two are found in the northwestern section of the outskirts under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-fb721bb0-8078-46dc-a04e-90a5d48eb449",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Outer Wall Phantom Tree: Defeat the Lesser Ulcerated Tree Spirit south of this grace",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-fa1648e4-d319-498d-93b8-da29537bfa62",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Avenue Balcony: Defeat the Lesser Ulcerated Tree Spirit north of this site of grace",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-2f13b2dc-65f7-43ff-b969-e3c184e14ecb",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "West Capital Rampart: To the southeast of this grace, guarded by a gargoyle",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-6c2816d9-e6d5-41d4-9036-66fc65cfb762",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Bestial Sanctum: On the path leading to the sanctum",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-18d179df-7299-434e-ad9a-f814e216ff4a",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Sellia, Town of Sorcery: In the northern section of town under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-7515c05e-bcc7-4d44-acef-78a9bc58ee5e",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "On the road to Redmane Castle, south of where the road splits",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-36795bc0-a551-471d-9bbf-c18a2a6165fb",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "War-Dead Catacombs: Defeat the Putrid Tree Spirit",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-29da2fc0-c6e1-44ca-a912-023ed23df01d",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Church of the Plague",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-8c288a8d-abbc-4317-950b-b2887a8486ad",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Seethewater River: Found exiting the channel to the north of this location under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-9eb45cf2-1cf4-47e4-9ffc-b6025f81c644",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Windmill Village: Found to the southeast of this location under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-56046c30-78fc-40e3-ac92-d15bd537aee6",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Altus Highway Junction: Found on the road to the north of this site of grace",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-d3376f71-b79d-4796-907c-8901e4325d4c",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Minor Erdtree: To the northwest of the tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-a95a9019-647e-4387-80ae-c99c7dc488c8",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Erdtree-Gazing Hill: North of the Lux Ruins under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-e2869097-fecc-4ebe-beca-fa16c28498c9",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Second Church of Marika",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-c1bc9ebf-8514-4e34-ac19-563d93a71ec0",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Stormcaller Church",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-0286de0a-7786-4b82-8296-7c41266aba2c",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Grand Cloister: Defeat the Ulcerated Tree Spirit near the rotten waterfall at the bottom of the area",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Lake of Rot",
+   "region": "Underground"
+  },
+  {
+   "id": "col-0661fbce-198f-4018-97d7-9e3c49179f52",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Minor Erdtree: Found in the valley to the northwest of this location under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-e3245f15-a951-4eae-ba72-362b4f327ab2",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Flame Peak: Found before a frozen giant",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-935017bf-ecc7-49db-af2d-7c3436f0b50f",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Forbidden Lands: Found on the main path to the Grand Lift of Rold under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-5475d2c0-bf02-4060-8ea4-0d28d4946677",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Ordina Liturgical Town: Found to the southwest of the town under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-407828df-890b-4865-86ed-f011e0d46147",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Giant's Mountaintop Catacombs: Defeat the Ulcerated Tree Spirit",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-0e77e63e-a03a-4f13-9841-7b32f5be51c1",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Consecrated Snowfield: Found to the northeast of the grace of the same name",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-23af881d-a08e-4b3d-8b27-d5c5e83a288c",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "Church of Repose",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-672ad2be-57b2-490b-9272-2ffc0f9f3770",
+   "name": "Sacred Tear",
+   "kind": "Sacred Tear",
+   "quantity": 1,
+   "where": "First Church of Marika",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-fbc67b51-7626-4555-88e3-2fecd2205a42",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Dragon Temple: Found in the upper area, south of the fountain plaza under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula"
+  },
+  {
+   "id": "col-a89db59b-9e54-4d97-bec0-c277606bb103",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Dragon Temple Rooftop: To the southeast of this grace, amongst several sets of pillars under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula"
+  },
+  {
+   "id": "col-90166dd7-7500-4324-8bd5-2b5cf90870ff",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Ninth Mt. Gelmir Campsite: Found to the west of this grace under a phantom tree",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir"
+  },
+  {
+   "id": "col-603c30d7-9e17-4c56-9496-e2ef986f247a",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Defeat the Ulcerated Tree Spirit found in the second lake of rot",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree"
+  },
+  {
+   "id": "col-9c3e3dbe-be2b-4890-acbf-06b66cdcaafe",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Blood Lake: On a central island in the south portion of the blood lake (Mutually exclusive with the seed below unless both are looted before reloading the area)",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mohgwyn Palace",
+   "region": "Underground"
+  },
+  {
+   "id": "col-d9b79de6-b5f3-493d-bd74-5b13f7dc7e5a",
+   "name": "Golden Seed",
+   "kind": "Golden Seed",
+   "quantity": 1,
+   "where": "Dynasty Museum Midpoint: On the rocks behind the Sanguine Noble (Mutually exclusive with the seed above unless both are looted before reloading the area)",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mohgwyn Palace",
+   "region": "Underground"
+  },
+  {
+   "id": "col-6e9e454b-3854-47b7-a0d6-01874ec98074",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Three-Path Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-a812db12-3ad3-43eb-919a-666995396044",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Northeast of Scorched Ruins (Pot Shadow)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-0ce66e58-7365-4b88-9759-3f5579e0bf71",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 2,
+   "where": "Church Of Consolation (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-d92cbf1a-ad00-49c0-b1f2-670fb88e65ee",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Main Gate Cross outside Belurat",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-3316171f-4e43-4d34-81e5-72d73f7e7738",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "West of Prospect Town (Pot Shadow)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-009f3272-b4de-45dc-914d-c0961026587c",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Outside Castle Ensis",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-5188cbfd-f836-4cb5-836b-d72395d8c261",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Pillar Path Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-09797fc1-7f0e-4228-9b31-6bb6f385fe7b",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "East of Scorched Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-f89a2901-396c-4992-b781-2bede3e17d9c",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Abandoned Ailing Village",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-5817e779-d827-4ad2-b5d6-24654969b67e",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "East of Prospect Town",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-ab260c70-233e-46fc-bbd5-5b92b4a2e685",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Ellac River Cave",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-1bf4763c-460b-4337-a633-87f84b33b196",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Belurat Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-c4338cc0-a708-4244-92a0-3c4bd1242c66",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 2,
+   "where": "Belurat Entrance (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-7598a55e-fde1-4283-a225-ec38cc41f4e6",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Belurat Bridge",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-34c5fd2a-38f7-4727-b1e3-8fb47c4f5371",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Minor Scadutree Altar",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-6c963349-5cc1-4af7-b51f-46c705d03afc",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Beyond The Divine Beast",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-85420d70-7318-4319-a5a1-f2783ead6114",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Castle Ensis Checkpoint",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Castle Ensis",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-ad3149a1-68a7-45fd-ad6d-da03e3f9b569",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Cerulean Coast Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast"
+  },
+  {
+   "id": "col-1be8299c-621a-4a58-a185-1c278a1640e6",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "North of Cerulean Coast West",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast"
+  },
+  {
+   "id": "col-65c1de0d-3bfe-4fbe-80ab-ec68d7b54579",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Western Lake (Hippo)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Charo's Hidden Grave",
+   "region": "Gravesite Plain"
+  },
+  {
+   "id": "col-5956ccc6-3844-4a7d-a538-79d4fd0bab8f",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "End of Rolling Boulder path",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Jagged Peak",
+   "region": "Jagged Peak"
+  },
+  {
+   "id": "col-76426cc9-a349-44e2-87d5-2968c8b3c11d",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Fissure Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast"
+  },
+  {
+   "id": "col-d00d08ab-0651-4065-aea4-40eee636f378",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Highroad Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-a1aaaf99-ea91-4dbd-b0e7-d9d0cea1cbbd",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Highroad encampment",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-f15001da-7eaf-43a8-a61b-dad152f20d3a",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 2,
+   "where": "Church Of The Crusade (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-25a58dc8-ca1a-42fa-97ab-605a1e4a53d4",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Camp west of Moorth Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-f43ae059-121c-4870-bc41-37c78a00207e",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Moorth Ruins Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-f76d284f-d91f-46a6-947f-86c2c3d32204",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "North of Moorth Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-f8e1439a-0621-4db4-b421-a0c73cb8ae86",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Southeast Moorth Ruins (Pot Shadow)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-59f7a41f-9f1e-46c9-a520-29326ab68ceb",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Scaduview Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-ad0bc106-0cab-4baa-8345-795999dc7cd6",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Waterfall Base",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-5c654fb4-4402-4be0-be0e-4004e8b251a8",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Recluses' River lake (First Hippo)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-7fc81c49-02ae-472e-b715-8cbcb2b7ef90",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Recluses' River lake (Second Hippo)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-7eafbf2c-f3c4-4449-9341-138f2ce5ef4c",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Cliff East Of Moorth Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-04ee7911-384b-451d-a949-ab6fe82480ac",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Bonny Village Ravine",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-949069a7-9cef-4b44-a5e1-af9667cd2e4d",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Castle Watering Hole",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-d11e2d53-b914-40e9-a2dd-4a5d7a5f5c7d",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Village Of Flies",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scadu Altus",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-141f97e5-ee61-4661-bfd3-8ab6b61ab6c4",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Rauh Ancient Ruins Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-e11d96c5-7e17-49b4-acbc-5370844ff9d9",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Ruins north of Cross (Pot Shadow)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-37f01d91-96f7-43c4-a127-2333c469ede4",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "South of Viaduct Minor Tower (Hippo)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-d7a15988-73fc-4dc5-bb46-1a6ab3b64826",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Rauh Ancient Ruins, West (Pot Shadow)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-134c58e7-cdb7-4503-b3b1-4d110a27dc14",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Temple Town Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-14ced2e1-0cbc-4632-9555-9c04834cda7f",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "South Of Temple Town Ruins",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-c47e5fc7-b564-4003-a053-7da56c0e2f77",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Ancient Ruins East Pot Shadow",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-fa71d0c1-17cb-4a7f-a1c2-17c347835ac3",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Rauh Ancient Ruins Garden",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-4b3c52cf-86a8-4a93-9b8c-9c7321c38503",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Ancient Ruins West Pot Shadow",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base"
+  },
+  {
+   "id": "col-139b73f3-928c-4717-960f-2f1931568612",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 2,
+   "where": "Golden Hippopotamus (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-91bf871d-838b-4445-b2f9-eb2095409905",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Storehouse, Fourth Floor Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-80e774c7-b205-4624-81df-ceb6cad21e9f",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Sunken Chapel Statue",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-1307f798-65fe-40a8-81ca-c6b5fab1c158",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Outside Dark Chamber",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-6b9a9ab0-50c7-407f-a208-7944d37a3d55",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Back Gate Marika Statue",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-2e837895-aff6-493e-9f5e-b5d804701cb4",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Specimen Storehouse Central Statue",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-a8fbd5d8-7d9f-4b35-bd08-dafe8a73acd4",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Specimen Storehouse Seventh Floor",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-5f6d612a-b459-4678-8088-cefc01beaa58",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 5,
+   "where": "Scadutree Chalice (x5)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Scaduview",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-065b974b-eec9-47f9-8a7c-95c13e9f9d1d",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 2,
+   "where": "Church Ruins (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods"
+  },
+  {
+   "id": "col-eff1ce23-8f5c-4e47-8a7c-6941463a2e8f",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "North of Abyssal Woods Grace",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods"
+  },
+  {
+   "id": "col-c1fe2755-067b-4e5e-940f-090f4327b409",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Midra's Manse Inquisitor",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods"
+  },
+  {
+   "id": "col-1f798ec1-60a9-46a8-83ea-e6898ddd0e1c",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Midra's Manse Chandelier",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods"
+  },
+  {
+   "id": "col-cfce36ab-1fb3-43c9-894d-376d604c3b99",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Spiral Rise Cross",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-67a1fc50-e76e-4f3b-9ce4-5cc65a87105d",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Belurat Statue Base",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-b16a3c75-6751-4d16-a79f-eaa563fe702c",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Altar Room",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-eb51f33a-d7d4-4013-b88b-3e2ffd80c39b",
+   "name": "Scadutree Fragment",
+   "kind": "Scadutree Fragment",
+   "quantity": 1,
+   "where": "Cleansing Chamber Anteroom",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-8f64564e-4048-4650-b0ef-f0449ea1ca17",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Enir-Ilim Inquisitor",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-714a5241-fd2c-47b5-adcb-7e5daaa35e85",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 2,
+   "where": "Statue Beneath Garden (x2)",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-8c065140-b8d7-4376-81b3-fed4d85499fb",
+   "name": "Revered Spirit Ash",
+   "kind": "Revered Spirit Ash",
+   "quantity": 1,
+   "where": "Enir-Ilim Altar Room",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim"
+  },
+  {
+   "id": "col-c24c0492-c9f9-43cd-b973-5717fab0ab2b",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 3,
+   "where": "Purchase 3 from Merchant Kalé - Limgrave",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-364050e5-3420-4de0-99c5-9021dc2d9d07",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a corpse - Groveside Cave - Limgrave",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-4bd010c9-3297-4369-aa52-32c6a5cb6356",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Purchase 1 from Nomadic Merchant North Limgrave - Limgrave",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-ff273d37-81ab-4b29-9793-37aa63f4b42e",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Purchase 1 from Nomadic Merchant Castle Morne Rampart - Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "col-2200f789-3845-420a-ab6f-0910f08f7cd6",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 2,
+   "where": "Found 2 near Secluded Cell - Stormveil Castle",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-bd4af449-4690-431f-923e-cf6850eb39cb",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a corpse - Jarburg - Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-235bb327-2e34-4b94-93ea-ee888e78c9e8",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found inside a hut - Jarburg - Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-7b700216-116f-4b16-a5d2-7f3fdd024fde",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a large headstone - Jarburg - Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-45a225a1-7e35-45e3-80f4-7bcc61c91c6e",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a corpse - Debate Parlor - Raya Lucaria Academy",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-1aa769f7-c8d2-4a2d-a087-61c0b3d51c71",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Royal Moongazing Grounds - Caria Manor",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-6a956e63-c5ca-48d7-a986-72670254bac8",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a tree branch - Minor Erdtree (Caelid)",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-bda0113b-ec50-4a72-a45a-57372e0536f5",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Purchase 1 from Nomadic Merchant Caelid South - Caelid",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-1b1c73dd-c7e5-43a0-900f-5c52e6b461a1",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 4,
+   "where": "Find 4 (2 if keepsake was Cracked Pot) at Auriza Side Tomb - Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-1fc7057e-1980-4fe6-9fb7-829b56ee57c0",
+   "name": "Cracked Pot",
+   "kind": "Cracked Pot",
+   "quantity": 1,
+   "where": "Found on a corpse - Avenue Balcony - Leyndell, Royal Capital",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-8686de75-cd31-4186-862d-170e4ff3d33b",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Street of Sages Ruins, Caelid",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-5adb2faa-1059-47de-bbfd-2e5bf61746db",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Volcano Manor, Mt Gelmir",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir"
+  },
+  {
+   "id": "col-e11e61e2-28db-45cc-a18c-7cb5f98b5b3c",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "The Shaded Castle, Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-6076fac1-78d9-4b7a-96ad-9ecc58571502",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Perfumer's Ruin #1, Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-92c7ebcb-1f49-4851-bbce-ae2ac5741035",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Perfumer's Ruin #2, Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-38315e4e-5fb3-407c-a74a-782f036f857e",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Altus Highway Junction, Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-2246d2e3-ecd1-4358-a8fc-f48d0d91d43e",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Purchase 1 from Hermit Merchant (Leyndell)",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-a666a425-d8df-4882-9aca-84a14aabece0",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Perfumer's Grotto, Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-07822492-d725-41b0-82bf-5ae1f50dec96",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "East Capital Rampart, Leyndell, Royal Capital",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-b7e8bd03-8d2c-4add-87ec-8ce242b65e34",
+   "name": "Perfume Bottle",
+   "kind": "Perfume Bottle",
+   "quantity": 1,
+   "where": "Avenue Balcony, Leyndell, Royal Capital",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-cb270b86-6d3b-43c1-abfc-d1ae2bc11233",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Laskyar Ruins, Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-e8268c69-01f5-42a0-8781-6fc44c196d4e",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Treasure Chest, Raya Lucaria Academy",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-cebe0c2e-378d-4c8e-b132-0a8ef2b4ad53",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Roof, Jarburg, Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-1c03996d-3944-484c-b540-10405b613b77",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Large decorative jar, Jarburg, Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-18fc7532-676f-4bb6-bb4d-1eac40cab7f6",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Purchase 1 from Pidia, Carian Servant, Caria Manor.",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-d45a12da-aab9-4391-b5db-d1b31e594bbc",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Purchase 1 from Isolated Merchant Dragonbarrow, Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Dragonbarrow",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-f9caebce-f418-4b69-b0b0-54ccc84d27df",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "#1 guarded by large Living Jar, Auriza Side Tomb, Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-b8d1e3fe-81c3-457b-b6d0-f80f7d9f4d90",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "#2 guarded by large Living Jar, Auriza Side Tomb, Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-d9376521-b618-4707-84a2-570b9c2fd5b7",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Forsaken Depths, Subterranean Shunning-Grounds",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell"
+  },
+  {
+   "id": "col-60379d47-cb29-474e-b8b8-0aea93af4ca6",
+   "name": "Ritual Pot",
+   "kind": "Ritual Pot",
+   "quantity": 1,
+   "where": "Giants' Mountaintop Catacombs, Mountaintops of the Giants",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-37ed06b3-bfc6-4729-9ad4-a3a72ee36df3",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Limgrave - Chest behind the Black Knife Assassin in the Deathtouched Catacombs. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-7bf6d038-ff67-48e8-99c1-38fad83f1f9a",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Limgrave - Kill Tibia Mariner at Summonwater Village. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "col-d24e48eb-d509-46aa-a219-9d3caddbeae2",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Liurnia of the Lakes - Chest behind the Cemetery Shade in the Black Knife Catacombs. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-81cadfa9-e0ad-488f-8c63-31278663d284",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Liurnia of the Lakes - Kill Tibia Mariner at East Liurnia of the Lakes. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-fb9a7eb3-430f-43dc-b185-e53aee220f09",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Altus Plateau - Kill Tibia Mariner at Wyndham Ruins. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-4c2358a7-d8b5-4a72-9c13-88972d16dd9d",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Altus Plateau - Chest behind the Red Wolf of the Champion at Gelmir Hero's Grave. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "col-6f4cbdbd-d37d-4307-99e6-8e5abffce2c3",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Mountaintops of the Giants - Kill Tibia Mariner on a ledge between Castle Sol Main Gate and Snow Valley Ruins Overlook. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-7960bc68-1d2d-4bec-a694-f0795742e5a9",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Mountaintops of the Giants - Chest after defeating the Stray Mimic Tear in the secret catacombs underneath the Hidden Path to the Haligtree. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-43d1eb4b-da12-46fb-9bb5-97c7564da9c9",
+   "name": "Deathroot",
+   "kind": "Deathroot",
+   "quantity": 1,
+   "where": "Mountaintops of the Giants - Chest after defeating the Ulcerated Tree Spirit boss inside the Giants' Mountaintop Catacombs. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "col-3ef14f61-c8d2-4b3d-9305-0b7be3e3b5a1",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Purchased from Twin Maiden Husks at the Roundtable Hold for 3,000 Runes.",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "col-1e59cfa2-04e7-432e-977f-96cda0d36eed",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Found in a chest at the top of Oridys's Rise in Weeping Peninsula. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "col-30ee1777-38c2-447a-a94f-e3d4d553fd63",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Found in a chest on the top floor of the Converted Tower in western Liurnia of the Lakes. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-bdd2cd91-1fb8-4acb-bd96-40ec8932f258",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Dropped by the Red Wolf of Radagon at Raya Lucaria Academy. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-25c232b6-37f2-4a99-9f2b-4fb6e15814da",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Found in a chest at the top floor of Testu's Rise in northern Liurnia of the Lakes. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "col-44a14959-116d-437e-9133-8399e3d80a83",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Found in a chest on the top floor of Seluvis's Rise in the Three Sisters sub-region. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-7642cbcf-2b3c-4820-8ad8-4ca57fdd26c0",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Dropped by Demi-Human Queen Maggie, an optional boss in the northeast of Hermit Village in Mt. Gelmir. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir"
+  },
+  {
+   "id": "col-b8047be5-ae3f-43c3-9868-3b435bac563d",
+   "name": "Memory Stone",
+   "kind": "Memory Stone",
+   "quantity": 1,
+   "where": "Found in a chest at the top floor of Lenne's Rise in eastern Dragonbarrow. Map Link",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Dragonbarrow",
+   "region": "Caelid"
+  },
+  {
+   "id": "col-fe8a5c0c-2385-4745-9c6b-308499f77bf6",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Scorched Ruins: From the location of the Ghost NPC, south of the Scorched Ruins. Head north and take the first right to the higher ground. Alongside a group of Shadows, you will find a body containing this item.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-47552fcc-b3aa-4171-a0c6-828937365ab8",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Belurat Gaol: One is inside a treasure chest in a room full of hanging pots that players have to jump down between.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-c707d10b-bb0b-4911-bd42-31d43cd9e769",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Belurat Gaol: One more can be found within a room full of large jars after falling down a broken staircase trap.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-bb8bc167-0326-46cc-a42f-af032be926f4",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Belurat Gaol: Can be found on some jar pots in the jar labyrinth.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-ccff9ef1-1a1f-43be-ac88-911c6c07d615",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Bonny Village: Can be found on the edge of the broken bridge.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-2c17317e-03df-424a-85e6-db6489523298",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Bonny Village: Past the broken bridge, among many enemies. Below a shed.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-a062507d-a4e2-4ea0-a57d-292161551438",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Shadow Keep: Right to the location of the Iris of Grace, on a bed. In the Room after the West Rampart Site of Grace.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Shadow Keep",
+   "region": "Scadu Altus"
+  },
+  {
+   "id": "col-1e9af4ec-ca91-4da2-8a51-76a0c7c2fcb0",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Cerulean Coast: One is given after defeating a Troll that throws giant pots.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ],
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast"
+  },
+  {
+   "id": "col-feaccdbd-1bba-479a-bf5c-254a5f2aec4d",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Bonny Gaol: Right when you walk in, there are two hanging pots you can jump down to and that leads to it.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-30317e21-8388-4498-8766-7a50d9640124",
+   "name": "Hefty Cracked Pot",
+   "kind": "Hefty Cracked Pot",
+   "quantity": 1,
+   "where": "Lementer's Gaol: A body on the southwestern corner of the area with the piled-up remains.",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-3525bd1f-5e2d-480f-894c-3cb5cd90e4ee",
+   "name": "Prattling Pate \"Hello\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-2c277ff7-1ec3-4ea0-a076-d100bc360490",
+   "name": "Prattling Pate \"Thank You\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-577123a1-4932-498e-bf18-4ba8e7b39fc2",
+   "name": "Prattling Pate \"Please Help\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-00a3c087-6d74-4802-8d2d-690d3b5710ff",
+   "name": "Prattling Pate \"Apologies\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-76e6b62e-2fc7-4cc1-9377-c0a5458ec237",
+   "name": "Prattling Pate \"You're Beautiful\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-1e3901b8-ea52-4ef0-acb1-d08fe0e64b52",
+   "name": "Prattling Pate \"Wonderful\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-f316c080-94ee-4545-80de-31fb7f0a7aa7",
+   "name": "Prattling Pate \"Let's Get To It\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-13cf4992-b22c-4114-a426-bb391502f766",
+   "name": "Prattling Pate \"My Beloved\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": false,
+   "sources": [
+    "gobluebro"
+   ]
+  },
+  {
+   "id": "col-3cfe3e33-349c-4839-a725-fdd910d7c3a9",
+   "name": "Prattling Pate \"Lamentation\"",
+   "kind": "Prattling Pate",
+   "quantity": 1,
+   "where": "",
+   "dlc": true,
+   "sources": [
+    "gobluebro"
+   ]
+  }
+ ]
+}

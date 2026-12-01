@@ -1,0 +1,945 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "spirit_ashes"
+ },
+ "records": [
+  {
+   "id": "spirit-ash-1073941824",
+   "gameId": 1073941824,
+   "name": "Black Knife Tiche",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073942824",
+   "gameId": 1073942824,
+   "name": "Banished Knight Oleg",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Banished Knight Oleg Ashes"
+  },
+  {
+   "id": "spirit-ash-1073943824",
+   "gameId": 1073943824,
+   "name": "Banished Knight Engvall",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Banished Knight Engvall Ashes"
+  },
+  {
+   "id": "spirit-ash-1073944824",
+   "gameId": 1073944824,
+   "name": "Fanged Imp Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073945824",
+   "gameId": 1073945824,
+   "name": "Latenna the Albinauric",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073946824",
+   "gameId": 1073946824,
+   "name": "Nomad Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073947824",
+   "gameId": 1073947824,
+   "name": "Nightmaiden & Swordstress Puppets",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073948824",
+   "gameId": 1073948824,
+   "name": "Mimic Tear Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073949824",
+   "gameId": 1073949824,
+   "name": "Crystalian Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073950824",
+   "gameId": 1073950824,
+   "name": "Ancestral Follower Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073951824",
+   "gameId": 1073951824,
+   "name": "Winged Misbegotten Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073952824",
+   "gameId": 1073952824,
+   "name": "Albinauric Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073953824",
+   "gameId": 1073953824,
+   "name": "Skeletal Militiaman Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073954824",
+   "gameId": 1073954824,
+   "name": "Skeletal Bandit Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073955824",
+   "gameId": 1073955824,
+   "name": "Oracle Envoy Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073956824",
+   "gameId": 1073956824,
+   "name": "Putrid Corpse Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073957824",
+   "gameId": 1073957824,
+   "name": "Depraved Perfumer Carmaan",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Depraved Perfumer Carmaan Ashes"
+  },
+  {
+   "id": "spirit-ash-1073958824",
+   "gameId": 1073958824,
+   "name": "Perfumer Tricia",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073959824",
+   "gameId": 1073959824,
+   "name": "Glintstone Sorcerer Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073960824",
+   "gameId": 1073960824,
+   "name": "Twinsage Sorcerer Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073961824",
+   "gameId": 1073961824,
+   "name": "Page Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073962824",
+   "gameId": 1073962824,
+   "name": "Battlemage Hugues",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073963824",
+   "gameId": 1073963824,
+   "name": "Clayman Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073964824",
+   "gameId": 1073964824,
+   "name": "Cleanrot Knight Finlay",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Cleanrot Knight Finlay Ashes"
+  },
+  {
+   "id": "spirit-ash-1073965824",
+   "gameId": 1073965824,
+   "name": "Kindred of Rot Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073966824",
+   "gameId": 1073966824,
+   "name": "Marionette Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073967824",
+   "gameId": 1073967824,
+   "name": "Avionette Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073968824",
+   "gameId": 1073968824,
+   "name": "Fire Monk Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073969824",
+   "gameId": 1073969824,
+   "name": "Blackflame Monk Amon",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Blackflame Monk Amon Ashes"
+  },
+  {
+   "id": "spirit-ash-1073970824",
+   "gameId": 1073970824,
+   "name": "Man-Serpent Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073971824",
+   "gameId": 1073971824,
+   "name": "Azula Beastman Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073972824",
+   "gameId": 1073972824,
+   "name": "Kaiden Sellsword Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073973824",
+   "gameId": 1073973824,
+   "name": "Lone Wolf Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073974824",
+   "gameId": 1073974824,
+   "name": "Giant Rat Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073975824",
+   "gameId": 1073975824,
+   "name": "Demi-Human Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073976824",
+   "gameId": 1073976824,
+   "name": "Rotten Stray Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073977824",
+   "gameId": 1073977824,
+   "name": "Spirit Jellyfish Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073978824",
+   "gameId": 1073978824,
+   "name": "Warhawk Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073979824",
+   "gameId": 1073979824,
+   "name": "Stormhawk Deenh",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073980824",
+   "gameId": 1073980824,
+   "name": "Bloodhound Knight Floh",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073981824",
+   "gameId": 1073981824,
+   "name": "Wandering Noble Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073982824",
+   "gameId": 1073982824,
+   "name": "Noble Sorcerer Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073983824",
+   "gameId": 1073983824,
+   "name": "Vulgar Militia Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073984824",
+   "gameId": 1073984824,
+   "name": "Mad Pumpkin Head Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073985824",
+   "gameId": 1073985824,
+   "name": "Land Squirt Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073986824",
+   "gameId": 1073986824,
+   "name": "Miranda Sprout Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073987824",
+   "gameId": 1073987824,
+   "name": "Soldjars of Fortune Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073988824",
+   "gameId": 1073988824,
+   "name": "Omenkiller Rollo",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073989824",
+   "gameId": 1073989824,
+   "name": "Greatshield Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073990824",
+   "gameId": 1073990824,
+   "name": "Archer Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073991824",
+   "gameId": 1073991824,
+   "name": "Godrick Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073992824",
+   "gameId": 1073992824,
+   "name": "Raya Lucaria Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073993824",
+   "gameId": 1073993824,
+   "name": "Leyndell Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073994824",
+   "gameId": 1073994824,
+   "name": "Radahn Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073995824",
+   "gameId": 1073995824,
+   "name": "Mausoleum Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073996824",
+   "gameId": 1073996824,
+   "name": "Haligtree Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1073997824",
+   "gameId": 1073997824,
+   "name": "Ancient Dragon Knight Kristoff",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Ancient Dragon Knight Kristoff Ashes"
+  },
+  {
+   "id": "spirit-ash-1073998824",
+   "gameId": 1073998824,
+   "name": "Redmane Knight Ogha",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "Redmane Knight Ogha Ashes"
+  },
+  {
+   "id": "spirit-ash-1073999824",
+   "gameId": 1073999824,
+   "name": "Lhutel the Headless",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1074000824",
+   "gameId": 1074000824,
+   "name": "Nepheli Loux Puppet",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1074001824",
+   "gameId": 1074001824,
+   "name": "Dung Eater Puppet",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1074002824",
+   "gameId": 1074002824,
+   "name": "Finger Maiden Therolina Puppet",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1074003824",
+   "gameId": 1074003824,
+   "name": "Dolores the Sleeping Arrow Puppet",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1074004824",
+   "gameId": 1074004824,
+   "name": "Jarwight Puppet",
+   "category": "Spirit Ash",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075943824",
+   "gameId": 1075943824,
+   "name": "Gravebird Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075941824",
+   "gameId": 1075941824,
+   "name": "Curseblade Meera",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075942824",
+   "gameId": 1075942824,
+   "name": "Bloodfiend Hexer's Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075944824",
+   "gameId": 1075944824,
+   "name": "Fire Knight Hilde",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075945824",
+   "gameId": 1075945824,
+   "name": "Spider Scorpion Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075946824",
+   "gameId": 1075946824,
+   "name": "Inquisitor Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075947824",
+   "gameId": 1075947824,
+   "name": "Demi-Human Swordsman Yosh",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075948824",
+   "gameId": 1075948824,
+   "name": "Messmer Soldier Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075949824",
+   "gameId": 1075949824,
+   "name": "Black Knight Commander Andreas",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075950824",
+   "gameId": 1075950824,
+   "name": "Black Knight Captain Huw",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075951824",
+   "gameId": 1075951824,
+   "name": "Bigmouth Imp Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075952824",
+   "gameId": 1075952824,
+   "name": "Man-Fly Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075953824",
+   "gameId": 1075953824,
+   "name": "Taylew the Golem Smith",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075954824",
+   "gameId": 1075954824,
+   "name": "Divine Bird Warrior Ornis",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075955824",
+   "gameId": 1075955824,
+   "name": "Horned Warrior Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075956824",
+   "gameId": 1075956824,
+   "name": "Ancient Dragon Florissax",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075958824",
+   "gameId": 1075958824,
+   "name": "Fingercreeper Ashes",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075959824",
+   "gameId": 1075959824,
+   "name": "Fire Knight Queelign",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075960824",
+   "gameId": 1075960824,
+   "name": "Swordhand of Night Jolán",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spirit-ash-1075961824",
+   "gameId": 1075961824,
+   "name": "Jolán and Anna",
+   "category": "Spirit Ash",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  }
+ ]
+}

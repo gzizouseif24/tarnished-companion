@@ -1,0 +1,5885 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "graces"
+ },
+ "records": [
+  {
+   "id": "grace-71000",
+   "gameId": 71000,
+   "name": "Godrick the Grafted",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71001",
+   "gameId": 71001,
+   "name": "Margit, the Fell Omen",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71002",
+   "gameId": 71002,
+   "name": "Castleward Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71003",
+   "gameId": 71003,
+   "name": "Gateside Chamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71004",
+   "gameId": 71004,
+   "name": "Stormveil Cliffside",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71005",
+   "gameId": 71005,
+   "name": "Rampart Tower",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71006",
+   "gameId": 71006,
+   "name": "Liftside Chamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71007",
+   "gameId": 71007,
+   "name": "Secluded Cell",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71008",
+   "gameId": 71008,
+   "name": "Stormveil Main Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormveil Castle",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71100",
+   "gameId": 71100,
+   "name": "Elden Throne",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71101",
+   "gameId": 71101,
+   "name": "Erdtree Sanctuary",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71102",
+   "gameId": 71102,
+   "name": "East Capital Rampart",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71103",
+   "gameId": 71103,
+   "name": "Lower Capital Church",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71104",
+   "gameId": 71104,
+   "name": "Avenue Balcony",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71105",
+   "gameId": 71105,
+   "name": "West Capital Rampart",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71107",
+   "gameId": 71107,
+   "name": "Queen's Bedchamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71108",
+   "gameId": 71108,
+   "name": "Fortified Manor, First Floor",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71109",
+   "gameId": 71109,
+   "name": "Divine Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Royal Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71120",
+   "gameId": 71120,
+   "name": "Elden Throne",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71121",
+   "gameId": 71121,
+   "name": "Erdtree Sanctuary",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71122",
+   "gameId": 71122,
+   "name": "East Capital Rampart",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71123",
+   "gameId": 71123,
+   "name": "Leyndell, Capital of Ash",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "sourceName": "Leyendell, Capital of Ash",
+   "verifiedName": "game-text-corrected"
+  },
+  {
+   "id": "grace-71124",
+   "gameId": 71124,
+   "name": "Queen's Bedchamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71125",
+   "gameId": 71125,
+   "name": "Divine Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Leyndell, Ashen Capital",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71190",
+   "gameId": 71190,
+   "name": "Table of Lost Grace",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71210",
+   "gameId": 71210,
+   "name": "Dragonkin Soldier of Nokstella",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71211",
+   "gameId": 71211,
+   "name": "Ainsel River Well Depths",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71212",
+   "gameId": 71212,
+   "name": "Ainsel River Sluice Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71213",
+   "gameId": 71213,
+   "name": "Ainsel River Downstream",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71214",
+   "gameId": 71214,
+   "name": "Ainsel River Main",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River Main",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71215",
+   "gameId": 71215,
+   "name": "Nokstella, Eternal City",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River Main",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71216",
+   "gameId": 71216,
+   "name": "Lake of Rot Shoreside",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Lake of Rot",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71218",
+   "gameId": 71218,
+   "name": "Grand Cloister",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Lake of Rot",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71219",
+   "gameId": 71219,
+   "name": "Nokstella Waterfall Basin",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River Main",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71220",
+   "gameId": 71220,
+   "name": "Great Waterfall Basin",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71221",
+   "gameId": 71221,
+   "name": "Mimic Tear",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71222",
+   "gameId": 71222,
+   "name": "Siofra River Bank",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Siofra River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71223",
+   "gameId": 71223,
+   "name": "Worshippers' Woods",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Siofra River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71224",
+   "gameId": 71224,
+   "name": "Ancestral Woods",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71225",
+   "gameId": 71225,
+   "name": "Aqueduct-Facing Cliffs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71226",
+   "gameId": 71226,
+   "name": "Night's Sacred Ground",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71227",
+   "gameId": 71227,
+   "name": "Below the Well",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Siofra River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71230",
+   "gameId": 71230,
+   "name": "Prince of Death's Throne",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71231",
+   "gameId": 71231,
+   "name": "Root-Facing Cliffs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71232",
+   "gameId": 71232,
+   "name": "Great Waterfall Crest",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71233",
+   "gameId": 71233,
+   "name": "Deeproot Depths",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71234",
+   "gameId": 71234,
+   "name": "The Nameless Eternal City",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71235",
+   "gameId": 71235,
+   "name": "Across the Roots",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Deeproot Depths",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71240",
+   "gameId": 71240,
+   "name": "Astel, Naturalborn of the Void",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ainsel River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71250",
+   "gameId": 71250,
+   "name": "Cocoon of the Empyrean",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mohgwyn Palace",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71251",
+   "gameId": 71251,
+   "name": "Palace Approach Ledge-Road",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mohgwyn Palace",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71252",
+   "gameId": 71252,
+   "name": "Dynasty Mausoleum Entrance",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mohgwyn Palace",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71253",
+   "gameId": 71253,
+   "name": "Dynasty Mausoleum Midpoint",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mohgwyn Palace",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71270",
+   "gameId": 71270,
+   "name": "Siofra River Well Depths",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Siofra River",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71271",
+   "gameId": 71271,
+   "name": "Nokron, Eternal City",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Nokron, Eternal City",
+   "region": "Underground",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71300",
+   "gameId": 71300,
+   "name": "Maliketh, the Black Blade",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71301",
+   "gameId": 71301,
+   "name": "Dragonlord Placidusax",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71302",
+   "gameId": 71302,
+   "name": "Dragon Temple Altar",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71303",
+   "gameId": 71303,
+   "name": "Crumbling Beast Grave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71304",
+   "gameId": 71304,
+   "name": "Crumbling Beast Grave Depths",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71305",
+   "gameId": 71305,
+   "name": "Tempest-Facing Balcony",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71306",
+   "gameId": 71306,
+   "name": "Dragon Temple",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71307",
+   "gameId": 71307,
+   "name": "Dragon Temple Transept",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71308",
+   "gameId": 71308,
+   "name": "Dragon Temple Lift",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71309",
+   "gameId": 71309,
+   "name": "Dragon Temple Rooftop",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71310",
+   "gameId": 71310,
+   "name": "Beside the Great Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Crumbling Farum Azula",
+   "region": "Crumbling Farum Azula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71400",
+   "gameId": 71400,
+   "name": "Raya Lucaria Grand Library",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Academy of Raya Lucaria",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71401",
+   "gameId": 71401,
+   "name": "Debate Parlor",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Academy of Raya Lucaria",
+   "region": "Liurnia of the Lakes",
+   "sourceName": "Debate Parlour",
+   "verifiedName": "game-text-corrected"
+  },
+  {
+   "id": "grace-71402",
+   "gameId": 71402,
+   "name": "Church of the Cuckoo",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Academy of Raya Lucaria",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71403",
+   "gameId": 71403,
+   "name": "Schoolhouse Classroom",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Academy of Raya Lucaria",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71500",
+   "gameId": 71500,
+   "name": "Malenia, Goddess of Rot",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71501",
+   "gameId": 71501,
+   "name": "Prayer Room",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71502",
+   "gameId": 71502,
+   "name": "Elphael Inner Wall",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71503",
+   "gameId": 71503,
+   "name": "Drainage Channel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71504",
+   "gameId": 71504,
+   "name": "Haligtree Roots",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Elphael, Brace of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71505",
+   "gameId": 71505,
+   "name": "Haligtree Promenade",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Miquella's Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71506",
+   "gameId": 71506,
+   "name": "Haligtree Canopy",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Miquella's Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71507",
+   "gameId": 71507,
+   "name": "Haligtree Town",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Miquella's Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71508",
+   "gameId": 71508,
+   "name": "Haligtree Town Plaza",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Miquella's Haligtree",
+   "region": "Miquella's Haligtree",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71600",
+   "gameId": 71600,
+   "name": "Rykard, Lord of Blasphemy",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71601",
+   "gameId": 71601,
+   "name": "Temple of Eiglay",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71602",
+   "gameId": 71602,
+   "name": "Volcano Manor",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71603",
+   "gameId": 71603,
+   "name": "Prison Town Church",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71604",
+   "gameId": 71604,
+   "name": "Guest Hall",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71605",
+   "gameId": 71605,
+   "name": "Audience Pathway",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71606",
+   "gameId": 71606,
+   "name": "Abductor Virgin",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71607",
+   "gameId": 71607,
+   "name": "Subterranean Inquisition Chamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71800",
+   "gameId": 71800,
+   "name": "Cave of Knowledge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stranded Graveyard",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71801",
+   "gameId": 71801,
+   "name": "Stranded Graveyard",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stranded Graveyard",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-71900",
+   "gameId": 71900,
+   "name": "Fractured Marika",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Platform",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73000",
+   "gameId": 73000,
+   "name": "Tombsward Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73001",
+   "gameId": 73001,
+   "name": "Impaler's Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73002",
+   "gameId": 73002,
+   "name": "Stormfoot Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73003",
+   "gameId": 73003,
+   "name": "Road's End Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73004",
+   "gameId": 73004,
+   "name": "Murkwater Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73005",
+   "gameId": 73005,
+   "name": "Black Knife Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73006",
+   "gameId": 73006,
+   "name": "Cliffbottom Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73007",
+   "gameId": 73007,
+   "name": "Wyndham Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73008",
+   "gameId": 73008,
+   "name": "Sainted Hero's Grave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73009",
+   "gameId": 73009,
+   "name": "Gelmir Hero's Grave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73010",
+   "gameId": 73010,
+   "name": "Auriza Hero's Grave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "sourceName": "Auzira Hero's Grave",
+   "verifiedName": "game-text-corrected"
+  },
+  {
+   "id": "grace-73011",
+   "gameId": 73011,
+   "name": "Deathtouched Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73012",
+   "gameId": 73012,
+   "name": "Unsightly Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73013",
+   "gameId": 73013,
+   "name": "Auriza Side Tomb",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73014",
+   "gameId": 73014,
+   "name": "Minor Erdtree Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73015",
+   "gameId": 73015,
+   "name": "Caelid Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73016",
+   "gameId": 73016,
+   "name": "War-Dead Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73017",
+   "gameId": 73017,
+   "name": "Giant-Conquering Hero's Grave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73018",
+   "gameId": 73018,
+   "name": "Giant's Mountaintop Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73019",
+   "gameId": 73019,
+   "name": "Consecrated Snowfield Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73020",
+   "gameId": 73020,
+   "name": "Hidden Path to the Haligtree",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Forbidden Lands",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73100",
+   "gameId": 73100,
+   "name": "Murkwater Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73101",
+   "gameId": 73101,
+   "name": "Earthbore Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73102",
+   "gameId": 73102,
+   "name": "Tombsward Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73103",
+   "gameId": 73103,
+   "name": "Groveside Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73104",
+   "gameId": 73104,
+   "name": "Stillwater Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73105",
+   "gameId": 73105,
+   "name": "Lakeside Crystal Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73106",
+   "gameId": 73106,
+   "name": "Academy Crystal Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73107",
+   "gameId": 73107,
+   "name": "Seethewater Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73109",
+   "gameId": 73109,
+   "name": "Volcano Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73110",
+   "gameId": 73110,
+   "name": "Dragonbarrow Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73111",
+   "gameId": 73111,
+   "name": "Sellia Hideaway",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73112",
+   "gameId": 73112,
+   "name": "Cave of the Forlorn",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73115",
+   "gameId": 73115,
+   "name": "Coastal Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73117",
+   "gameId": 73117,
+   "name": "Highroad Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73118",
+   "gameId": 73118,
+   "name": "Perfumer's Grotto",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73119",
+   "gameId": 73119,
+   "name": "Sage's Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73120",
+   "gameId": 73120,
+   "name": "Abandoned Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73121",
+   "gameId": 73121,
+   "name": "Gaol Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73122",
+   "gameId": 73122,
+   "name": "Spiritcaller's Cave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73200",
+   "gameId": 73200,
+   "name": "Morne Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73201",
+   "gameId": 73201,
+   "name": "Limgrave Tunnels",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73202",
+   "gameId": 73202,
+   "name": "Raya Lucaria Crystal Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73204",
+   "gameId": 73204,
+   "name": "Old Altus Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73205",
+   "gameId": 73205,
+   "name": "Altus Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73207",
+   "gameId": 73207,
+   "name": "Gael Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73208",
+   "gameId": 73208,
+   "name": "Sellia Crystal Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73211",
+   "gameId": 73211,
+   "name": "Yelough Anix Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73257",
+   "gameId": 73257,
+   "name": "Rear Gael Tunnel Entrance",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73410",
+   "gameId": 73410,
+   "name": "Limgrave Tower Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73412",
+   "gameId": 73412,
+   "name": "Divine Tower of Limgrave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73420",
+   "gameId": 73420,
+   "name": "Study Hall Entrance",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73421",
+   "gameId": 73421,
+   "name": "Liurnia Tower Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73422",
+   "gameId": 73422,
+   "name": "Divine Tower of Liurnia",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73430",
+   "gameId": 73430,
+   "name": "Divine Tower of West Altus",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73431",
+   "gameId": 73431,
+   "name": "Sealed Tunnel",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73432",
+   "gameId": 73432,
+   "name": "Divine Tower of West Altus: Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73440",
+   "gameId": 73440,
+   "name": "Divine Tower of Caelid: Basement",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73441",
+   "gameId": 73441,
+   "name": "Divine Tower of Caelid: Center",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73450",
+   "gameId": 73450,
+   "name": "Divine Tower of East Altus: Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Forbidden Lands",
+   "region": "Mountaintops of the Giants",
+   "sourceName": "Divine Tower of the East Altus: Gate",
+   "verifiedName": "game-text-corrected"
+  },
+  {
+   "id": "grace-73451",
+   "gameId": 73451,
+   "name": "Divine Tower of East Altus",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Forbidden Lands",
+   "region": "Mountaintops of the Giants",
+   "sourceName": "Divine Tower of the East Altus",
+   "verifiedName": "game-text-corrected"
+  },
+  {
+   "id": "grace-73460",
+   "gameId": 73460,
+   "name": "Isolated Divine Tower",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73500",
+   "gameId": 73500,
+   "name": "Cathedral of the Forsaken",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73501",
+   "gameId": 73501,
+   "name": "Underground Roadside",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73502",
+   "gameId": 73502,
+   "name": "Forsaken Depths",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73503",
+   "gameId": 73503,
+   "name": "Leyndell Catacombs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73504",
+   "gameId": 73504,
+   "name": "Frenzied Flame Proscription",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Subterranean Shunning-Grounds",
+   "region": "Leyndell",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73900",
+   "gameId": 73900,
+   "name": "Magma Wyrm",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ruin-Strewn Precipice",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73901",
+   "gameId": 73901,
+   "name": "Ruin-Strewn Precipice",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ruin-Strewn Precipice",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-73902",
+   "gameId": 73902,
+   "name": "Ruin-Strewn Precipice Overlook",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ruin-Strewn Precipice",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76100",
+   "gameId": 76100,
+   "name": "Church of Elleh",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76101",
+   "gameId": 76101,
+   "name": "The First Step",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76102",
+   "gameId": 76102,
+   "name": "Stormhill Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76103",
+   "gameId": 76103,
+   "name": "Artist's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76104",
+   "gameId": 76104,
+   "name": "Third Church of Marika",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76105",
+   "gameId": 76105,
+   "name": "Fort Haight West",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76106",
+   "gameId": 76106,
+   "name": "Agheel Lake South",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76108",
+   "gameId": 76108,
+   "name": "Agheel Lake North",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76110",
+   "gameId": 76110,
+   "name": "Church of Dragon Communion",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76111",
+   "gameId": 76111,
+   "name": "Gatefront",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76113",
+   "gameId": 76113,
+   "name": "Seaside Ruins",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76114",
+   "gameId": 76114,
+   "name": "Mistwood Outskirts",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76116",
+   "gameId": 76116,
+   "name": "Murkwater Coast",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76117",
+   "gameId": 76117,
+   "name": "Saintsbridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76118",
+   "gameId": 76118,
+   "name": "Warmaster's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stormhill",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76119",
+   "gameId": 76119,
+   "name": "Summonwater Village Outskirts",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76120",
+   "gameId": 76120,
+   "name": "Waypoint Ruins Cellar",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Limgrave",
+   "region": "Limgrave",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76150",
+   "gameId": 76150,
+   "name": "Church of Pilgrimage",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76151",
+   "gameId": 76151,
+   "name": "Castle Morne Rampart",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76152",
+   "gameId": 76152,
+   "name": "Tombsward",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76153",
+   "gameId": 76153,
+   "name": "South of the Lookout Tower",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76154",
+   "gameId": 76154,
+   "name": "Ailing Village Outskirts",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76155",
+   "gameId": 76155,
+   "name": "Beside the Crater-Pocked Glade",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76156",
+   "gameId": 76156,
+   "name": "Isolated Merchant's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76157",
+   "gameId": 76157,
+   "name": "Bridge of Sacrifice",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76158",
+   "gameId": 76158,
+   "name": "Castle Morne Lift",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76159",
+   "gameId": 76159,
+   "name": "Behind The Castle",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76160",
+   "gameId": 76160,
+   "name": "Beside the Rampart Gaol",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76161",
+   "gameId": 76161,
+   "name": "Morne Moangrave",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76162",
+   "gameId": 76162,
+   "name": "Fourth Church of Marika",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76200",
+   "gameId": 76200,
+   "name": "Lake-Facing Cliffs",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76201",
+   "gameId": 76201,
+   "name": "Liurnia Lake Shore",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76202",
+   "gameId": 76202,
+   "name": "Laskyar Ruins",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76203",
+   "gameId": 76203,
+   "name": "Scenic Isle",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76204",
+   "gameId": 76204,
+   "name": "Academy Gate Town",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76205",
+   "gameId": 76205,
+   "name": "South Raya Lucaria Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76206",
+   "gameId": 76206,
+   "name": "Main Academy Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76207",
+   "gameId": 76207,
+   "name": "East Raya Lucaria Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Bellum Highway",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76208",
+   "gameId": 76208,
+   "name": "Bellum Church",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Bellum Highway",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76209",
+   "gameId": 76209,
+   "name": "Grand Lift of Dectus",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Bellum Highway",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76210",
+   "gameId": 76210,
+   "name": "Foot of the Four Belfries",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76211",
+   "gameId": 76211,
+   "name": "Sorcerer's Isle",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76212",
+   "gameId": 76212,
+   "name": "Northern Liurnia Lake Shore",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76213",
+   "gameId": 76213,
+   "name": "Road to the Manor",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76214",
+   "gameId": 76214,
+   "name": "Main Caria Manor Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76215",
+   "gameId": 76215,
+   "name": "Slumbering Wolf's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76216",
+   "gameId": 76216,
+   "name": "Boilprawn Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76217",
+   "gameId": 76217,
+   "name": "Artist's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76218",
+   "gameId": 76218,
+   "name": "Revenger's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76219",
+   "gameId": 76219,
+   "name": "Folly on the Lake",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76220",
+   "gameId": 76220,
+   "name": "Village of the Albinaurics",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76221",
+   "gameId": 76221,
+   "name": "Liurnia Highway North",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76222",
+   "gameId": 76222,
+   "name": "Gate Town Bridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76223",
+   "gameId": 76223,
+   "name": "Eastern Liurnia Lake Shore",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76224",
+   "gameId": 76224,
+   "name": "Church of Vows",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76225",
+   "gameId": 76225,
+   "name": "Ruined Labyrinth",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76226",
+   "gameId": 76226,
+   "name": "Mausoleum Compound",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76227",
+   "gameId": 76227,
+   "name": "The Four Belfries",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76228",
+   "gameId": 76228,
+   "name": "Ranni's Rise",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76229",
+   "gameId": 76229,
+   "name": "Ravine-Veiled Village",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76230",
+   "gameId": 76230,
+   "name": "Manor Upper Level",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76231",
+   "gameId": 76231,
+   "name": "Manor Lower Level",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76232",
+   "gameId": 76232,
+   "name": "Royal Moongazing Grounds",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76233",
+   "gameId": 76233,
+   "name": "Gate Town North",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76234",
+   "gameId": 76234,
+   "name": "Eastern Tableland",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76235",
+   "gameId": 76235,
+   "name": "The Ravine",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76236",
+   "gameId": 76236,
+   "name": "Fallen Ruins of the Lake",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76237",
+   "gameId": 76237,
+   "name": "Converted Tower",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76238",
+   "gameId": 76238,
+   "name": "Behind Caria Manor",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76239",
+   "gameId": 76239,
+   "name": "Frenzied Flame Village Outskirts",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Bellum Highway",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76240",
+   "gameId": 76240,
+   "name": "Church of Inhibition",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Bellum Highway",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76241",
+   "gameId": 76241,
+   "name": "Temple Quarter",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76242",
+   "gameId": 76242,
+   "name": "East Gate Bridge Trestle",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76243",
+   "gameId": 76243,
+   "name": "Crystalline Woods",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76244",
+   "gameId": 76244,
+   "name": "Liurnia Highway South",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76245",
+   "gameId": 76245,
+   "name": "Jarburg",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76247",
+   "gameId": 76247,
+   "name": "Ranni's Chamber",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76250",
+   "gameId": 76250,
+   "name": "Moonlight Altar",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Moonlight Altar",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76251",
+   "gameId": 76251,
+   "name": "Cathedral of Manus Celes",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Moonlight Altar",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76252",
+   "gameId": 76252,
+   "name": "Altar South",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Moonlight Altar",
+   "region": "Liurnia of the Lakes",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76300",
+   "gameId": 76300,
+   "name": "Abandoned Coffin",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76301",
+   "gameId": 76301,
+   "name": "Altus Plateau",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76302",
+   "gameId": 76302,
+   "name": "Erdtree-Gazing Hill",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76303",
+   "gameId": 76303,
+   "name": "Altus Highway Junction",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76304",
+   "gameId": 76304,
+   "name": "Forest-Spanning Greatbridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76305",
+   "gameId": 76305,
+   "name": "Rampartside Path",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76306",
+   "gameId": 76306,
+   "name": "Bower of Bounty",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76307",
+   "gameId": 76307,
+   "name": "Road of Iniquity Side Path",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76308",
+   "gameId": 76308,
+   "name": "Windmill Village",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76309",
+   "gameId": 76309,
+   "name": "Outer Wall Phantom Tree",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76310",
+   "gameId": 76310,
+   "name": "Minor Erdtree Church",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76311",
+   "gameId": 76311,
+   "name": "Hermit Merchant's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76312",
+   "gameId": 76312,
+   "name": "Outer Wall Battleground",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76313",
+   "gameId": 76313,
+   "name": "Windmill Heights",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76314",
+   "gameId": 76314,
+   "name": "Capital Rampart",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Capital Outskirts",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76320",
+   "gameId": 76320,
+   "name": "Shaded Castle Ramparts",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76321",
+   "gameId": 76321,
+   "name": "Shaded Castle Inner Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76322",
+   "gameId": 76322,
+   "name": "Castellan's Hall",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Altus Plateau",
+   "region": "Altus Plateau",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76350",
+   "gameId": 76350,
+   "name": "Bridge of Iniquity",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76351",
+   "gameId": 76351,
+   "name": "First Mt. Gelmir Campsite",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76352",
+   "gameId": 76352,
+   "name": "Ninth Mt. Gelmir Campsite",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76353",
+   "gameId": 76353,
+   "name": "Road of Iniquity",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76354",
+   "gameId": 76354,
+   "name": "Seethewater River",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76355",
+   "gameId": 76355,
+   "name": "Seethewater Terminus",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76356",
+   "gameId": 76356,
+   "name": "Craftsman's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76357",
+   "gameId": 76357,
+   "name": "Primeval Sorcerer Azur",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mt. Gelmir",
+   "region": "Mt. Gelmir",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76400",
+   "gameId": 76400,
+   "name": "Smoldering Church",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76401",
+   "gameId": 76401,
+   "name": "Rotview Balcony",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76402",
+   "gameId": 76402,
+   "name": "Fort Gael North",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76403",
+   "gameId": 76403,
+   "name": "Caelem Ruins",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76404",
+   "gameId": 76404,
+   "name": "Cathedral of Dragon Communion",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76405",
+   "gameId": 76405,
+   "name": "Caelid Highway South",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76406",
+   "gameId": 76406,
+   "name": "Aeonia Swamp Shore",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Swamp of Aeonia",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76407",
+   "gameId": 76407,
+   "name": "Astray from Caelid Highway North",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Swamp of Aeonia",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76409",
+   "gameId": 76409,
+   "name": "Smoldering Wall",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76410",
+   "gameId": 76410,
+   "name": "Deep Siofra Well",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76411",
+   "gameId": 76411,
+   "name": "Southern Aeonia Swamp Bank",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76412",
+   "gameId": 76412,
+   "name": "Heart of Aeonia",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Swamp of Aeonia",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76413",
+   "gameId": 76413,
+   "name": "Inner Aeonia",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Swamp of Aeonia",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76414",
+   "gameId": 76414,
+   "name": "Sellia Backstreets",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76415",
+   "gameId": 76415,
+   "name": "Chair-Crypt of Sellia",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76416",
+   "gameId": 76416,
+   "name": "Sellia Under-Stair",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76417",
+   "gameId": 76417,
+   "name": "Impassable Greatbridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76418",
+   "gameId": 76418,
+   "name": "Church of the Plague",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76419",
+   "gameId": 76419,
+   "name": "Redmane Castle Plaza",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76420",
+   "gameId": 76420,
+   "name": "Chamber Outside the Plaza",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76422",
+   "gameId": 76422,
+   "name": "Starscourge Radahn",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Caelid",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76450",
+   "gameId": 76450,
+   "name": "Dragonbarrow West",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76451",
+   "gameId": 76451,
+   "name": "Isolated Merchant's Shack",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76452",
+   "gameId": 76452,
+   "name": "Dragonbarrow Fork",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76453",
+   "gameId": 76453,
+   "name": "Fort Faroth",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76454",
+   "gameId": 76454,
+   "name": "Bestial Sanctum",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76455",
+   "gameId": 76455,
+   "name": "Lenne's Rise",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76456",
+   "gameId": 76456,
+   "name": "Farum Greatbridge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76500",
+   "gameId": 76500,
+   "name": "Forbidden Lands",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Forbidden Lands",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76501",
+   "gameId": 76501,
+   "name": "Zamor Ruins",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76502",
+   "gameId": 76502,
+   "name": "Grand Lift of Rold",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Forbidden Lands",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76503",
+   "gameId": 76503,
+   "name": "Ancient Snow Valley Ruins",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76504",
+   "gameId": 76504,
+   "name": "Freezing Lake",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76505",
+   "gameId": 76505,
+   "name": "First Church of Marika",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76506",
+   "gameId": 76506,
+   "name": "Giant's Gravepost",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76507",
+   "gameId": 76507,
+   "name": "Church of Repose",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76508",
+   "gameId": 76508,
+   "name": "Foot of the Forge",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76509",
+   "gameId": 76509,
+   "name": "Fire Giant",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76510",
+   "gameId": 76510,
+   "name": "Forge of the Giants",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Flame Peak",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76520",
+   "gameId": 76520,
+   "name": "Whiteridge Road",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76521",
+   "gameId": 76521,
+   "name": "Snow Valley Ruins Overlook",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76522",
+   "gameId": 76522,
+   "name": "Castle Sol Main Gate",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76523",
+   "gameId": 76523,
+   "name": "Church of the Eclipse",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76524",
+   "gameId": 76524,
+   "name": "Castle Sol Rooftop",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76550",
+   "gameId": 76550,
+   "name": "Consecrated Snowfield",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76551",
+   "gameId": 76551,
+   "name": "Inner Consecrated Snowfield",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76652",
+   "gameId": 76652,
+   "name": "Ordina, Liturgical Town",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76653",
+   "gameId": 76653,
+   "name": "Apostate Derelict",
+   "category": "Site of Grace",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72000",
+   "gameId": 72000,
+   "name": "Theatre of the Divine Beast",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72001",
+   "gameId": 72001,
+   "name": "Belurat, Tower Settlement",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72002",
+   "gameId": 72002,
+   "name": "Small Private Altar",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72003",
+   "gameId": 72003,
+   "name": "Stagefront",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Belurat, Tower Settlement",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72010",
+   "gameId": 72010,
+   "name": "Gate of Divinity",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72012",
+   "gameId": 72012,
+   "name": "Enir-Ilim: Outer Wall",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72013",
+   "gameId": 72013,
+   "name": "First Rise",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72014",
+   "gameId": 72014,
+   "name": "Spiral Rise",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72015",
+   "gameId": 72015,
+   "name": "Cleansing Chamber Anteroom",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72016",
+   "gameId": 72016,
+   "name": "Divine Gate Front Staircase",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Enir-Ilim",
+   "region": "Enir-Ilim",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72101",
+   "gameId": 72101,
+   "name": "Main Gate Plaza",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72102",
+   "gameId": 72102,
+   "name": "Shadow Keep Main Gate",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72106",
+   "gameId": 72106,
+   "name": "Church District Entrance",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep, Church District",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72107",
+   "gameId": 72107,
+   "name": "Sunken Chapel",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep, Church District",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72108",
+   "gameId": 72108,
+   "name": "Tree-Worship Passage",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep, Church District",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72109",
+   "gameId": 72109,
+   "name": "Tree-Worship Sanctum",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Shadow Keep, Church District",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72110",
+   "gameId": 72110,
+   "name": "Messmer's Dark Chamber",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72111",
+   "gameId": 72111,
+   "name": "Storehouse, First Floor",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72112",
+   "gameId": 72112,
+   "name": "Storehouse, Fourth Floor",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72113",
+   "gameId": 72113,
+   "name": "Storehouse, Seventh Floor",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72114",
+   "gameId": 72114,
+   "name": "Dark Chamber Entrance",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72116",
+   "gameId": 72116,
+   "name": "Storehouse, Back Section",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72117",
+   "gameId": 72117,
+   "name": "Storehouse, Loft",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72120",
+   "gameId": 72120,
+   "name": "West Rampart",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Specimen Storehouse",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72200",
+   "gameId": 72200,
+   "name": "Garden of Deep Purple",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72201",
+   "gameId": 72201,
+   "name": "Stone Coffin Fissure",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72202",
+   "gameId": 72202,
+   "name": "Fissure Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72203",
+   "gameId": 72203,
+   "name": "Fissure Waypoint",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72204",
+   "gameId": 72204,
+   "name": "Fissure Depths",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Stone Coffin Fissure",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72500",
+   "gameId": 72500,
+   "name": "Finger Birthing Grounds",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72800",
+   "gameId": 72800,
+   "name": "Discussion Chamber",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Midra's Manse",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72801",
+   "gameId": 72801,
+   "name": "Manse Hall",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Midra's Manse",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72802",
+   "gameId": 72802,
+   "name": "Midra's Library",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Midra's Manse",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-72803",
+   "gameId": 72803,
+   "name": "Second Floor Chamber",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Midra's Manse",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74000",
+   "gameId": 74000,
+   "name": "Fog Rift Catacombs",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74001",
+   "gameId": 74001,
+   "name": "Scorpion River Catacombs",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Rauh Base",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74002",
+   "gameId": 74002,
+   "name": "Darklight Catacombs",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74100",
+   "gameId": 74100,
+   "name": "Belurat Gaol",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74101",
+   "gameId": 74101,
+   "name": "Bonny Gaol",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74102",
+   "gameId": 74102,
+   "name": "Lamenter's Gaol",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Charo's Hidden Grave",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74200",
+   "gameId": 74200,
+   "name": "Ruined Forge Lava Intake",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74202",
+   "gameId": 74202,
+   "name": "Ruined Forge of Starfall Past",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74203",
+   "gameId": 74203,
+   "name": "Taylew's Ruined Forge",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Rauh Base",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74300",
+   "gameId": 74300,
+   "name": "Rivermouth Cave",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74301",
+   "gameId": 74301,
+   "name": "Dragon's Pit",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-74351",
+   "gameId": 74351,
+   "name": "Dragon's Pit Terminus",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76800",
+   "gameId": 76800,
+   "name": "Gravesite Plain",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76801",
+   "gameId": 76801,
+   "name": "Scorched Ruins",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76802",
+   "gameId": 76802,
+   "name": "Three-Path Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76803",
+   "gameId": 76803,
+   "name": "Main Gate Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76804",
+   "gameId": 76804,
+   "name": "Cliffroad Terminus",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76805",
+   "gameId": 76805,
+   "name": "Greatbridge, North",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76810",
+   "gameId": 76810,
+   "name": "Pillar Path Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76811",
+   "gameId": 76811,
+   "name": "Pillar Path Waypoint",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76812",
+   "gameId": 76812,
+   "name": "Ellac River Cave",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76813",
+   "gameId": 76813,
+   "name": "Castle Front",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76821",
+   "gameId": 76821,
+   "name": "Castle Ensis Checkpoint",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Castle Ensis",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76822",
+   "gameId": 76822,
+   "name": "Castle-Lord's Chamber",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Castle Ensis",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76823",
+   "gameId": 76823,
+   "name": "Ensis Moongazing Grounds",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Castle Ensis",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76830",
+   "gameId": 76830,
+   "name": "Ellac River Downstream",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Gravesite Plain",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76831",
+   "gameId": 76831,
+   "name": "Cerulean Coast",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76832",
+   "gameId": 76832,
+   "name": "Cerulean Coast West",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76833",
+   "gameId": 76833,
+   "name": "The Fissure",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76834",
+   "gameId": 76834,
+   "name": "Finger Ruins of Rhia",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76835",
+   "gameId": 76835,
+   "name": "Cerulean Coast Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Cerulean Coast",
+   "region": "Cerulean Coast",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76840",
+   "gameId": 76840,
+   "name": "Grand Altar of Dragon Communion",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Foot of the Jagged Peak",
+   "region": "Jagged Peak",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76841",
+   "gameId": 76841,
+   "name": "Charo's Hidden Grave",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Charo's Hidden Grave",
+   "region": "Gravesite Plain",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76850",
+   "gameId": 76850,
+   "name": "Foot of the Jagged Peak",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Foot of the Jagged Peak",
+   "region": "Jagged Peak",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76851",
+   "gameId": 76851,
+   "name": "Jagged Peak Mountainside",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Jagged Peak",
+   "region": "Jagged Peak",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76852",
+   "gameId": 76852,
+   "name": "Jagged Peak Summit",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Jagged Peak",
+   "region": "Jagged Peak",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76853",
+   "gameId": 76853,
+   "name": "Rest of the Dread Dragon",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Jagged Peak",
+   "region": "Jagged Peak",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76860",
+   "gameId": 76860,
+   "name": "Abyssal Woods",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76861",
+   "gameId": 76861,
+   "name": "Divided Falls",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76862",
+   "gameId": 76862,
+   "name": "Forsaken Graveyard",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76863",
+   "gameId": 76863,
+   "name": "Woodland Trail",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76864",
+   "gameId": 76864,
+   "name": "Church Ruins",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Abyssal Woods",
+   "region": "Abyssal Woods",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76900",
+   "gameId": 76900,
+   "name": "Highroad Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76902",
+   "gameId": 76902,
+   "name": "Moorth Ruins",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76903",
+   "gameId": 76903,
+   "name": "Bonny Village",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76904",
+   "gameId": 76904,
+   "name": "Bridge Leading to the Village",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76905",
+   "gameId": 76905,
+   "name": "Church District Highroad",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76906",
+   "gameId": 76906,
+   "name": "Cathedral of Manus Metyr",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76907",
+   "gameId": 76907,
+   "name": "Scadu Altus, West",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76908",
+   "gameId": 76908,
+   "name": "Moorth Highway, South",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76909",
+   "gameId": 76909,
+   "name": "Fort of Reprimand",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76910",
+   "gameId": 76910,
+   "name": "Behind the Fort of Reprimand",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76911",
+   "gameId": 76911,
+   "name": "Scaduview Cross",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76912",
+   "gameId": 76912,
+   "name": "Ancient Ruins Base",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Rauh Base",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76913",
+   "gameId": 76913,
+   "name": "Temple Town Ruins",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Rauh Base",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76914",
+   "gameId": 76914,
+   "name": "Ravine North",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Rauh Base",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76916",
+   "gameId": 76916,
+   "name": "Castle Watering Hole",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76917",
+   "gameId": 76917,
+   "name": "Recluses' River Upstream",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76918",
+   "gameId": 76918,
+   "name": "Recluses' River Downstream",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scadu Altus",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76930",
+   "gameId": 76930,
+   "name": "Scaduview",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76931",
+   "gameId": 76931,
+   "name": "Shadow Keep, Back Gate",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76935",
+   "gameId": 76935,
+   "name": "Hinterland",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76936",
+   "gameId": 76936,
+   "name": "Fingerstone Hill",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76937",
+   "gameId": 76937,
+   "name": "Hinterland Bridge",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76940",
+   "gameId": 76940,
+   "name": "Viaduct Minor Tower",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76941",
+   "gameId": 76941,
+   "name": "Rauh Ancient Ruins, East",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76942",
+   "gameId": 76942,
+   "name": "Rauh Ancient Ruins, West",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76943",
+   "gameId": 76943,
+   "name": "Church of the Bud, Main Entrance",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76944",
+   "gameId": 76944,
+   "name": "Ancient Ruins, Grand Stairway",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76945",
+   "gameId": 76945,
+   "name": "Church of the Bud",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Ancient Ruins of Rauh",
+   "region": "Rauh Base",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "grace-76960",
+   "gameId": 76960,
+   "name": "Scadutree Base",
+   "category": "Site of Grace",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "area": "Scaduview",
+   "region": "Scadu Altus",
+   "verifiedName": "game-text-by-name"
+  }
+ ]
+}

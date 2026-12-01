@@ -1,0 +1,54 @@
+{
+ "generated": "2026-12-01T13:15:29Z",
+ "total": 217,
+ "base": 167,
+ "dlc": 50,
+ "checks": [
+  {
+   "check": "Every TGA boss-defeat flag is represented",
+   "ok": true,
+   "detail": "207 flags; missing []"
+  },
+  {
+   "check": "Every CyberGiant7 boss flag is represented",
+   "ok": true,
+   "detail": "167 flags; missing []"
+  },
+  {
+   "check": "30 achievement bosses (Fandom 'Achievement bosses')",
+   "ok": true,
+   "detail": "30 tagged"
+  },
+  {
+   "check": "Remembrance bosses: 15 base + 10 DLC",
+   "ok": true,
+   "detail": {
+    "base": 15,
+    "dlc": 10
+   }
+  },
+  {
+   "check": "7 shardbearer encounters",
+   "ok": true,
+   "detail": [
+    "Starscourge Radahn",
+    "Morgott, the Omen King",
+    "Godrick the Grafted",
+    "Rennala, Queen of the Full Moon",
+    "Malenia, Blade of Miquella",
+    "God-Devouring Serpent / Rykard, Lord of Blasphemy",
+    "Mohg, Lord of Blood"
+   ]
+  },
+  {
+   "check": "Gobluebro checklist names all covered (count per name)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "No duplicate IDs",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

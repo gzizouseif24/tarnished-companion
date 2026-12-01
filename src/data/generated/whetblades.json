@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "whetblades"
+ },
+ "records": [
+  {
+   "id": "whetblade-60130",
+   "gameId": 60130,
+   "name": "Whetstone Knife",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "whetblade-65610",
+   "gameId": 65610,
+   "name": "Iron Whetblade",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "whetblade-65640",
+   "gameId": 65640,
+   "name": "Red-Hot Whetblade",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "whetblade-65660",
+   "gameId": 65660,
+   "name": "Sanctified Whetblade",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "whetblade-65680",
+   "gameId": 65680,
+   "name": "Glintstone Whetblade",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "whetblade-65700",
+   "gameId": 65700,
+   "name": "Black Whetblade",
+   "category": "Whetblade",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  }
+ ]
+}

@@ -1,0 +1,1430 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "key_items"
+ },
+ "records": [
+  {
+   "id": "key-191",
+   "gameId": 191,
+   "name": "Godrick's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Godrick%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-194",
+   "gameId": 194,
+   "name": "Rykard's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Rykard%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-192",
+   "gameId": 192,
+   "name": "Radahn's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Radahn%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-193",
+   "gameId": 193,
+   "name": "Morgott's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Morgott%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-195",
+   "gameId": 195,
+   "name": "Mohg's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Mohg%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-196",
+   "gameId": 196,
+   "name": "Malenia's Great Rune",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Malenia%27s_Great_Rune",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-10080",
+   "gameId": 10080,
+   "name": "Great Rune of the Unborn",
+   "category": "Key Item",
+   "subcategory": "Great Runes",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Great_Rune_of_the_Unborn",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-9500",
+   "gameId": 9500,
+   "name": "Cracked Pot",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Cracked_Pot",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-9501",
+   "gameId": 9501,
+   "name": "Ritual Pot",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Ritual_Pot",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2009500",
+   "gameId": 2009500,
+   "name": "Hefty Cracked Pot",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Hefty_Cracked_Pot",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-9510",
+   "gameId": 9510,
+   "name": "Perfume Bottle",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Perfume_Bottle",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-10030",
+   "gameId": 10030,
+   "name": "Memory Stone",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Memory_Stone",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-10040",
+   "gameId": 10040,
+   "name": "Talisman Pouch",
+   "category": "Key Item",
+   "subcategory": "Containers and Upgrades",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Talisman_Pouch",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8182",
+   "gameId": 8182,
+   "name": "Mending Rune of Perfect Order",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_Perfect_Order",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8183",
+   "gameId": 8183,
+   "name": "Mending Rune of the Death-Prince",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Death-Prince",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8184",
+   "gameId": 8184,
+   "name": "Mending Rune of the Fell Curse",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Mending_Rune_of_the_Fell_Curse",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8000",
+   "gameId": 8000,
+   "name": "Stonesword Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Stonesword_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8186",
+   "gameId": 8186,
+   "name": "Imbued Sword Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Imbued_Sword_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8010",
+   "gameId": 8010,
+   "name": "Rusty Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Rusty_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8134",
+   "gameId": 8134,
+   "name": "Drawing-Room Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Drawing-Room_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8197",
+   "gameId": 8197,
+   "name": "Sewer-Gaol Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Sewer-Gaol_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8199",
+   "gameId": 8199,
+   "name": "Discarded Palace Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Discarded_Palace_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8109",
+   "gameId": 8109,
+   "name": "Academy Glintstone Key",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Glintstone_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8169",
+   "gameId": 8169,
+   "name": "Sellian Sealbreaker",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Sellian_Sealbreaker",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8111",
+   "gameId": 8111,
+   "name": "Carian Inverted Statue",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Carian_Inverted_Statue",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8105",
+   "gameId": 8105,
+   "name": "Dectus Medallion (Left)",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dectus_Medallion_%28Left%29",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8106",
+   "gameId": 8106,
+   "name": "Dectus Medallion (Right)",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dectus_Medallion_%28Right%29",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8107",
+   "gameId": 8107,
+   "name": "Rold Medallion",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Rold_Medallion",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8175",
+   "gameId": 8175,
+   "name": "Haligtree Secret Medallion (Left)",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_%28Left%29",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8176",
+   "gameId": 8176,
+   "name": "Haligtree Secret Medallion (Right)",
+   "category": "Key Item",
+   "subcategory": "Mending Runes, Devoid Great Runes & Keys",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Haligtree_Secret_Medallion_%28Right%29",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008004",
+   "gameId": 2008004,
+   "name": "Well Depths Key",
+   "category": "Key Item",
+   "subcategory": "Keys",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Well_Depths_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008013",
+   "gameId": 2008013,
+   "name": "Storeroom Key",
+   "category": "Key Item",
+   "subcategory": "Keys",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Storeroom_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008036",
+   "gameId": 2008036,
+   "name": "Prayer Room Key",
+   "category": "Key Item",
+   "subcategory": "Keys",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Prayer_Room_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008005",
+   "gameId": 2008005,
+   "name": "Gaol Upper Level Key",
+   "category": "Key Item",
+   "subcategory": "Keys",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Upper_Level_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008006",
+   "gameId": 2008006,
+   "name": "Gaol Lower Level Key",
+   "category": "Key Item",
+   "subcategory": "Keys",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Lower_Level_Key",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8171",
+   "gameId": 8171,
+   "name": "Chrysalids' Memento",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Chrysalids%27_Memento",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8194",
+   "gameId": 8194,
+   "name": "The Stormhawk King",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/The_Stormhawk_King",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8131",
+   "gameId": 8131,
+   "name": "Irina's Letter",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Irina%27s_Letter",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-1240",
+   "gameId": 1240,
+   "name": "Shabriri Grape",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Shabriri_Grape",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8126",
+   "gameId": 8126,
+   "name": "Fingerprint Grape",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Fingerprint_Grape",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8130",
+   "gameId": 8130,
+   "name": "Rya's Necklace",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Rya%27s_Necklace",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8129",
+   "gameId": 8129,
+   "name": "Serpent's Amnion",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Serpent%27s_Amnion",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8128",
+   "gameId": 8128,
+   "name": "Tonic of Forgetfulness",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Tonic_of_Forgetfulness",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8168",
+   "gameId": 8168,
+   "name": "Dancer's Castanets",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dancer%27s_Castanets",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8196",
+   "gameId": 8196,
+   "name": "Unalloyed Gold Needle",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Unalloyed_Gold_Needle",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8977",
+   "gameId": 8977,
+   "name": "Valkyrie's Prosthesis",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Valkyrie%27s_Prosthesis",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8222",
+   "gameId": 8222,
+   "name": "Alexander's Innards",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Alexander%27s_Innards",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8154",
+   "gameId": 8154,
+   "name": "Lord of Blood's Favor",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-lord-of-bloods-favor-soaked",
+   "gameId": null,
+   "name": "Lord of Blood's Favor (Soaked)",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_of_Blood%27s_Favor_%28Soaked%29"
+  },
+  {
+   "id": "key-8980",
+   "gameId": 8980,
+   "name": "Weathered Dagger",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Weathered_Dagger",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8172",
+   "gameId": 8172,
+   "name": "Black Knifeprint",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Knifeprint",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8191",
+   "gameId": 8191,
+   "name": "Cursemark of Death",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Cursemark_of_Death",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8193",
+   "gameId": 8193,
+   "name": "Seedbed Curse",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Seedbed_Curse",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8144",
+   "gameId": 8144,
+   "name": "Sellen's Primal Glintstone",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Sellen%27s_Primal_Glintstone",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8164",
+   "gameId": 8164,
+   "name": "Seluvis's Potion",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Seluvis%27s_Potion",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8143",
+   "gameId": 8143,
+   "name": "Seluvis's Introduction",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Seluvis%27s_Introduction",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8142",
+   "gameId": 8142,
+   "name": "Amber Starlight",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Amber_Starlight",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8166",
+   "gameId": 8166,
+   "name": "Amber Draught",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Amber_Draught",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8159",
+   "gameId": 8159,
+   "name": "Fingerslayer Blade",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Fingerslayer_Blade",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8146",
+   "gameId": 8146,
+   "name": "Miniature Ranni",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Miniature_Ranni",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8121",
+   "gameId": 8121,
+   "name": "Dark Moon Ring",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dark_Moon_Ring",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2090",
+   "gameId": 2090,
+   "name": "Deathroot",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Deathroot",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8979",
+   "gameId": 8979,
+   "name": "Beast Eye",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Beast_Eye",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-10060",
+   "gameId": 10060,
+   "name": "Dragon Heart",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon_Heart",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008011",
+   "gameId": 2008011,
+   "name": "Heart of Bayle",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Heart_of_Bayle",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-10070",
+   "gameId": 10070,
+   "name": "Lost Ashes of War",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Lost_Ashes_of_War",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2130",
+   "gameId": 2130,
+   "name": "Celestial Dew",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Celestial_Dew",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8185",
+   "gameId": 8185,
+   "name": "Larval Tear",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Larval_Tear",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008019",
+   "gameId": 2008019,
+   "name": "Black Syrup",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Syrup",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008014",
+   "gameId": 2008014,
+   "name": "Secret Rite Scroll",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Secret_Rite_Scroll",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008015",
+   "gameId": 2008015,
+   "name": "Letter for Freyja",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Letter_for_Freyja",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008008",
+   "gameId": 2008008,
+   "name": "Hole-Laden Necklace",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Hole-Laden_Necklace",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008003",
+   "gameId": 2008003,
+   "name": "Igon's Furled Finger",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Igon%27s_Furled_Finger",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008021",
+   "gameId": 2008021,
+   "name": "Messmer's Kindling",
+   "category": "Key Item",
+   "subcategory": "Quest Items & Tradeables",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Messmer%27s_Kindling",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8600",
+   "gameId": 8600,
+   "name": "Map Limgrave, West",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Limgrave%2C_West",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8602",
+   "gameId": 8602,
+   "name": "Map Limgrave, East",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Limgrave%2C_East",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8601",
+   "gameId": 8601,
+   "name": "Map Weeping Peninsula",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Weeping_Peninsula",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8605",
+   "gameId": 8605,
+   "name": "Map Liurnia, West",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_West",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8603",
+   "gameId": 8603,
+   "name": "Map Liurnia, East",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_East",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8604",
+   "gameId": 8604,
+   "name": "Map Liurnia, North",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Liurnia%2C_North",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8606",
+   "gameId": 8606,
+   "name": "Map Altus Plateau",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Altus_Plateau",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8607",
+   "gameId": 8607,
+   "name": "Map Leyndell, Royal Capital",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Leyndell%2C_Royal_Capital",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8608",
+   "gameId": 8608,
+   "name": "Map Mt. Gelmir",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mt._Gelmir",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8609",
+   "gameId": 8609,
+   "name": "Map Caelid",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Caelid",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8610",
+   "gameId": 8610,
+   "name": "Map Dragonbarrow",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Dragonbarrow",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8611",
+   "gameId": 8611,
+   "name": "Map Mountaintops of the Giants, West",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mountaintops_of_the_Giants%2C_West",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8612",
+   "gameId": 8612,
+   "name": "Map Mountaintops of the Giants, East",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mountaintops_of_the_Giants%2C_East",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8618",
+   "gameId": 8618,
+   "name": "Map Consecrated Snowfield",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Consecrated_Snowfield",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8613",
+   "gameId": 8613,
+   "name": "Map Ainsel River",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Ainsel_River",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8614",
+   "gameId": 8614,
+   "name": "Map Lake of Rot",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Lake_of_Rot",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8615",
+   "gameId": 8615,
+   "name": "Map Siofra River",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Siofra_River",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8616",
+   "gameId": 8616,
+   "name": "Map Mohgwyn Palace",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Mohgwyn_Palace",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8617",
+   "gameId": 8617,
+   "name": "Map Deeproot Depths",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Deeproot_Depths",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008600",
+   "gameId": 2008600,
+   "name": "Map Gravesite Plain",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Gravesite_Plain",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008601",
+   "gameId": 2008601,
+   "name": "Map Scadu Altus",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Scadu_Altus",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008602",
+   "gameId": 2008602,
+   "name": "Map Southern Shore",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Southern_Shore",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008603",
+   "gameId": 2008603,
+   "name": "Map Rauh Ruins",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Rauh_Ruins",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-2008604",
+   "gameId": 2008604,
+   "name": "Map Abyss",
+   "category": "Key Item",
+   "subcategory": "Maps",
+   "dlc": true,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Map_Abyss",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8866",
+   "gameId": 8866,
+   "name": "Academy Scroll",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Scroll",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8850",
+   "gameId": 8850,
+   "name": "Conspectus Scroll",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Conspectus_Scroll",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8851",
+   "gameId": 8851,
+   "name": "Royal House Scroll",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Royal_House_Scroll",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8858",
+   "gameId": 8858,
+   "name": "Two Fingers' Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Two_Fingers%27_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8859",
+   "gameId": 8859,
+   "name": "Assassin's Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Assassin%27s_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8862",
+   "gameId": 8862,
+   "name": "Golden Order Principia",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Golden_Order_Principia",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8864",
+   "gameId": 8864,
+   "name": "Dragon Cult Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon_Cult_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8865",
+   "gameId": 8865,
+   "name": "Ancient Dragon Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Ancient_Dragon_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8855",
+   "gameId": 8855,
+   "name": "Fire Monks' Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Fire_Monks%27_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8856",
+   "gameId": 8856,
+   "name": "Giant's Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Giant%27s_Prayerbook",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "key-8857",
+   "gameId": 8857,
+   "name": "Godskin Prayerbook",
+   "category": "Key Item",
+   "subcategory": "Spellbooks",
+   "dlc": false,
+   "sources": [
+    "fandom-key-items"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Godskin_Prayerbook",
+   "verifiedName": "game-text"
+  }
+ ]
+}

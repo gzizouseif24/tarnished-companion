@@ -1,0 +1,454 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "crystal_tears"
+ },
+ "records": [
+  {
+   "id": "crystal-tear-1073752824",
+   "gameId": 1073752824,
+   "name": "Crimsonspill Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752825",
+   "gameId": 1073752825,
+   "name": "Greenspill Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752826",
+   "gameId": 1073752826,
+   "name": "Crimson Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752827",
+   "gameId": 1073752827,
+   "name": "Crimson Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752828",
+   "gameId": 1073752828,
+   "name": "Cerulean Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752829",
+   "gameId": 1073752829,
+   "name": "Cerulean Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752830",
+   "gameId": 1073752830,
+   "name": "Speckled Hardtear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752831",
+   "gameId": 1073752831,
+   "name": "Crimson Bubbletear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752832",
+   "gameId": 1073752832,
+   "name": "Opaline Bubbletear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752833",
+   "gameId": 1073752833,
+   "name": "Crimsonburst Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752834",
+   "gameId": 1073752834,
+   "name": "Greenburst Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752835",
+   "gameId": 1073752835,
+   "name": "Opaline Hardtear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752836",
+   "gameId": 1073752836,
+   "name": "Winged Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752837",
+   "gameId": 1073752837,
+   "name": "Thorny Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752838",
+   "gameId": 1073752838,
+   "name": "Spiked Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752839",
+   "gameId": 1073752839,
+   "name": "Windy Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752840",
+   "gameId": 1073752840,
+   "name": "Ruptured Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752841",
+   "gameId": 1073752841,
+   "name": "Ruptured Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752842",
+   "gameId": 1073752842,
+   "name": "Leaden Hardtear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752843",
+   "gameId": 1073752843,
+   "name": "Twiggy Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752844",
+   "gameId": 1073752844,
+   "name": "Crimsonwhorl Bubbletear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752845",
+   "gameId": 1073752845,
+   "name": "Strength-knot Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752846",
+   "gameId": 1073752846,
+   "name": "Dexterity-knot Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752847",
+   "gameId": 1073752847,
+   "name": "Intelligence-knot Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752848",
+   "gameId": 1073752848,
+   "name": "Faith-knot Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752849",
+   "gameId": 1073752849,
+   "name": "Cerulean Hidden Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752850",
+   "gameId": 1073752850,
+   "name": "Stonebarb Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752851",
+   "gameId": 1073752851,
+   "name": "Purifying Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752852",
+   "gameId": 1073752852,
+   "name": "Flame-Shrouding Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752853",
+   "gameId": 1073752853,
+   "name": "Magic-Shrouding Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752854",
+   "gameId": 1073752854,
+   "name": "Lightning-Shrouding Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1073752855",
+   "gameId": 1073752855,
+   "name": "Holy-Shrouding Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752824",
+   "gameId": 1075752824,
+   "name": "Viridian Hidden Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752834",
+   "gameId": 1075752834,
+   "name": "Crimsonburst Dried Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752844",
+   "gameId": 1075752844,
+   "name": "Crimson-Sapping Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752854",
+   "gameId": 1075752854,
+   "name": "Cerulean-Sapping Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752864",
+   "gameId": 1075752864,
+   "name": "Oil-Soaked Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752874",
+   "gameId": 1075752874,
+   "name": "Bloodsucking Cracked Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752884",
+   "gameId": 1075752884,
+   "name": "Glovewort Crystal Tear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "crystal-tear-1075752894",
+   "gameId": 1075752894,
+   "name": "Deflecting Hardtear",
+   "category": "Crystal Tear",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  }
+ ]
+}

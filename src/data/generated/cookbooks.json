@@ -1,0 +1,1262 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "cookbooks"
+ },
+ "records": [
+  {
+   "id": "cookbook-67000",
+   "gameId": 67000,
+   "name": "Nomadic Warrior's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67110",
+   "gameId": 67110,
+   "name": "Nomadic Warrior's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67010",
+   "gameId": 67010,
+   "name": "Nomadic Warrior's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67800",
+   "gameId": 67800,
+   "name": "Nomadic Warrior's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67830",
+   "gameId": 67830,
+   "name": "Nomadic Warrior's Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67020",
+   "gameId": 67020,
+   "name": "Nomadic Warrior's Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67050",
+   "gameId": 67050,
+   "name": "Nomadic Warrior's Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67880",
+   "gameId": 67880,
+   "name": "Nomadic Warrior's Cookbook [8]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67430",
+   "gameId": 67430,
+   "name": "Nomadic Warrior's Cookbook [9]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67030",
+   "gameId": 67030,
+   "name": "Nomadic Warrior's Cookbook [10]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67220",
+   "gameId": 67220,
+   "name": "Nomadic Warrior's Cookbook [11]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67060",
+   "gameId": 67060,
+   "name": "Nomadic Warrior's Cookbook [12]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67080",
+   "gameId": 67080,
+   "name": "Nomadic Warrior's Cookbook [13]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67870",
+   "gameId": 67870,
+   "name": "Nomadic Warrior's Cookbook [14]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67900",
+   "gameId": 67900,
+   "name": "Nomadic Warrior's Cookbook [15]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67290",
+   "gameId": 67290,
+   "name": "Nomadic Warrior's Cookbook [16]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67100",
+   "gameId": 67100,
+   "name": "Nomadic Warrior's Cookbook [17]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67270",
+   "gameId": 67270,
+   "name": "Nomadic Warrior's Cookbook [18]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67070",
+   "gameId": 67070,
+   "name": "Nomadic Warrior's Cookbook [19]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67230",
+   "gameId": 67230,
+   "name": "Nomadic Warrior's Cookbook [20]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67120",
+   "gameId": 67120,
+   "name": "Nomadic Warrior's Cookbook [21]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67890",
+   "gameId": 67890,
+   "name": "Nomadic Warrior's Cookbook [22]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67090",
+   "gameId": 67090,
+   "name": "Nomadic Warrior's Cookbook [23]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67910",
+   "gameId": 67910,
+   "name": "Nomadic Warrior's Cookbook [24]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67200",
+   "gameId": 67200,
+   "name": "Armorer's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67210",
+   "gameId": 67210,
+   "name": "Armorer's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67280",
+   "gameId": 67280,
+   "name": "Armorer's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67260",
+   "gameId": 67260,
+   "name": "Armorer's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67310",
+   "gameId": 67310,
+   "name": "Armorer's Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67300",
+   "gameId": 67300,
+   "name": "Armorer's Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67250",
+   "gameId": 67250,
+   "name": "Armorer's Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67410",
+   "gameId": 67410,
+   "name": "Glintstone Craftsman's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67450",
+   "gameId": 67450,
+   "name": "Glintstone Craftsman's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67480",
+   "gameId": 67480,
+   "name": "Glintstone Craftsman's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67400",
+   "gameId": 67400,
+   "name": "Glintstone Craftsman's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67420",
+   "gameId": 67420,
+   "name": "Glintstone Craftsman's Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67460",
+   "gameId": 67460,
+   "name": "Glintstone Craftsman's Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67470",
+   "gameId": 67470,
+   "name": "Glintstone Craftsman's Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67440",
+   "gameId": 67440,
+   "name": "Glintstone Craftsman's Cookbook [8]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67610",
+   "gameId": 67610,
+   "name": "Missionary's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67600",
+   "gameId": 67600,
+   "name": "Missionary's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67650",
+   "gameId": 67650,
+   "name": "Missionary's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67640",
+   "gameId": 67640,
+   "name": "Missionary's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67630",
+   "gameId": 67630,
+   "name": "Missionary's Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67130",
+   "gameId": 67130,
+   "name": "Missionary's Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68230",
+   "gameId": 68230,
+   "name": "Missionary's Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68000",
+   "gameId": 68000,
+   "name": "Ancient Dragon Apostle's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68010",
+   "gameId": 68010,
+   "name": "Ancient Dragon Apostle's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68030",
+   "gameId": 68030,
+   "name": "Ancient Dragon Apostle's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68020",
+   "gameId": 68020,
+   "name": "Ancient Dragon Apostle's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67840",
+   "gameId": 67840,
+   "name": "Perfumer's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67850",
+   "gameId": 67850,
+   "name": "Perfumer's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67860",
+   "gameId": 67860,
+   "name": "Perfumer's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-67920",
+   "gameId": 67920,
+   "name": "Perfumer's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68200",
+   "gameId": 68200,
+   "name": "Fevor's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68220",
+   "gameId": 68220,
+   "name": "Fevor's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68210",
+   "gameId": 68210,
+   "name": "Fevor's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68400",
+   "gameId": 68400,
+   "name": "Frenzied's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68410",
+   "gameId": 68410,
+   "name": "Frenzied's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68520",
+   "gameId": 68520,
+   "name": "Forager Brood Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68530",
+   "gameId": 68530,
+   "name": "Forager Brood Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68540",
+   "gameId": 68540,
+   "name": "Forager Brood Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68550",
+   "gameId": 68550,
+   "name": "Forager Brood Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68560",
+   "gameId": 68560,
+   "name": "Forager Brood Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68510",
+   "gameId": 68510,
+   "name": "Forager Brood Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68830",
+   "gameId": 68830,
+   "name": "Forager Brood Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68810",
+   "gameId": 68810,
+   "name": "Igon's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68570",
+   "gameId": 68570,
+   "name": "Igon's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68920",
+   "gameId": 68920,
+   "name": "Finger-Weaver's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68580",
+   "gameId": 68580,
+   "name": "Finger-Weaver's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68590",
+   "gameId": 68590,
+   "name": "Greater Potentate's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68730",
+   "gameId": 68730,
+   "name": "Greater Potentate's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68690",
+   "gameId": 68690,
+   "name": "Greater Potentate's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68600",
+   "gameId": 68600,
+   "name": "Greater Potentate's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68610",
+   "gameId": 68610,
+   "name": "Greater Potentate's Cookbook [5]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68720",
+   "gameId": 68720,
+   "name": "Greater Potentate's Cookbook [6]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68630",
+   "gameId": 68630,
+   "name": "Greater Potentate's Cookbook [7]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68680",
+   "gameId": 68680,
+   "name": "Greater Potentate's Cookbook [8]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68640",
+   "gameId": 68640,
+   "name": "Greater Potentate's Cookbook [9]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68650",
+   "gameId": 68650,
+   "name": "Greater Potentate's Cookbook [10]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68660",
+   "gameId": 68660,
+   "name": "Greater Potentate's Cookbook [11]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68620",
+   "gameId": 68620,
+   "name": "Greater Potentate's Cookbook [12]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68700",
+   "gameId": 68700,
+   "name": "Greater Potentate's Cookbook [13]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68710",
+   "gameId": 68710,
+   "name": "Greater Potentate's Cookbook [14]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68740",
+   "gameId": 68740,
+   "name": "Ancient Dragon Knight's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68780",
+   "gameId": 68780,
+   "name": "Ancient Dragon Knight's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68750",
+   "gameId": 68750,
+   "name": "Mad Craftsman's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68670",
+   "gameId": 68670,
+   "name": "Mad Craftsman's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68880",
+   "gameId": 68880,
+   "name": "Mad Craftsman's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68760",
+   "gameId": 68760,
+   "name": "St. Trina Disciple's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68950",
+   "gameId": 68950,
+   "name": "St. Trina Disciple's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68840",
+   "gameId": 68840,
+   "name": "St. Trina Disciple's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68770",
+   "gameId": 68770,
+   "name": "Fire Knight's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68900",
+   "gameId": 68900,
+   "name": "Fire Knight's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68790",
+   "gameId": 68790,
+   "name": "Loyal Knight's Cookbook",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68800",
+   "gameId": 68800,
+   "name": "Battlefield Priest's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68820",
+   "gameId": 68820,
+   "name": "Battlefield Priest's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68890",
+   "gameId": 68890,
+   "name": "Battlefield Priest's Cookbook [3]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68930",
+   "gameId": 68930,
+   "name": "Battlefield Priest's Cookbook [4]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68940",
+   "gameId": 68940,
+   "name": "Grave Keeper's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68850",
+   "gameId": 68850,
+   "name": "Grave Keeper's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68910",
+   "gameId": 68910,
+   "name": "Antiquity Scholar's Cookbook [1]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68860",
+   "gameId": 68860,
+   "name": "Antiquity Scholar's Cookbook [2]",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "cookbook-68870",
+   "gameId": 68870,
+   "name": "Tibia's Cookbook",
+   "category": "Cookbook",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text"
+  }
+ ]
+}

@@ -1,0 +1,6794 @@
+{
+ "meta": {
+  "dataset": "bosses",
+  "version": 1,
+  "generated": "2026-12-01T13:15:29Z",
+  "identity": "One record per boss encounter. Primary key is the game's boss-defeat event flag where one exists.",
+  "sources": {
+   "tga": "https://github.com/The-Grand-Archives/Elden-Ring-CT-TGA.git@393c439e72",
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "paramdex": "https://github.com/soulsmods/Paramdex.git@ff7245e524",
+   "fandom": "https://eldenring.fandom.com/wiki/Bosses (CC BY-SA 3.0)"
+  },
+  "license": "Encounter names/locations are factual game data; wiki-derived fields (drops, runes, HP, links) are CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors."
+ },
+ "records": [
+  {
+   "id": "boss-1037510800",
+   "flag": 1037510800,
+   "name": "Ancient Dragon Lansseax",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Abandoned Coffin",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Dragon",
+    "Ancient Dragon Lansseax"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Dragon_Lansseax#Altus_Plateau"
+   ],
+   "wikiRevision": 82740,
+   "runes": 60000,
+   "hp": 9087,
+   "drops": [
+    "Lansseax's Glaive"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30080800",
+   "flag": 30080800,
+   "name": "Ancient Hero of Zamor",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Sainted Hero's Grave",
+   "site": "Hero's Grave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Hero of Zamor",
+    "Ancient Hero of Zamor (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor#Altus_Plateau"
+   ],
+   "wikiRevision": 65757,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31190800",
+   "flag": 31190800,
+   "name": "Black Knife Assassin (Sage's Cave)",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Sage's Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knife Assassin",
+    "Black Knife Assassin (Sage's Cave)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knife_Assassin#Sage's_Cave",
+    "https://eldenring.fandom.com/wiki/Sage%27s_Cave"
+   ],
+   "wikiRevision": 85077,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1040520800",
+   "flag": 1040520800,
+   "name": "Black Knife Assassin (Sainted Hero's Grave)",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Sainted Hero's Grave Entrance",
+   "site": "Hero's Grave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knife Assassin",
+    "Black Knife Assassin (Sainted Hero's Grave)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knife_Assassin#Sainted_Hero's_Grave",
+    "https://eldenring.fandom.com/wiki/Sainted_Hero%27s_Grave"
+   ],
+   "wikiRevision": 85077,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32050800",
+   "flag": 32050800,
+   "name": "Crystalian (Spear) & Crystalian (Ringblade)",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Altus Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crystalian (Ringblade)",
+    "Crystalian (Spear)",
+    "Crystalian Duo",
+    "Crystalian Spear & Crystalian Ringblade"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crystalian#Spear",
+    "https://eldenring.fandom.com/wiki/Crystalian#Ringblade"
+   ],
+   "wikiRevision": 85064,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1038510800",
+   "flag": 1038510800,
+   "name": "Demi-Human Queen Gilika",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Erdtree-Gazing Hill- Lux Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Queen",
+    "Demi-Human Queen Gilika"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Gilika"
+   ],
+   "wikiRevision": 55105,
+   "runes": 8500,
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1039540800",
+   "flag": 1039540800,
+   "name": "Elemer of the Briar",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Shaded Castle",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Elemer of the Briar"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar"
+   ],
+   "wikiRevision": 86581,
+   "runes": 24000,
+   "hp": 4897,
+   "drops": [
+    "Marais Executioner's Sword",
+    "Briar Greatshield"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-30070800",
+   "flag": 30070800,
+   "name": "Erdtree Burial Watchdog",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Wyndham Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Burial Watchdog",
+    "Erdtree Burial Watchdog (Duo)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Burial_Watchdog#Altus_Plateau"
+   ],
+   "wikiRevision": 82747,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1041500800",
+   "flag": 1041500800,
+   "name": "Fallingstar Beast",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "South of Tree Sentinel Duo",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fallingstar Beast",
+    "Fallingstar Beast (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fallingstar_Beast#Altus_Plateau"
+   ],
+   "wikiRevision": 81774,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1039500800",
+   "flag": 1039500800,
+   "name": "Godefroy the Grafted",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Golden Lineage Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godefroy the Grafted",
+    "Godrick the Reskinned"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godefroy_the_Grafted"
+   ],
+   "wikiRevision": 79371,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1042550800",
+   "flag": 1042550800,
+   "name": "Godskin Apostle",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Windmill Heights",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godskin Apostle",
+    "Godskin Apostle (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godskin_Apostle#Altus_Plateau"
+   ],
+   "wikiRevision": 83150,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31190850",
+   "flag": 31190850,
+   "name": "Necromancer Garris",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Sage's Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Necromancer Garris"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Necromancer_Garris"
+   ],
+   "wikiRevision": 82736,
+   "runes": 9000,
+   "hp": 3202,
+   "drops": [
+    "Family Heads"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1039510800",
+   "flag": 1039510800,
+   "name": "Night's Cavalry",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Hermit Merchant's Shack",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Night's Cavalry",
+    "Night's Cavalry (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Altus_Plateau"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31180800",
+   "flag": 31180800,
+   "name": "Omenkiller & Miranda the Blighted Bloom",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Perfumer's Grotto",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Omenkiller",
+    "Omenkiller & Miranda the Blighted Bloom"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Omenkiller#Altus_Plateau",
+    "https://eldenring.fandom.com/wiki/Miranda_the_Blighted_Bloom"
+   ],
+   "wikiRevision": 82726,
+   "runes": 1153,
+   "hp": 1052,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30120800",
+   "flag": 30120800,
+   "name": "Perfumer Tricia & Misbegotten Warrior",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Unsightly Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Misbegotten Warrior",
+    "Perfumer Tricia",
+    "Perfumer Tricia & Misbegotten Warrior",
+    "Perfumer Tricia and Misbegotten Warrior"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Perfumer_Tricia",
+    "https://eldenring.fandom.com/wiki/Misbegotten_Warrior"
+   ],
+   "wikiRevision": 82756,
+   "runes": 9400,
+   "hp": 988,
+   "drops": [
+    "Perfumer Tricia"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1040530800",
+   "flag": 1040530800,
+   "name": "Sanguine Noble",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Writheblood Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Sanguine Noble"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Sanguine_Noble"
+   ],
+   "wikiRevision": 85085,
+   "runes": 8800,
+   "hp": 3128,
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32040800",
+   "flag": 32040800,
+   "name": "Stonedigger Troll",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Old Altus Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Stonedigger Troll",
+    "Stonedigger Troll (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Stonedigger_Troll#Altus_Plateau"
+   ],
+   "wikiRevision": 78572,
+   "runes": 9600,
+   "hp": 3050,
+   "drops": [
+    "Great Club"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1038520800",
+   "flag": 1038520800,
+   "name": "Tibia Mariner",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Wyndham Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tibia Mariner",
+    "Tibia Mariner (Altus Plateau)"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tibia_Mariner#Altus_Plateau"
+   ],
+   "wikiRevision": 80361,
+   "runes": 14000,
+   "hp": 7911,
+   "drops": [
+    "Deathroot",
+    "Tibia's Summons"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1041510800",
+   "flag": 1041510800,
+   "name": "Tree Sentinel duo",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Tree Sentinel Duo",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tree Sentinel",
+    "Tree Sentinel Duo"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tree_Sentinel#Altus_Plateau"
+   ],
+   "wikiRevision": 77916,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1041530800",
+   "flag": 1041530800,
+   "name": "Wormface",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Wormface"
+   ],
+   "wikiSection": "Altus Plateau",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Wormface_%28boss%29"
+   ],
+   "wikiRevision": 85088,
+   "runes": 10000,
+   "hp": 5876,
+   "drops": [
+    "Crimsonspill Crystal Tear",
+    "Speckled Hardtear"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1043530800",
+   "flag": 1043530800,
+   "name": "Bell Bearing Hunter",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Hermit Merchant's Shack",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Bell Bearing Hunter (Capital Outskirts)"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar#Capital_Outskirts"
+   ],
+   "wikiRevision": 86581,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30100800",
+   "flag": 30100800,
+   "name": "Crucible Knight & Crucible Knight Ordovis",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Auriza Hero's Grave",
+   "site": "Hero's Grave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crucible Knight",
+    "Crucible Knight & Crucible Knight Ordovis",
+    "Crucible Knight Ordovis"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crucible_Knight#Capital_Outskirts",
+    "https://eldenring.fandom.com/wiki/Crucible_Knight_Ordovis"
+   ],
+   "wikiRevision": 86472,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1044530800",
+   "flag": 1044530800,
+   "name": "Deathbird",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Hermit Merchant's Shack",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Deathbird",
+    "Deathbird (Capital Outskirts)"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Deathbird#Capital_Outskirts"
+   ],
+   "wikiRevision": 84649,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1045520800",
+   "flag": 1045520800,
+   "name": "Draconic Tree Sentinel",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Capital Rampart",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Draconic Tree Sentinel"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Draconic_Tree_Sentinel#Capital_Outskirts"
+   ],
+   "wikiRevision": 82270,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-34140850",
+   "flag": 34140850,
+   "name": "Fell Twins",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Divine Tower of East Altus",
+   "site": "Divine Tower",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fell Twins"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fell_Twins"
+   ],
+   "wikiRevision": 65798,
+   "runes": 29000,
+   "drops": [
+    "Omenkiller Rollo"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30130800",
+   "flag": 30130800,
+   "name": "Grave Warden Duelist",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Auriza Side Tomb",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Grave Warden Duelist",
+    "Grave Warden Duelist (Capital Outskirts)"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Grave_Warden_Duelist#Capital_Outskirts"
+   ],
+   "wikiRevision": 78526,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-34120800",
+   "flag": 34120800,
+   "name": "Onyx Lord",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "location": "Divine Tower of West Altus",
+   "site": "Divine Tower",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Onyx Lord",
+    "Onyx Lord (Capital Outskirts)"
+   ],
+   "wikiSection": "Capital Outskirts",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Onyx_Lord#Capital_Outskirts"
+   ],
+   "wikiRevision": 64913,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30150800",
+   "flag": 30150800,
+   "name": "Cemetery Shade",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Caelid Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Cemetery Shade",
+    "Cemetery Shade (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Cemetery_Shade#Caelid"
+   ],
+   "wikiRevision": 85525,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1049380800",
+   "flag": 1049380800,
+   "name": "Commander O'Neil",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "East Aeonia Swamp",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Commander O'Neil",
+    "Commander O'Niel"
+   ],
+   "wikiSection": "Swamp of Aeonia",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Commander_O%27Neil"
+   ],
+   "wikiRevision": 78312,
+   "runes": 12000,
+   "hp": 9210,
+   "drops": [
+    "Commander's Standard",
+    "Unalloyed Gold Needle"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1049370850",
+   "flag": 1049370850,
+   "name": "Death Rite Bird",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Southern Aeonia Swamp Bank",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Death Rite Bird (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Rite_Bird#Caelid"
+   ],
+   "wikiRevision": 85625,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1048370800",
+   "flag": 1048370800,
+   "name": "Decaying Ekzykes",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Caelid Highway South",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Decaying Ekzykes"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Decaying_Ekzykes"
+   ],
+   "wikiRevision": 74496,
+   "runes": 38000,
+   "hp": 23731,
+   "drops": [
+    "Dragon Heart",
+    "Unlocks Ekzykes's Decay"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30140800",
+   "flag": 30140800,
+   "name": "Erdtree Burial Watchdog",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Minor Erdtree Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Burial Watchdog",
+    "Erdtree Burial Watchdog (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Burial_Watchdog#Caelid"
+   ],
+   "wikiRevision": 82747,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32080800",
+   "flag": 32080800,
+   "name": "Fallingstar Beast",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Sellia Crystal Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fallingstar Beast",
+    "Fallingstar Beast (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fallingstar_Beast#Caelid"
+   ],
+   "wikiRevision": 81774,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31210800",
+   "flag": 31210800,
+   "name": "Frenzied Duelist",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Gaol Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Frenzied Duelist"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Grave_Warden_Duelist"
+   ],
+   "wikiRevision": 78526,
+   "runes": 6700,
+   "hp": 3079,
+   "drops": [
+    "Putrid Corpse Ashes"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1048400800",
+   "flag": 1048400800,
+   "name": "Mad Pumpkin Head",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Dragonbarrow West",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Mad Pumpkin Head",
+    "Mad Pumpkin Head Duo",
+    "Mad Pumpkin Heads"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mad_Pumpkin_Head#Caelid"
+   ],
+   "wikiRevision": 78862,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32070800",
+   "flag": 32070800,
+   "name": "Magma Wyrm",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Gael Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Magma Wyrm"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Magma_Wyrm#Caelid"
+   ],
+   "wikiRevision": 84647,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1049370800",
+   "flag": 1049370800,
+   "name": "Night's Cavalry",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Southern Aeonia Swamp Bank",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Caelid"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1049390800",
+   "flag": 1049390800,
+   "name": "Nox Swordstress & Nox Priest",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "West Sellia",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Nox Swordress & Nok Monk",
+    "Nox Swordstress & Nox Monk",
+    "Nox Swordstress & Nox Priest"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Nox_Swordstress",
+    "https://eldenring.fandom.com/wiki/Nox_Monk"
+   ],
+   "wikiRevision": 77498,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1047400800",
+   "flag": 1047400800,
+   "name": "Putrid Avatar",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrid Avatar",
+    "Putrid Avatar (Caelid)"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Caelid"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31110800",
+   "flag": 31110800,
+   "name": "Putrid Crystalian",
+   "region": "Caelid",
+   "area": "Caelid",
+   "location": "Sellia Hideaway",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crystalians",
+    "Putrid Crystalian Trio",
+    "Putrid Crystallian Trio"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crystalian#Dragonbarrow"
+   ],
+   "wikiRevision": 85064,
+   "runes": 7100,
+   "drops": [
+    "Crystal Torrent"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1049390850",
+   "flag": 1049390850,
+   "name": "Battlemage Hugues",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "West Sellia",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Battlemage Hugues",
+    "Battlenage"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Battlemage"
+   ],
+   "wikiRevision": 85553,
+   "runes": 7800,
+   "hp": 4095,
+   "drops": [
+    "Battlemage Hugues Ashes"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31100800",
+   "flag": 31100800,
+   "name": "Beastman of Farum Azula",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Dragonbarrow Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Beastman of Farum Azula",
+    "Beastman of Farum Azula (Duo)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Beastman_of_Farum_Azula#Dragonbarrow"
+   ],
+   "wikiRevision": 83701,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1048410800",
+   "flag": 1048410800,
+   "name": "Bell Bearing Hunter",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Isolated Merchant's Shack",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Bell Bearing Hunter (Greyoll's Dragonbarrow)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar#Dragonbarrow"
+   ],
+   "wikiRevision": 86581,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1051430800",
+   "flag": 1051430800,
+   "name": "Black Blade Kindred",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Bestial Sanctum",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Blade Kindred",
+    "Black Blade Kindred (Greyoll's Dragonbarrow)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Blade_Kindred#Dragonbarrow"
+   ],
+   "wikiRevision": 68260,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31200800",
+   "flag": 31200800,
+   "name": "Cleanrot Knight",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Abandoned Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Cleanrot Knight",
+    "Cleanrot Knight (Duo)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Cleanrot_Knight#Dragonbarrow"
+   ],
+   "wikiRevision": 85076,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1050400800",
+   "flag": 1050400800,
+   "name": "Elder Dragon Greyoll",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Greyoll's Dragonbarrow",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "tga"
+   ],
+   "verification": "game-flag",
+   "gameNames": [
+    "Elder Dragon Greyoll"
+   ],
+   "wiki": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1052410800",
+   "flag": 1052410800,
+   "name": "Flying Dragon Greyll",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Southeast Farum Greatbridge",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Flying Dragon Greyll"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Flying_Dragon_Greyll"
+   ],
+   "wikiRevision": 67155,
+   "runes": 80000,
+   "hp": 11550,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-34130800",
+   "flag": 34130800,
+   "name": "Godskin Apostle",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Divine Tower of Caelid",
+   "site": "Divine Tower",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godskin Apostle",
+    "Godskin Apostle (Greyoll's Dragonbarrow)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godskin_Apostle"
+   ],
+   "wikiRevision": 83150,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1052410850",
+   "flag": 1052410850,
+   "name": "Night's Cavalry",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Lenne's Rise",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Dragonbarrow)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Dragonbarrow"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1051400800",
+   "flag": 1051400800,
+   "name": "Putrid Avatar",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrid Avatar",
+    "Putrid Avatar (Greyoll's Dragonbarrow)"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Dragonbarrow"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1051360800",
+   "flag": 1051360800,
+   "name": "Crucible Knight & Misbegotten Warrior",
+   "region": "Caelid",
+   "area": "Redmane Castle",
+   "location": "Redmane Castle",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crucible Knight",
+    "Crucible Knight & Misbegotten Warrior",
+    "Crucible Knight and Misbegotten Warrior"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crucible_Knight#Redmane_Castle",
+    "https://eldenring.fandom.com/wiki/Misbegotten_Warrior#Redmane_Castle"
+   ],
+   "wikiRevision": 86472,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30160800",
+   "flag": 30160800,
+   "name": "Putrid Tree Spirit",
+   "region": "Caelid",
+   "area": "Redmane Castle",
+   "location": "War-Dead Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrid Tree Spirit"
+   ],
+   "wikiSection": "Dragonbarrow",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Putrid_Tree_Spirit#Dragonbarrow"
+   ],
+   "wikiRevision": 82476,
+   "runes": 64000,
+   "hp": 18144,
+   "drops": [
+    "Golden Seed",
+    "Redmane Knight Ogha"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1252380800",
+   "flag": 1252380800,
+   "name": "Starscourge Radahn",
+   "region": "Caelid",
+   "area": "Redmane Castle",
+   "location": "Southeast Caelid",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Starscourge Radahn"
+   ],
+   "wikiSection": "Caelid",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Starscourge_Radahn"
+   ],
+   "wikiRevision": 85725,
+   "runes": 70000,
+   "hp": 9572,
+   "drops": [
+    "Remembrance of the Starscourge",
+    "Radahn's Great Rune"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-32110800",
+   "flag": 32110800,
+   "name": "Astel, Stars of Darkness",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Yelough Anix Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Astel, Stars of Darkness",
+    "Astel- Stars of Darkness"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Astel%2C_Stars_of_Darkness"
+   ],
+   "wikiRevision": 80961,
+   "runes": 120000,
+   "hp": 18617,
+   "drops": [
+    "Meteorite of Astel"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1048570800",
+   "flag": 1048570800,
+   "name": "Death Rite Bird",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Ordina, Liturgical Town",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Death Rite Bird (Consecrated Snowfield)"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Rite_Bird#Consecrated_Snowfield"
+   ],
+   "wikiRevision": 85625,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1050560800",
+   "flag": 1050560800,
+   "name": "Great Wyrm Theodorix",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Consecrated Snowfield",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Great Wyrm Theodorix"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Magma_Wyrm"
+   ],
+   "wikiRevision": 84647,
+   "runes": 180000,
+   "hp": 25649,
+   "drops": [
+    "Dragon Heart x3"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31120800",
+   "flag": 31120800,
+   "name": "Misbegotten Crusader",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Cave of the Forlorn",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Misbegotten Crusader"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Misbegotten_Crusader"
+   ],
+   "wikiRevision": 71972,
+   "runes": 93000,
+   "hp": 9130,
+   "drops": [
+    "Golden Order Greatsword"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1248550800",
+   "flag": 1248550800,
+   "name": "Night's Cavalry",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Southwest Mountaintops",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Consecrated Snowfield, Duo)"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Consecrated_Snowfield"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1050570850",
+   "flag": 1050570850,
+   "name": "Putrid Avatar",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "North of Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrid Avatar",
+    "Putrid Avatar (Consecrated Snowfield)"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Consecrated_Snowfield"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30190800",
+   "flag": 30190800,
+   "name": "Putrid Grave Warden Duelist",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Consecrated Snowfield Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrid Grave Warden Duelist"
+   ],
+   "wikiSection": "Consecrated Snowfield",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Grave_Warden_Duelist"
+   ],
+   "wikiRevision": 78526,
+   "runes": 78000,
+   "hp": 8800,
+   "drops": [
+    "Rotten Gravekeeper Cloak",
+    "Great Grave Glovewort x2"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30200800",
+   "flag": 30200800,
+   "name": "Stray Mimic Tear",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "location": "Hidden Path to the Haligtree",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Stray Mimic Tear"
+   ],
+   "wikiSection": "Forbidden Lands",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mimic_Tear#Stray_Mimic_Tear"
+   ],
+   "wikiRevision": 83404,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-13000830",
+   "flag": 13000830,
+   "name": "Dragonlord Placidusax",
+   "region": "Crumbling Farum Azula",
+   "area": "Crumbling Farum Azula",
+   "location": "Crumbling Farum Azula",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dragonlord Placidusax"
+   ],
+   "wikiSection": "Crumbling Farum Azula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dragonlord_Placidusax"
+   ],
+   "wikiRevision": 83574,
+   "runes": 280000,
+   "hp": 26651,
+   "drops": [
+    "Remembrance of the Dragonlord"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-13000850",
+   "flag": 13000850,
+   "name": "Godskin Duo",
+   "region": "Crumbling Farum Azula",
+   "area": "Crumbling Farum Azula",
+   "location": "Crumbling Farum Azula",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godskin Duo"
+   ],
+   "wikiSection": "Crumbling Farum Azula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godskin_Duo"
+   ],
+   "wikiRevision": 66849,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-13000800",
+   "flag": 13000800,
+   "name": "Beast Clergyman / Maliketh, the Black Blade",
+   "region": "Crumbling Farum Azula",
+   "area": "Crumbling Farum Azula",
+   "location": "Crumbling Farum Azula",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Beast Clergyman / Maliketh, the Black Blade",
+    "Maliketh, the Black Blade",
+    "Maliketh- the Black Blade"
+   ],
+   "wikiSection": "Crumbling Farum Azula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Maliketh%2C_the_Black_Blade",
+    "https://eldenring.fandom.com/wiki/Maliketh%2C_the_Black_Blade"
+   ],
+   "wikiRevision": 82707,
+   "runes": 220000,
+   "hp": 10620,
+   "drops": [
+    "Remembrance of the Black Blade"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-19000800",
+   "flag": 19000800,
+   "name": "Radagon of the Golden Order / Elden Beast",
+   "region": "Leyndell",
+   "area": "Leyndell, Capital of Ash",
+   "location": "Stone Platform",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Elden Beast",
+    "Radagon of the Golden Order / Elden Beast"
+   ],
+   "wikiSection": "Leyndell, Ashen Capital",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Radagon_of_the_Golden_Order",
+    "https://eldenring.fandom.com/wiki/Elden_Beast"
+   ],
+   "wikiRevision": 85542,
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-11050800",
+   "flag": 11050800,
+   "name": "Godfrey, First Elden Lord / Hoarah Loux, Warrior",
+   "region": "Leyndell",
+   "area": "Leyndell, Capital of Ash",
+   "location": "Leyndell Ashen Capital",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godfrey, First Elden Lord (Hoarah Loux)",
+    "Hoarah Loux",
+    "Hoarah Loux, Warrior"
+   ],
+   "wikiSection": "Leyndell, Ashen Capital",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godfrey%2C_First_Elden_Lord#Leyndell,_Ashen_Capital",
+    "https://eldenring.fandom.com/wiki/Godfrey%2C_First_Elden_Lord"
+   ],
+   "wikiRevision": 85543,
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-11050850",
+   "flag": 11050850,
+   "name": "Sir Gideon Ofnir, the All-Knowing",
+   "region": "Leyndell",
+   "area": "Leyndell, Capital of Ash",
+   "location": "Leyndell Ashen Capital",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Sir Gideon Ofnir",
+    "Sir Gideon Ofnir, the All-Knowing"
+   ],
+   "wikiSection": "Leyndell, Ashen Capital",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Sir_Gideon_Ofnir%2C_the_All-Knowing"
+   ],
+   "wikiRevision": 85235,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-35000850",
+   "flag": 35000850,
+   "name": "Esgar, Priest of Blood",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "location": "Subterranean Shunning-Grounds",
+   "site": "Dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Esgar Priest of Blood",
+    "Esgar, Priest of Blood"
+   ],
+   "wikiSection": "Subterranean Shunning-Grounds",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Esgar%2C_Priest_of_Blood"
+   ],
+   "wikiRevision": 83558,
+   "runes": 30000,
+   "hp": 3511,
+   "drops": [
+    "Lord of Blood's Exultation"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-11000850",
+   "flag": 11000850,
+   "name": "Godfrey, First Elden Lord",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "location": "Leyndell- Royal Capital",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godfrey, First Elden Lord",
+    "Godfrey- First Elden Lord"
+   ],
+   "wikiSection": "Leyndell, Royal Capital",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godfrey%2C_First_Elden_Lord#Leyndell,_Royal_Capital"
+   ],
+   "wikiRevision": 85543,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-35000800",
+   "flag": 35000800,
+   "name": "Mohg, the Omen",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "location": "Subterranean Shunning-Grounds",
+   "site": "Dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Mohg The Omen",
+    "Mohg, the Omen"
+   ],
+   "wikiSection": "Subterranean Shunning-Grounds",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mohg%2C_Lord_of_Blood"
+   ],
+   "wikiRevision": 85013,
+   "runes": 100000,
+   "hp": 14000,
+   "drops": [
+    "Bloodflame Talons"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-11000800",
+   "flag": 11000800,
+   "name": "Morgott, the Omen King",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "location": "Leyndell- Royal Capital",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Morgott, the Omen King",
+    "Morgott- the Omen King"
+   ],
+   "wikiSection": "Leyndell, Royal Capital",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Morgott%2C_the_Omen_King"
+   ],
+   "wikiRevision": 85096,
+   "runes": 120000,
+   "hp": 10399,
+   "drops": [
+    "Remembrance of the Omen King",
+    "Morgott's Great Rune",
+    "Talisman Pouch (if Margit, the Fell Omen not already defeated)"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-31030800",
+   "flag": 31030800,
+   "name": "Beastman of Farum Azula",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Groveside Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Beastman of Farum Azula"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Beastman_of_Farum_Azula#Limgrave"
+   ],
+   "wikiRevision": 83701,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1044350800",
+   "flag": 1044350800,
+   "name": "Bloodhound Knight Darriwil",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Forlorn Hound Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bloodhound Knight Darriwil"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Bloodhound_Knight_Darriwil"
+   ],
+   "wikiRevision": 85095,
+   "runes": 1900,
+   "hp": 1450,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31150800",
+   "flag": 31150800,
+   "name": "Demi-Human Chief",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Coastal Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Chief",
+    "Demi-Human Chiefs"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Chief"
+   ],
+   "wikiRevision": 78531,
+   "runes": 1200,
+   "drops": [
+    "Tailoring Tools",
+    "Sewing Needle"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30020800",
+   "flag": 30020800,
+   "name": "Erdtree Burial Watchdog",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Stormfoot Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Burial Watchdog",
+    "Erdtree Burial Watchdog (Stormfoot Catacombs)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Burial_Watchdog#Stormfoot_Catacombs"
+   ],
+   "wikiRevision": 82747,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1043360800",
+   "flag": 1043360800,
+   "name": "Flying Dragon Agheel",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Agheel Lake",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Flying Dragon Agheel"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Flying_Dragon_Agheel"
+   ],
+   "wikiRevision": 78534,
+   "runes": 5000,
+   "hp": 3200,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30040800",
+   "flag": 30040800,
+   "name": "Grave Warden Duelist",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Murkwater Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Grave Warden Duelist",
+    "Grave Warden Duelist (Limgrave)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Grave_Warden_Duelist#Limgrave"
+   ],
+   "wikiRevision": 78526,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31170800",
+   "flag": 31170800,
+   "name": "Guardian Golem",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Highroad Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Guardian Golem"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Guardian_Golem_%28boss%29"
+   ],
+   "wikiRevision": 82820,
+   "runes": 1700,
+   "hp": 5974,
+   "drops": [
+    "Blue Dancer Charm"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1044360800",
+   "flag": 1044360800,
+   "name": "Mad Pumpkin Head",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Waypoint Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Mad Pumpkin Head"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mad_Pumpkin_Head#Limgrave"
+   ],
+   "wikiRevision": 78862,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1043370800",
+   "flag": 1043370800,
+   "name": "Night's Cavalry",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Agheel Lake North",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Limgrave)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Limgrave"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-18000850",
+   "flag": 18000850,
+   "name": "Soldier of Godrick",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Stranded Graveyard",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Soldier of Godrick"
+   ],
+   "wikiSection": "Stranded Graveyard",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Soldier_of_Godrick"
+   ],
+   "wikiRevision": 78380,
+   "runes": 400,
+   "hp": 384,
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32010800",
+   "flag": 32010800,
+   "name": "Stonedigger Troll",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Limgrave Tunnels",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Stonedigger Troll",
+    "Stonedigger Troll (Limgrave)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Stonedigger_Troll#Weeping_Peninsula"
+   ],
+   "wikiRevision": 78572,
+   "runes": 1800,
+   "hp": 1295,
+   "drops": [
+    "Roar Medallion"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1045390800",
+   "flag": 1045390800,
+   "name": "Tibia Mariner",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Summonwater Village",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tibia Mariner",
+    "Tibia Mariner (Limgrave)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tibia_Mariner#Summonwater_Village"
+   ],
+   "wikiRevision": 80361,
+   "runes": 2400,
+   "hp": 3176,
+   "drops": [
+    "Deathroot",
+    "Skeletal Militiaman Ashes"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1042360800",
+   "flag": 1042360800,
+   "name": "Tree Sentinel",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Church of Elleh",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tree Sentinel"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tree_Sentinel#Limgrave"
+   ],
+   "wikiRevision": 77916,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-18000800",
+   "flag": 18000800,
+   "name": "Ulcerated Tree Spirit",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Limgrave",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crucible Illusion",
+    "Ulcerated Tree Spirit",
+    "Ulcerated Tree Spirit (Limgrave)"
+   ],
+   "wikiSection": "Stranded Graveyard",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ulcerated_Tree_Spirit#Limgrave"
+   ],
+   "wikiRevision": 83476,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31000800",
+   "flag": 31000800,
+   "name": "Patches",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "location": "Murkwater Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Patches"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Patches"
+   ],
+   "wikiRevision": 86541,
+   "runes": 800,
+   "drops": [
+    "Spear +7",
+    "Leather Armor",
+    "Leather Boots",
+    "Leather Gloves",
+    "Golden Rune 1",
+    "Patches' Bell Bearing"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1042380850",
+   "flag": 1042380850,
+   "name": "Bell Bearing Hunter",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "location": "Warmaster's Shack",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Bell Bearing Hunter (Stormhill)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar#Limgrave"
+   ],
+   "wikiRevision": 86581,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30110800",
+   "flag": 30110800,
+   "name": "Black Knife Assassin",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "location": "Deathtouched Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knife Assassin",
+    "Black Knife Assassin (Stormhill)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knife_Assassin#Limgrave"
+   ],
+   "wikiRevision": 85077,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1042370800",
+   "flag": 1042370800,
+   "name": "Crucible Knight",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "location": "Stormhill Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crucible Knight"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crucible_Knight#Stormhill"
+   ],
+   "wikiRevision": 86472,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1042380800",
+   "flag": 1042380800,
+   "name": "Deathbird",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "location": "Stormgate",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Deathbird",
+    "Deathbird (Stormhill)"
+   ],
+   "wikiSection": "Limgrave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Deathbird#Stormhill"
+   ],
+   "wikiRevision": 84649,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-10000850",
+   "flag": 10000850,
+   "name": "Margit, the Fell Omen",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "location": "Stormhill",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Margit the Fell Omen",
+    "Margit, the Fell Omen"
+   ],
+   "wikiSection": "Stormhill",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Margit%2C_the_Fell_Omen#Stormhill"
+   ],
+   "wikiRevision": 85097,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-10000800",
+   "flag": 10000800,
+   "name": "Godrick the Grafted",
+   "region": "Limgrave",
+   "area": "Stormveil Castle",
+   "location": "Stormveil Castle",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godrick the Grafted"
+   ],
+   "wikiSection": "Stormveil Castle",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godrick_the_Grafted"
+   ],
+   "wikiRevision": 85091,
+   "runes": 20000,
+   "hp": 6080,
+   "drops": [
+    "Remembrance of the Grafted",
+    "Godrick's Great Rune"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-10010800",
+   "flag": 10010800,
+   "name": "Grafted Scion",
+   "region": "Limgrave",
+   "area": "Stormveil Castle",
+   "location": "Chapel of Anticipation",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Grafted Scion"
+   ],
+   "wikiSection": "Chapel of Anticipation",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Grafted_Scion"
+   ],
+   "wikiRevision": 85080,
+   "runes": 3200,
+   "hp": 2596,
+   "drops": [
+    "Ornamental Straight Sword",
+    "Golden Beast Crest Shield"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-14000850",
+   "flag": 14000850,
+   "name": "Red Wolf of Radagon",
+   "region": "Liurnia of the Lakes",
+   "area": "Academy of Raya Lucaria",
+   "location": "Academy of Raya Lucaria",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Red Wolf of Radagon"
+   ],
+   "wikiSection": "Academy of Raya Lucaria",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Red_Wolf_of_Radagon"
+   ],
+   "wikiRevision": 55017,
+   "runes": 14000,
+   "hp": 2204,
+   "drops": [
+    "Memory Stone"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-14000800",
+   "flag": 14000800,
+   "name": "Rennala, Queen of the Full Moon",
+   "region": "Liurnia of the Lakes",
+   "area": "Academy of Raya Lucaria",
+   "location": "Academy of Raya Lucaria",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Rennala Queen of the Full Moon",
+    "Rennala, Queen of the Full Moon"
+   ],
+   "wikiSection": "Academy of Raya Lucaria",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Rennala%2C_Queen_of_the_Full_Moon"
+   ],
+   "wikiRevision": 83681,
+   "runes": 40000,
+   "drops": [
+    "Remembrance of the Full Moon Queen",
+    "Great Rune of The Unborn"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-30050850",
+   "flag": 30050850,
+   "name": "Black Knife Assassin",
+   "region": "Liurnia of the Lakes",
+   "area": "Bellum Highway",
+   "location": "Black Knife Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knife Assassin",
+    "Black Knife Assassin (Bellum Highway)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knife_Assassin#Liurnia"
+   ],
+   "wikiRevision": 85077,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30050800",
+   "flag": 30050800,
+   "name": "Cemetery Shade",
+   "region": "Liurnia of the Lakes",
+   "area": "Bellum Highway",
+   "location": "Black Knife Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Cemetery Shade",
+    "Cemetery Shade (Bellum Highway)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Cemetery_Shade#Liurnia"
+   ],
+   "wikiRevision": 85525,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1036480800",
+   "flag": 1036480800,
+   "name": "Night's Cavalry",
+   "region": "Liurnia of the Lakes",
+   "area": "Bellum Highway",
+   "location": "East Raya Lucaria Gate",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Liurnia South)"
+   ],
+   "wikiSection": "Bellum Highway",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Bellum_Highway"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1038410800",
+   "flag": 1038410800,
+   "name": "Adan, Thief of Fire",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Malefactor's Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Adan, Thief of Fire"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Adan%2C_Thief_of_Fire"
+   ],
+   "wikiRevision": 79724,
+   "runes": 3800,
+   "hp": 1717,
+   "drops": [
+    "Flame of the Fell God"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1037460800",
+   "flag": 1037460800,
+   "name": "Bell Bearing Hunter",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Church of Vows",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bell Bearing Hunter",
+    "Bell Bearing Hunter (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Elemer_of_the_Briar#Liurnia"
+   ],
+   "wikiRevision": 86581,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31050800",
+   "flag": 31050800,
+   "name": "Bloodhound Knight",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Lakeside Crystal Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bloodhound Knight"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Bloodhound_Knight"
+   ],
+   "wikiRevision": 85094,
+   "runes": 491,
+   "hp": 992,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1033450800",
+   "flag": 1033450800,
+   "name": "Bols, Carian Knight",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Cuckoo's Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bols Carian Knight",
+    "Bols, Carian Knight"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Bols%2C_Carian_Knight"
+   ],
+   "wikiRevision": 82742,
+   "runes": 184600,
+   "hp": 5109,
+   "drops": [
+    "Greatblade Phalanx"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31040800",
+   "flag": 31040800,
+   "name": "Cleanrot Knight",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Stillwater Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Cleanrot Knight"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Cleanrot_Knight#Liurnia"
+   ],
+   "wikiRevision": 85076,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32020800",
+   "flag": 32020800,
+   "name": "Crystalian",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Raya Lucaria Crystal Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crystalian",
+    "Crystalian (Ringblade)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crystalian#Liurnia"
+   ],
+   "wikiRevision": 85064,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31060800",
+   "flag": 31060800,
+   "name": "Crystalian (Spear) & Crystalian (Staff)",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Academy Crystal Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crystalian Duo",
+    "Crystalian Spear & Crystalian Staff (Duo)",
+    "Crystalians"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crystalian#Spear",
+    "https://eldenring.fandom.com/wiki/Crystalian#Staff"
+   ],
+   "wikiRevision": 85064,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1036450800",
+   "flag": 1036450800,
+   "name": "Death Rite Bird",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Gate Town Northwest",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Death Rite Bird (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Rite_Bird#Liurnia"
+   ],
+   "wikiRevision": 85625,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1037420800",
+   "flag": 1037420800,
+   "name": "Deathbird",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Laskyar Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Deathbird",
+    "Deathbird (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Deathbird#Liurnia"
+   ],
+   "wikiRevision": 84649,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1038480800",
+   "flag": 1038480800,
+   "name": "Erdtree Avatar",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Avatar",
+    "Erdtree Avatar (Liurnia Northeast)",
+    "Erdtree Avatar (NE)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Liurnia_Southwest"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1033430800",
+   "flag": 1033430800,
+   "name": "Erdtree Avatar",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Avatar",
+    "Erdtree Avatar (Liurnia Southwest)",
+    "Erdtree Avatar (SW)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Liurnia_Northeast"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30060800",
+   "flag": 30060800,
+   "name": "Erdtree Burial Watchdog",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Cliffbottom Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Burial Watchdog",
+    "Erdtree Burial Watchdog (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Burial_Watchdog#Liurnia"
+   ],
+   "wikiRevision": 82747,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1034450800",
+   "flag": 1034450800,
+   "name": "Glintstone Dragon Smarag",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Meeting Place",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Glintstone Dragon Smarag"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Glintstone_Dragon_Smarag"
+   ],
+   "wikiRevision": 67158,
+   "runes": 14000,
+   "hp": 6069,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-39200800",
+   "flag": 39200800,
+   "name": "Magma Wyrm Makar",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Ruin-Strewn Precipice",
+   "site": "Dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Magma Wyrm Makar"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Magma_Wyrm"
+   ],
+   "wikiRevision": 84647,
+   "runes": 24000,
+   "hp": 7141,
+   "drops": [
+    "Magma Wyrm's Scalesword",
+    "Dragon Heart"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-1039430800",
+   "flag": 1039430800,
+   "name": "Night's Cavalry",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Liurnia Highway Far North",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Liurnia North)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Liurnia"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1035420800",
+   "flag": 1035420800,
+   "name": "Omenkiller",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Albinauric Village",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Omenkiller"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Omenkiller#Liurnia"
+   ],
+   "wikiRevision": 82726,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1036500800",
+   "flag": 1036500800,
+   "name": "Onyx Lord",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Royal Grave Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Onyx Lord",
+    "Onyx Lord (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Onyx_Lord#Royal_Grave_Evergaol"
+   ],
+   "wikiRevision": 64913,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1035500800",
+   "flag": 1035500800,
+   "name": "Royal Knight Loretta",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Caria Manor",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Loretta, Royal Knight",
+    "Royal Knight Loretta"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Loretta"
+   ],
+   "wikiRevision": 77552,
+   "runes": 10000,
+   "hp": 4214,
+   "drops": [
+    "Loretta's Greatbow, Ash of War: Loretta's Slash"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-1034480800",
+   "flag": 1034480800,
+   "name": "Royal Revenant",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Kingsrealm Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Royal Revenant"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Royal_Revenant"
+   ],
+   "wikiRevision": 81751,
+   "runes": 3100,
+   "hp": 3077,
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30030800",
+   "flag": 30030800,
+   "name": "Spirit-Caller Snail (Crucible Knight duo)",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Road's End Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Spirit-Caller Snail"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Spiritcaller_Snail#Roads_End_Catacombs",
+    "https://eldenring.fandom.com/wiki/Crucible_Knight"
+   ],
+   "wikiRevision": 83188,
+   "runes": 3000,
+   "hp": 1722,
+   "drops": [
+    "Glintstone Sorcerer Ashes"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1039440800",
+   "flag": 1039440800,
+   "name": "Tibia Mariner",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Divine Tower of Liurnia Entrance",
+   "site": "Divine Tower",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tibia Mariner",
+    "Tibia Mariner (Liurnia of the Lakes)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tibia_Mariner#Liurnia"
+   ],
+   "wikiRevision": 80361,
+   "runes": 4700,
+   "hp": 5155,
+   "drops": [
+    "Deathroot",
+    "Skeletal Bandit Ashes"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1034500800",
+   "flag": 1034500800,
+   "name": "Glintstone Dragon Adula",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "location": "Ranni's Rise",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Glintstone Dragon Adula",
+    "Glintstone Dragon Adula (Moonlight Altar)"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Glintstone_Dragon_Adula#Three_Sisters"
+   ],
+   "wikiRevision": 75530,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1033420800",
+   "flag": 1033420800,
+   "name": "Alecto, Black Knife Ringleader",
+   "region": "Liurnia of the Lakes",
+   "area": "Moonlight Altar",
+   "location": "Moonlight Altar",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Alecto Black Knife Ringleader",
+    "Alecto, Black Knife Ringleader"
+   ],
+   "wikiSection": "Liurnia of the Lakes",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Alecto%2C_Black_Knife_Ringleader"
+   ],
+   "wikiRevision": 85078,
+   "runes": 80000,
+   "hp": 17482,
+   "drops": [
+    "Black Knife Tiche"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1034420800",
+   "flag": 1034420800,
+   "name": "Glintstone Dragon Adula",
+   "region": "Liurnia of the Lakes",
+   "area": "Moonlight Altar",
+   "location": "Moonfolk Ruins",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Glintstone Dragon Adula"
+   ],
+   "wikiSection": "Moonlight Altar",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Glintstone_Dragon_Adula#Moonlight_Altar"
+   ],
+   "wikiRevision": 75530,
+   "runes": 120000,
+   "hp": 11550,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-15000850",
+   "flag": 15000850,
+   "name": "Loretta, Knight of the Haligtree",
+   "region": "Miquella's Haligtree",
+   "area": "Miquella's Haligtree",
+   "location": "Miquella's Haligtree",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Loretta Knight of the Haligtree",
+    "Loretta, Knight of the Haligtree",
+    "Lorretta, Knight of the Haligtree"
+   ],
+   "wikiSection": "Miquella's Haligtree",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Loretta"
+   ],
+   "wikiRevision": 77552,
+   "runes": 200000,
+   "hp": 13397,
+   "drops": [
+    "Loretta's Mastery, Loretta's War Sickle"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-15000800",
+   "flag": 15000800,
+   "name": "Malenia, Blade of Miquella",
+   "region": "Miquella's Haligtree",
+   "area": "Miquella's Haligtree",
+   "location": "Miquella's Haligtree",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Malenia Blade of Miquella",
+    "Malenia, Blade of Miquella"
+   ],
+   "wikiSection": "Miquella's Haligtree",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Malenia%2C_Blade_of_Miquella"
+   ],
+   "wikiRevision": 85535,
+   "runes": 480000,
+   "drops": [
+    "Malenia's Great Rune",
+    "Remembrance of the Rot Goddess"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-30170800",
+   "flag": 30170800,
+   "name": "Ancient Hero of Zamor",
+   "region": "Mountaintops of the Giants",
+   "area": "Flame Peak",
+   "location": "Giant-Conquering Hero's Grave",
+   "site": "Hero's Grave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Hero of Zamor",
+    "Ancient Hero of Zamor (Flame Peak)"
+   ],
+   "wikiSection": "Flame Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor#Mountaintops"
+   ],
+   "wikiRevision": 65757,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1252520800",
+   "flag": 1252520800,
+   "name": "Fire Giant",
+   "region": "Mountaintops of the Giants",
+   "area": "Flame Peak",
+   "location": "Southeast Mountaintops",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fire Giant"
+   ],
+   "wikiSection": "Flame Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fire_Giant"
+   ],
+   "wikiRevision": 85065,
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-1049520800",
+   "flag": 1049520800,
+   "name": "Black Blade Kindred",
+   "region": "Mountaintops of the Giants",
+   "area": "Forbidden Lands",
+   "location": "Before Grand Lift of Rold",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Blade Kindred",
+    "Black Blade Kindred (Forbidden Lands)"
+   ],
+   "wikiSection": "Forbidden Lands",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Blade_Kindred#Forbidden_Lands"
+   ],
+   "wikiRevision": 68260,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1048510800",
+   "flag": 1048510800,
+   "name": "Night's Cavalry",
+   "region": "Mountaintops of the Giants",
+   "area": "Forbidden Lands",
+   "location": "Forbidden Lands Midway",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Forbidden Lands)"
+   ],
+   "wikiSection": "Forbidden Lands",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Forbidden_Lands"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1254560800",
+   "flag": 1254560800,
+   "name": "Borealis the Freezing Fog",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Northeast Mountaintops",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Borealis the Freezing Fog"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Borealis_the_Freezing_Fog"
+   ],
+   "wikiRevision": 81557,
+   "runes": 100000,
+   "hp": 11268,
+   "drops": [
+    "Dragon Heart",
+    "Unlocks Borealis's Mist"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1051570800",
+   "flag": 1051570800,
+   "name": "Commander Niall",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Castle Sol",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Commander Niall"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Commander_Niall"
+   ],
+   "wikiRevision": 78314,
+   "runes": 90000,
+   "hp": 15541,
+   "drops": [
+    "Veteran's Prosthesis"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-1050570800",
+   "flag": 1050570800,
+   "name": "Death Rite Bird",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "West of Castle Sol",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Death Rite Bird (Mountaintops of the Giants)"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Rite_Bird#Mountaintops"
+   ],
+   "wikiRevision": 85625,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1052560800",
+   "flag": 1052560800,
+   "name": "Erdtree Avatar",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Avatar",
+    "Erdtree Avatar (Mountaintops of the Giants)"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Mountaintops"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1053560800",
+   "flag": 1053560800,
+   "name": "Roundtable Knight Vyke",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Lord Contender's Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Roundtable Knight Vyke",
+    "Vyke, Knight of the Roundtable"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Vyke"
+   ],
+   "wikiRevision": 85155,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31220800",
+   "flag": 31220800,
+   "name": "Spiritcaller Snail (Godskin Apostle & Godskin Noble)",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Spiritcaller's Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godskin Apostle and Godskin Noble (Spiritcaller Snail)",
+    "Spirit-Caller Snail"
+   ],
+   "wikiSection": "Mountaintops of the Giants",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Spiritcaller_Snail#Mountaintops",
+    "https://eldenring.fandom.com/wiki/Godskin_Apostle#Mountaintops",
+    "https://eldenring.fandom.com/wiki/Godskin_Noble#Mountaintops"
+   ],
+   "wikiRevision": 83188,
+   "runes": 70000,
+   "hp": 1840,
+   "drops": [
+    "Black Flame Ritual",
+    "Godskin Swaddling Cloth"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30180800",
+   "flag": 30180800,
+   "name": "Ulcerated Tree Spirit",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "location": "Giants' Mountaintop Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ulcerated Tree Spirit",
+    "Ulcerated Tree Spirit (Mountaintops of the Giants)",
+    "Ulcerated Tree Sprit"
+   ],
+   "wikiSection": "Flame Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ulcerated_Tree_Spirit#Mountaintops"
+   ],
+   "wikiRevision": 83476,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1037530800",
+   "flag": 1037530800,
+   "name": "Demi-Human Queen Maggie",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Primeval Sorcerer Azur",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Queen Maggie"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Maggie"
+   ],
+   "wikiRevision": 83874,
+   "runes": 13000,
+   "hp": 7515,
+   "drops": [
+    "Memory Stone",
+    "Golden Rune 1"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31090800",
+   "flag": 31090800,
+   "name": "Demi-Human Queen Margot",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Volcano Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Queen Margot"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Margot"
+   ],
+   "wikiRevision": 80970,
+   "runes": 11000,
+   "hp": 3971,
+   "drops": [
+    "Jar Cannon"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1036540800",
+   "flag": 1036540800,
+   "name": "Full-Grown Fallingstar Beast",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Ninth Mt. Gelmir Campsite",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fallingstar Beast",
+    "Full-Grown Fallingstar Beast"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fallingstar_Beast"
+   ],
+   "wikiRevision": 81774,
+   "runes": 21000,
+   "hp": 13010,
+   "drops": [
+    "Somber Smithing Stone 6",
+    "Smithing Stone 6 x5",
+    "Fallingstar Beast Jaw"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31070800",
+   "flag": 31070800,
+   "name": "Kindred of Rot",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Seethewater Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Kindred of Rot",
+    "Kindred of Rot Duo"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Kindred_of_Rot_%28boss%29"
+   ],
+   "wikiRevision": 85082,
+   "runes": 10000,
+   "drops": [
+    "Kindred of Rot's Exultation"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1035530800",
+   "flag": 1035530800,
+   "name": "Magma Wyrm",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Seethewater Terminus",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Magma Wyrm",
+    "Magma Wyrm (Fort Laiedd)"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Magma_Wyrm#Fort_Laiedd"
+   ],
+   "wikiRevision": 84647,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30090800",
+   "flag": 30090800,
+   "name": "Red Wolf of the Champion",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Gelmir Hero's Grave",
+   "site": "Hero's Grave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Red Wolf of the Champion"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Red_Wolf_of_the_Champion"
+   ],
+   "wikiRevision": 66152,
+   "runes": 21000,
+   "hp": 3162,
+   "drops": [
+    "Bloodhound Knight Floh"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1037540810",
+   "flag": 1037540810,
+   "name": "Ulcerated Tree Spirit",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ulcerated Tree Spirit",
+    "Ulcerated Tree Spirit (Mt. Gelmir)"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ulcerated_Tree_Spirit#Mt._Gelmir"
+   ],
+   "wikiRevision": 83476,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-16000860",
+   "flag": 16000860,
+   "name": "Abductor Virgin",
+   "region": "Mt. Gelmir",
+   "area": "Volcano Manor",
+   "location": "Mt. Gelmir",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Abductor Virgins",
+    "Abductor Virgins (Duo)"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Abductor_Virgin"
+   ],
+   "wikiRevision": 83569,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-16000850",
+   "flag": 16000850,
+   "name": "Godskin Noble",
+   "region": "Mt. Gelmir",
+   "area": "Volcano Manor",
+   "location": "Volcano Manor",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Godskin Noble"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Godskin_Noble#Volcano_Manor"
+   ],
+   "wikiRevision": 83299,
+   "runes": 50000,
+   "hp": 10060,
+   "drops": [
+    "Godskin Stitcher",
+    "Noble Presence"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-16000800",
+   "flag": 16000800,
+   "name": "God-Devouring Serpent / Rykard, Lord of Blasphemy",
+   "region": "Mt. Gelmir",
+   "area": "Volcano Manor",
+   "location": "Mt. Gelmir",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "God-Devouring Serpent / Rykard, Lord of Blasphemy",
+    "Rykard Lord of Blasphemy",
+    "Rykard, Lord of Blasphemy"
+   ],
+   "wikiSection": "Mt. Gelmir",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/God-Devouring_Serpent",
+    "https://eldenring.fandom.com/wiki/Rykard%2C_Lord_of_Blasphemy"
+   ],
+   "wikiRevision": 83566,
+   "runes": 130000,
+   "hp": 30493,
+   "drops": [
+    "Rykard's Great Rune",
+    "Remembrance of the Blasphemous"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-12080800",
+   "flag": 12080800,
+   "name": "Ancestor Spirit",
+   "region": "Underground",
+   "area": "Siofra River",
+   "location": "Siofra River",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancestor Spirit"
+   ],
+   "wikiSection": "Siofra River",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancestor_Spirit"
+   ],
+   "wikiRevision": 85086,
+   "runes": 13000,
+   "hp": 4393,
+   "drops": [
+    "Ancestral Follower Ashes"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12040800",
+   "flag": 12040800,
+   "name": "Astel, Naturalborn of the Void",
+   "region": "Underground",
+   "area": "Lake of Rot",
+   "location": "Lake of Rot",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Astel Naturalborn of the Void",
+    "Astel, Naturalborn of the Void"
+   ],
+   "wikiSection": "Lake of Rot",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Astel%2C_Naturalborn_of_the_Void"
+   ],
+   "wikiRevision": 80960,
+   "runes": 80000,
+   "hp": 11170,
+   "drops": [
+    "Remembrance of the Naturalborn"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12030390",
+   "flag": 12030390,
+   "name": "Crucible Knight Siluria",
+   "region": "Underground",
+   "area": "Deeproot Depths",
+   "location": "Deeproot Depths",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Crucible Knight",
+    "Crucible Knight Siluria"
+   ],
+   "wikiSection": "Deeproot Depths",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Crucible_Knight_Siluria"
+   ],
+   "wikiRevision": 86137,
+   "runes": 25000,
+   "hp": 4606,
+   "drops": [
+    "Siluria's Tree"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-12010850",
+   "flag": 12010850,
+   "name": "Dragonkin Soldier",
+   "region": "Underground",
+   "area": "Lake of Rot",
+   "location": "Lake of Rot",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dragonkin Soldier (Lake of Rot)"
+   ],
+   "wikiSection": "Lake of Rot",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dragonkin_Soldier#Lake_of_Rot"
+   ],
+   "wikiRevision": 83573,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-12020830",
+   "flag": 12020830,
+   "name": "Dragonkin Soldier",
+   "region": "Underground",
+   "area": "Siofra River",
+   "location": "Siofra River",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dragonkin Soldier (Siofra River)",
+    "Dragonkin Soldier of Nokron"
+   ],
+   "wikiSection": "Siofra River",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dragonkin_Soldier"
+   ],
+   "wikiRevision": 83573,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-12010800",
+   "flag": 12010800,
+   "name": "Dragonkin Soldier of Nokstella",
+   "region": "Underground",
+   "area": "Ainsel River",
+   "location": "Ainsel River",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dragonkin Soldier of Nokstella"
+   ],
+   "wikiSection": "Ainsel River",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dragonkin_Soldier"
+   ],
+   "wikiRevision": 83573,
+   "runes": 12000,
+   "hp": 4372,
+   "drops": [
+    "Frozen Lightning Spear"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12030800",
+   "flag": 12030800,
+   "name": "Fia's Champions",
+   "region": "Underground",
+   "area": "Deeproot Depths",
+   "location": "Deeproot Depths",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fia's Champion",
+    "Fia's Champions"
+   ],
+   "wikiSection": "Deeproot Depths",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fia%27s_Champions"
+   ],
+   "wikiRevision": 83784,
+   "runes": 40000,
+   "drops": [
+    "Fia's Mist"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-12030850",
+   "flag": 12030850,
+   "name": "Lichdragon Fortissax",
+   "region": "Underground",
+   "area": "Deeproot Depths",
+   "location": "Deeproot Depths",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Lichdragon Fortissax"
+   ],
+   "wikiSection": "Deeproot Depths",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Lichdragon_Fortissax"
+   ],
+   "wikiRevision": 83546,
+   "runes": 90000,
+   "hp": 12903,
+   "drops": [
+    "Remembrance of the Lichdragon"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12020850",
+   "flag": 12020850,
+   "name": "Mimic Tear",
+   "region": "Underground",
+   "area": "Nokron, Eternal City",
+   "location": "Nokron, Eternal City",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Mimic Tear"
+   ],
+   "wikiSection": "Nokron, Eternal City",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mimic_Tear"
+   ],
+   "wikiRevision": 83404,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12050800",
+   "flag": 12050800,
+   "name": "Mohg, Lord of Blood",
+   "region": "Underground",
+   "area": "Mohgwyn Palace",
+   "location": "Mohgwyn Palace",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Mohg Lord of Blood",
+    "Mohg, Lord of Blood"
+   ],
+   "wikiSection": "Mohgwyn Palace",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Mohg%2C_Lord_of_Blood"
+   ],
+   "wikiRevision": 85013,
+   "runes": 420000,
+   "hp": 18389,
+   "drops": [
+    "Remembrance of the Blood Lord",
+    "Mohg's Great Rune"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": true,
+   "achievement": true
+  },
+  {
+   "id": "boss-12090800",
+   "flag": 12090800,
+   "name": "Regal Ancestor Spirit",
+   "region": "Underground",
+   "area": "Nokron, Eternal City",
+   "location": "Nokron Eternal City",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Regal Ancestor Spirit"
+   ],
+   "wikiSection": "Nokron, Eternal City",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Regal_Ancestor_Spirit"
+   ],
+   "wikiRevision": 85087,
+   "runes": 24000,
+   "hp": 6301,
+   "drops": [
+    "Remembrance of the Regal Ancestor"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-12020800",
+   "flag": 12020800,
+   "name": "Valiant Gargoyle & Valiant Gargoyle (Twinblade)",
+   "region": "Underground",
+   "area": "Nokron, Eternal City",
+   "location": "Siofra Acqueduct",
+   "site": "Legacy dungeon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Valiant Gargoyle & Valiant Gargoyle (Twinblade)",
+    "Valiant Gargoyles"
+   ],
+   "wikiSection": "Nokron, Eternal City",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Valiant_Gargoyle",
+    "https://eldenring.fandom.com/wiki/Valiant_Gargoyle#Siofra_Acqueduct"
+   ],
+   "wikiRevision": 83651,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-1042330800",
+   "flag": 1042330800,
+   "name": "Ancient Hero of Zamor",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Weeping Evergaol",
+   "site": "Evergaol",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Hero of Zamor",
+    "Ancient Hero of Zamor (Weeping Peninsula)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor#Weeping_Peninsula"
+   ],
+   "wikiRevision": 65757,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30000800",
+   "flag": 30000800,
+   "name": "Cemetery Shade",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Tombsward Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Cemetery Shade",
+    "Cemetery Shade (Weeping Peninsula)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Cemetery_Shade#Weeping_Peninsula"
+   ],
+   "wikiRevision": 85525,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1044320800",
+   "flag": 1044320800,
+   "name": "Deathbird",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Castle Morne Approach North",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird",
+    "Deathbird",
+    "Deathbird (Weeping Peninsula)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Deathbird#Weeping_Peninsula"
+   ],
+   "wikiRevision": 84649,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1043330800",
+   "flag": 1043330800,
+   "name": "Erdtree Avatar",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Minor Erdtree",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Avatar",
+    "Erdtree Avatar (Weeping Peninsula)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Avatar#Weeping_Peninsula"
+   ],
+   "wikiRevision": 68269,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-30010800",
+   "flag": 30010800,
+   "name": "Erdtree Burial Watchdog",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Impaler's Catacombs",
+   "site": "Catacombs",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Erdtree Burial Watchdog",
+    "Erdtree Burial Watchdog (Impaler's Catacombs)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Erdtree_Burial_Watchdog#Impaler's_Catacombs"
+   ],
+   "wikiRevision": 82747,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1043300800",
+   "flag": 1043300800,
+   "name": "Leonine Misbegotten",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Morne Moangrave",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Leonine Misbegotten"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Leonine_Misbegotten"
+   ],
+   "wikiRevision": 79314,
+   "runes": 3800,
+   "hp": 2199,
+   "drops": [
+    "Grafted Blade Greatsword"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": true
+  },
+  {
+   "id": "boss-31020800",
+   "flag": 31020800,
+   "name": "Miranda Blossom",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Tombsward Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Miranda the Blighted Bloom"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Miranda_Blossom"
+   ],
+   "wikiRevision": 81770,
+   "runes": 2100,
+   "hp": 2483,
+   "drops": [
+    "Viridian Amber Medallion"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-1044320850",
+   "flag": 1044320850,
+   "name": "Night's Cavalry",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Weeping Peninsula",
+   "site": "Field",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Night's Cavalry",
+    "Night's Cavalry (Weeping Peninsula)"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Night%27s_Cavalry#Weeping_Peninsula"
+   ],
+   "wikiRevision": 77848,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-31010800",
+   "flag": 31010800,
+   "name": "Runebear",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Earthbore Cave",
+   "site": "Cave",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Runebear"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Runebear"
+   ],
+   "wikiRevision": 81772,
+   "runes": 6629,
+   "hp": 17288,
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-32000800",
+   "flag": 32000800,
+   "name": "Scaly Misbegotten",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "location": "Morne Tunnel",
+   "site": "Tunnel",
+   "dlc": false,
+   "sources": [
+    "cybergiant7",
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Scaly Misbegotten"
+   ],
+   "wikiSection": "Weeping Peninsula",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Misbegotten"
+   ],
+   "wikiRevision": 83905,
+   "runes": 2000,
+   "hp": 1360,
+   "drops": [
+    "Rusted Anchor"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2052430800",
+   "flag": 2052430800,
+   "name": "Jori, Elder Inquisitor",
+   "region": "Abyssal Woods",
+   "area": "Abyssal Woods",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Jori, Elder Inquisitor",
+    "Jori, the Elder Inquisitor"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Jori%2C_Elder_Inquisitor"
+   ],
+   "wikiRevision": 77418,
+   "runes": 260000,
+   "hp": 30506,
+   "drops": [
+    "Barbed Staff-Spear"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-28000800",
+   "flag": 28000800,
+   "name": "Midra, Lord of Frenzied Flame",
+   "region": "Abyssal Woods",
+   "area": "Abyssal Woods",
+   "location": "Midra's Manse",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Midra, Lord of Frenzied Flame"
+   ],
+   "wikiSection": "Abyssal Woods",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Midra%2C_Lord_of_Frenzied_Flame"
+   ],
+   "wikiRevision": 85157,
+   "runes": 410000,
+   "hp": 47171,
+   "drops": [
+    "Remembrance of the Lord of Frenzied Flame"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2046380800",
+   "flag": 2046380800,
+   "name": "Dancer of Ranah",
+   "region": "Cerulean Coast",
+   "area": "Cerulean Coast",
+   "location": "Cerulean Coast",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dancer of Ranah"
+   ],
+   "wikiSection": "Cerulean Coast",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dancer_of_Ranah"
+   ],
+   "wikiRevision": 79753,
+   "runes": 88000,
+   "hp": 14046,
+   "drops": [
+    "Dancer's Set",
+    "Dancing Blade of Ranah"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2046400800",
+   "flag": 2046400800,
+   "name": "Demi-Human Queen Marigga",
+   "region": "Cerulean Coast",
+   "area": "Cerulean Coast",
+   "location": "Cerulean Coast",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Queen Marigga"
+   ],
+   "wikiSection": "Cerulean Coast",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Queen_Marigga"
+   ],
+   "wikiRevision": 55108,
+   "runes": 100000,
+   "hp": 9793,
+   "drops": [
+    "Star-Lined Sword"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2048380850",
+   "flag": 2048380850,
+   "name": "Ghostflame Dragon",
+   "region": "Cerulean Coast",
+   "area": "Cerulean Coast",
+   "location": "Cerulean Coast",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ghostflame Dragon"
+   ],
+   "wikiSection": "Cerulean Coast",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ghostflame_Dragon#Cerulean_Coast"
+   ],
+   "wikiRevision": 61287,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-22000800",
+   "flag": 22000800,
+   "name": "Putrescent Knight",
+   "region": "Cerulean Coast",
+   "area": "Cerulean Coast",
+   "location": "Stone Coffin Fissure",
+   "site": "Dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Putrescent Knight"
+   ],
+   "wikiSection": "Stone Coffin Fissure",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Putrescent_Knight"
+   ],
+   "wikiRevision": 82962,
+   "runes": 220000,
+   "hp": 20612,
+   "drops": [
+    "Remembrance of Putrescence"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-20010800",
+   "flag": 20010800,
+   "name": "Promised Consort Radahn / Radahn, Consort of Miquella",
+   "region": "Enir-Ilim",
+   "area": "Enir-Ilim",
+   "location": "Enir-Ilim",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Promised Consort Radahn"
+   ],
+   "wikiSection": "Enir-Ilim",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Starscourge_Radahn",
+    "https://eldenring.fandom.com/wiki/Starscourge_Radahn"
+   ],
+   "wikiRevision": 85725,
+   "runes": 500000,
+   "hp": 46134,
+   "drops": [
+    "Remembrance of a God and a Lord",
+    "Circlet of Light"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2047390800",
+   "flag": 2047390800,
+   "name": "Death Rite Bird",
+   "region": "Gravesite Plain",
+   "area": "Charo's Hidden Grave",
+   "location": "Charo's Hidden Grave",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Rite Bird"
+   ],
+   "wikiSection": "Charo's Hidden Grave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Rite_Bird#Charo's_Hidden_Grave"
+   ],
+   "wikiRevision": 85625,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-41020800",
+   "flag": 41020800,
+   "name": "Lamenter",
+   "region": "Gravesite Plain",
+   "area": "Charo's Hidden Grave",
+   "location": "Lamenter's Gaol",
+   "site": "Gaol",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Lamenter"
+   ],
+   "wikiSection": "Charo's Hidden Grave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Lamenter"
+   ],
+   "wikiRevision": 79756,
+   "runes": 160000,
+   "hp": 12249,
+   "drops": [
+    "Lamenter's Mask"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-43010800",
+   "flag": 43010800,
+   "name": "Ancient Dragon-Man",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Dragon's Pit",
+   "site": "Cave",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Dragon-Man",
+    "Ancient Dragon-man"
+   ],
+   "wikiSection": "Foot of the Jagged Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Dragon-Man"
+   ],
+   "wikiRevision": 83575,
+   "runes": 130000,
+   "hp": 19097,
+   "drops": [
+    "Dragon-Hunter's Great Katana"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-43000800",
+   "flag": 43000800,
+   "name": "Chief Bloodfiend",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Rivermouth Cave",
+   "site": "Cave",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Chief Bloodfiend"
+   ],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Chief_Bloodfiend"
+   ],
+   "wikiRevision": 55097,
+   "runes": 80000,
+   "hp": 10974,
+   "drops": [
+    "Bloodfiend Hexer's Ashes"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-40000800",
+   "flag": 40000800,
+   "name": "Death Knight",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Fog Rift Catacombs",
+   "site": "Catacombs",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Knight"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Knight#Fog_Rift_Catacombs"
+   ],
+   "wikiRevision": 66267,
+   "runes": 100000,
+   "hp": 19285,
+   "drops": [
+    "Death Knight's Twin Axes",
+    "Crimson Amber Medallion +3"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-41000800",
+   "flag": 41000800,
+   "name": "Demi-Human Swordmaster Onze",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Belurat Gaol",
+   "site": "Gaol",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Demi-Human Swordmaster Onze"
+   ],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Demi-Human_Swordmaster_Onze"
+   ],
+   "wikiRevision": 83913,
+   "runes": 80000,
+   "hp": 7441,
+   "drops": [
+    "Demi-Human Swordsman Yosh"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-20000800",
+   "flag": 20000800,
+   "name": "Divine Beast Dancing Lion",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Belurat, Tower Settlement",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Divine Beast Dancing Lion"
+   ],
+   "wikiSection": "Belurat, Tower Settlement",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Divine_Beast_Dancing_Lion"
+   ],
+   "wikiRevision": 85070,
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2045440800",
+   "flag": 2045440800,
+   "name": "Ghostflame Dragon",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Gravesite Plain",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ghostflame Dragon"
+   ],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ghostflame_Dragon"
+   ],
+   "wikiRevision": 61287,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2046410800",
+   "flag": 2046410800,
+   "name": "Knight of the Solitary Gaol",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Gravesite Plain",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Knight of the Solitary Gaol"
+   ],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Knight_of_the_Solitary_Gaol"
+   ],
+   "wikiRevision": 83736,
+   "runes": 70000,
+   "hp": 14129,
+   "drops": [
+    "Greatsword of Solitude",
+    "Solitude set"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2046450800",
+   "flag": 2046450800,
+   "name": "Red Bear",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Gravesite Plain",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Red Bear"
+   ],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Red_Bear"
+   ],
+   "wikiRevision": 83580,
+   "runes": 80000,
+   "hp": 16365,
+   "drops": [
+    "Red Bear's Claw",
+    "Iron Rivet set"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2048440800",
+   "flag": 2048440800,
+   "name": "Rellana, Twin Moon Knight",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Castle Ensis",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Rellana, Twin Moon Knight"
+   ],
+   "wikiSection": "Castle Ensis",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Rellana%2C_Twin_Moon_Knight"
+   ],
+   "wikiRevision": 77474,
+   "runes": 240000,
+   "hp": 29723,
+   "drops": [
+    "Remembrance of the Twin Moon Knight"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2054390850",
+   "flag": 2054390850,
+   "name": "Ancient Dragon Senessax",
+   "region": "Jagged Peak",
+   "area": "Jagged Peak",
+   "location": "Jagged Peak",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ancient Dragon Senessax"
+   ],
+   "wikiSection": "Jagged Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ancient_Dragon_Senessax"
+   ],
+   "wikiRevision": 83704,
+   "runes": 200000,
+   "hp": 45551,
+   "drops": [
+    "Ancient Dragon Smithing Stone",
+    "Somber Ancient Dragon Smithing Stone"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2054390800",
+   "flag": 2054390800,
+   "name": "Bayle the Dread",
+   "region": "Jagged Peak",
+   "area": "Jagged Peak",
+   "location": "Jagged Peak",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Bayle the Dread",
+    "Bayle, the Dread"
+   ],
+   "wikiSection": "Jagged Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Bayle_the_Dread"
+   ],
+   "wikiRevision": 85797,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049410800",
+   "flag": 2049410800,
+   "name": "Jagged Peak Drake",
+   "region": "Jagged Peak",
+   "area": "Jagged Peak",
+   "location": "Jagged Peak",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga"
+   ],
+   "verification": "game-flag",
+   "gameNames": [
+    "Jagged Peak Drake",
+    "Jagged Peak Drake (Solo)"
+   ],
+   "wiki": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2052400800",
+   "flag": 2052400800,
+   "name": "Jagged Peak Drake (duo)",
+   "region": "Jagged Peak",
+   "area": "Jagged Peak",
+   "location": "Foot of the Jagged Peak",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Jagged Peak Drake (Duo)",
+    "Jagged Peak Drake Duo"
+   ],
+   "wikiSection": "Foot of the Jagged Peak",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Jagged_Peak_Drake"
+   ],
+   "wikiRevision": 61279,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2046460800",
+   "flag": 2046460800,
+   "name": "Divine Beast Dancing Lion",
+   "region": "Rauh Base",
+   "area": "Ancient Ruins of Rauh",
+   "location": "Ancient Ruins of Rauh",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Divine Beast Dancing Lion"
+   ],
+   "wikiSection": "Ancient Ruins of Rauh",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Divine_Beast_Dancing_Lion#Ancient_Ruins_of_Rauh"
+   ],
+   "wikiRevision": 85070,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2044450800",
+   "flag": 2044450800,
+   "name": "Romina, Saint of the Bud",
+   "region": "Rauh Base",
+   "area": "Ancient Ruins of Rauh",
+   "location": "Ancient Ruins of Rauh",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Romina, Saint of the Bud"
+   ],
+   "wikiSection": "Ancient Ruins of Rauh",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Romina%2C_Saint_of_the_Bud"
+   ],
+   "wikiRevision": 85069,
+   "runes": 380000,
+   "hp": 35798,
+   "drops": [
+    "Remembrance of the Saint of the Bud"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-40010800",
+   "flag": 40010800,
+   "name": "Death Knight",
+   "region": "Rauh Base",
+   "area": "Rauh Base",
+   "location": "Scorpion River Catacombs",
+   "site": "Catacombs",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Death Knight"
+   ],
+   "wikiSection": "Rauh Base",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Death_Knight#Scorpion_River_Catacombs"
+   ],
+   "wikiRevision": 66267,
+   "runes": 130000,
+   "hp": 24080,
+   "drops": [
+    "Death Knight's Longhaft Axe",
+    "Cerulean Amber Medallion +3"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2044470800",
+   "flag": 2044470800,
+   "name": "Rugalea the Great Red Bear",
+   "region": "Rauh Base",
+   "area": "Rauh Base",
+   "location": "Rauh Base",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Rugalea the Great Red Bear"
+   ],
+   "wikiSection": "Rauh Base",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Rugalea_the_Great_Red_Bear"
+   ],
+   "wikiRevision": 55244,
+   "runes": 210000,
+   "hp": 30535,
+   "drops": [
+    "Roar of Rugalea"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049430850",
+   "flag": 2049430850,
+   "name": "Black Knight Edredd",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knight Edredd",
+    "Black Knight Edreed"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knight_Edredd"
+   ],
+   "wikiRevision": 64624,
+   "runes": 80000,
+   "hp": 9792,
+   "drops": [
+    "Ash of War: Aspects of the Crucible: Wings"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2047450800",
+   "flag": 2047450800,
+   "name": "Black Knight Garrew",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Black Knight Garrew"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Black_Knight_Garrew"
+   ],
+   "wikiRevision": 64626,
+   "runes": 80000,
+   "hp": 9792,
+   "drops": [
+    "Black Steel Greatshield"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2051450800",
+   "flag": 2051450800,
+   "name": "Count Ymir, Mother of Fingers",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Count Ymir, Mother of Fingers"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Count_Ymir"
+   ],
+   "wikiRevision": 83348,
+   "runes": 210000,
+   "hp": 11147,
+   "drops": [
+    "High Priest Set",
+    "Maternal Staff",
+    "Ymir's Bell Bearing"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-41010800",
+   "flag": 41010800,
+   "name": "Curseblade Labirith",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Bonny Gaol",
+   "site": "Gaol",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Curseblade Labirith"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Curseblade_Labirith"
+   ],
+   "wikiRevision": 77511,
+   "runes": 100000,
+   "hp": 8426,
+   "drops": [
+    "Curseblade Meera"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-25000800",
+   "flag": 25000800,
+   "name": "Metyr, Mother of Fingers",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Finger Birthing Grounds",
+   "site": "Dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Metyr, Mother of Fingers"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Metyr%2C_Mother_of_Fingers"
+   ],
+   "wikiRevision": 86077,
+   "runes": 420000,
+   "hp": 43296,
+   "drops": [
+    "Remembrance of the Mother of Fingers"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049440800",
+   "flag": 2049440800,
+   "name": "Dryleaf Dane",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Dryleaf Dane"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Dryleaf_Dane"
+   ],
+   "wikiRevision": 84631,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049430800",
+   "flag": 2049430800,
+   "name": "Ghostflame Dragon",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Moorth Highway",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ghostflame Dragon"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ghostflame_Dragon#Scadu_Altus"
+   ],
+   "wikiRevision": 61287,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2051440800",
+   "flag": 2051440800,
+   "name": "Rakshasa",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Rakshasa"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Rakshasa"
+   ],
+   "wikiRevision": 80000,
+   "runes": 90000,
+   "hp": 20235,
+   "drops": [
+    "Rakshasa's Great Katana",
+    "Rakshasa's Set"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049450800",
+   "flag": 2049450800,
+   "name": "Ralva the Great Red Bear",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "location": "Scadu Altus",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Ralva the Great Red Bear"
+   ],
+   "wikiSection": "Scadu Altus",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Ralva_the_Great_Red_Bear"
+   ],
+   "wikiRevision": 63910,
+   "runes": 180000,
+   "hp": 29606,
+   "drops": [
+    "Pelt of Ralva"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2049480800",
+   "flag": 2049480800,
+   "name": "Commander Gaius",
+   "region": "Scadu Altus",
+   "area": "Scaduview",
+   "location": "Scaduview",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Commander Gaius"
+   ],
+   "wikiSection": "Scaduview",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Commander_Gaius"
+   ],
+   "wikiRevision": 83577,
+   "runes": 230000,
+   "hp": 33871,
+   "drops": [
+    "Remembrance of the Wild Boar Rider"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2052480800",
+   "flag": 2052480800,
+   "name": "Fallingstar Beast",
+   "region": "Scadu Altus",
+   "area": "Scaduview",
+   "location": "Finger Ruins",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Fallingstar Beast"
+   ],
+   "wikiSection": "Scaduview",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Fallingstar_Beast#Scaduview"
+   ],
+   "wikiRevision": 81774,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2050470800",
+   "flag": 2050470800,
+   "name": "Tree Sentinel (Ambush)",
+   "region": "Scadu Altus",
+   "area": "Scaduview",
+   "location": "Hinterland",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga"
+   ],
+   "verification": "game-flag",
+   "gameNames": [
+    "Tree Sentinel (Ambush)",
+    "Tree Sentinel - Torch"
+   ],
+   "wiki": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2050480860",
+   "flag": 2050480860,
+   "name": "Tree Sentinel",
+   "region": "Scadu Altus",
+   "area": "Scaduview",
+   "location": "Hinterland",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Tree Sentinel",
+    "Tree Sentinel (Exposed)"
+   ],
+   "wikiSection": "Scaduview",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tree_Sentinel#Scaduview"
+   ],
+   "wikiRevision": 77916,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-21000850",
+   "flag": 21000850,
+   "name": "Golden Hippopotamus",
+   "region": "Scadu Altus",
+   "area": "Shadow Keep",
+   "location": "Shadow Keep",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Golden Hippopotamus"
+   ],
+   "wikiSection": "Shadow Keep",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Golden_Hippopotamus"
+   ],
+   "wikiRevision": 65065,
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-21010800",
+   "flag": 21010800,
+   "name": "Messmer the Impaler / Base Serpent Messmer",
+   "region": "Scadu Altus",
+   "area": "Shadow Keep",
+   "location": "Specimen Storehouse",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Messmer the Impaler"
+   ],
+   "wikiSection": "Shadow Keep",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Messmer_the_Impaler",
+    "https://eldenring.fandom.com/wiki/Messmer_the_Impaler"
+   ],
+   "wikiRevision": 85071,
+   "runes": 400000,
+   "hp": 38981,
+   "drops": [
+    "Remembrance of the Impaler",
+    "Messmer's Kindling"
+   ],
+   "enrichment": "fandom-infobox",
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-2050480800",
+   "flag": 2050480800,
+   "name": "Scadutree Avatar",
+   "region": "Scadu Altus",
+   "area": "Shadow Keep",
+   "location": "Scaduview",
+   "site": "Legacy dungeon",
+   "dlc": true,
+   "sources": [
+    "gamearea",
+    "tga",
+    "fandom-list"
+   ],
+   "verification": "game-flag+wiki",
+   "gameNames": [
+    "Scadutree Avatar"
+   ],
+   "wikiSection": "Scaduview",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Scadutree_Avatar"
+   ],
+   "wikiRevision": 80923,
+   "remembrance": true,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scorched-ruins",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Scorched Ruins",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 9524,
+   "hp": 90200,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ellac-river",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Ellac River",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 10238,
+   "hp": 124000,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scadu-altus-west",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Scadu Altus, West",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 10714,
+   "hp": 128400,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ruins-of-unte-x2-one-must-be-awakened",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Ruins of Unte x2 (one must be awakened)",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 14060,
+   "hp": 151200,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ancient-ruins-of-rauh-west",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Ancient Ruins of Rauh, west",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 14921,
+   "hp": 210500,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-charos-hidden-grave",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Charo's Hidden Grave",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 10857,
+   "hp": 137600,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scadu-altus-north-of-bonny-village",
+   "flag": null,
+   "name": "Furnace Golem",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "location": "Scadu Altus (north of Bonny Village)",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Gravesite Plain",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Furnace_Golem"
+   ],
+   "wikiRevision": 83287,
+   "runes": 10714,
+   "hp": 128400,
+   "enrichment": "fandom-location-row",
+   "drops": [],
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  },
+  {
+   "id": "boss-wiki-tibia-mariner-charos-hidden-grave",
+   "flag": null,
+   "name": "Tibia Mariner",
+   "region": "Gravesite Plain",
+   "area": "Charo's Hidden Grave",
+   "location": "Charo's Hidden Grave",
+   "site": "Field",
+   "dlc": true,
+   "sources": [
+    "fandom-list"
+   ],
+   "verification": "wiki-only",
+   "gameNames": [],
+   "wikiSection": "Charo's Hidden Grave",
+   "wiki": [
+    "https://eldenring.fandom.com/wiki/Tibia_Mariner#Charo's_Hidden_Grave"
+   ],
+   "wikiRevision": 80361,
+   "runes": 9959,
+   "hp": 20618,
+   "drops": [
+    "Tibia's Cookbook"
+   ],
+   "enrichment": "fandom-location-row",
+   "remembrance": false,
+   "shardbearer": false,
+   "achievement": false
+  }
+ ]
+}

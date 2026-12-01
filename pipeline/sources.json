@@ -1,0 +1,58 @@
+{
+  "git": {
+    "cybergiant7": {
+      "url": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git",
+      "commit": "be4060d21f4d88bb437bedf76c2a1b06a62590ac",
+      "license": "MIT (c) 2022 Leonardo Dessì",
+      "redistribute": true,
+      "paths": ["assets/json"],
+      "use": "Game item/flag IDs for weapons, armor, talismans, ashes of war, spirit ashes, spells, gestures, cookbooks, graces, bell bearings, whetblades, crystal tears, tools, boss-defeat flags"
+    },
+    "gobluebro": {
+      "url": "https://github.com/Gobluebro/Elden-Ring-Checklist.git",
+      "commit": "4682d46f1edb2f54942af7b9f94efa8bade5ef00",
+      "license": "MIT (c) 2022 Griffin Strayer",
+      "redistribute": true,
+      "paths": ["data/lists"],
+      "use": "Achievements, quest steps, cross-check lists"
+    },
+    "paramdex": {
+      "url": "https://github.com/soulsmods/Paramdex.git",
+      "commit": "ff7245e524329bc3eab00036723d2bd53384cedf",
+      "license": "No license file. Community-assigned param row names.",
+      "redistribute": false,
+      "paths": ["ER/Names"],
+      "use": "Audit only: GameAreaParam boss-arena row IDs (game's own boss registry)"
+    },
+    "tga": {
+      "url": "https://github.com/The-Grand-Archives/Elden-Ring-CT-TGA.git",
+      "commit": "393c439e72ad48128efdc5e30fc3feb4bfbd210f",
+      "license": "No license file.",
+      "redistribute": false,
+      "paths": ["CheatTable/CheatEntries/Open - The Grand Archives - Elden Ring/Event Flags/Event Flag Manager"],
+      "use": "Audit only: boss-defeat flag registry by region"
+    },
+    "carian": {
+      "url": "https://github.com/AsteriskAmpersand/Carian-Archive.git",
+      "commit": "e834a997df93d42726b7ad97d9deaa36b6a3f533",
+      "license": "Game text dump (FromSoftware). No license file.",
+      "redistribute": false,
+      "paths": ["GameText/GR/data/INTERROOT_win64/msg/engUS"],
+      "use": "Audit only: verify base-game item names against in-game text"
+    },
+    "impalers": {
+      "url": "https://github.com/ividyon/Impalers-Archive.git",
+      "commit": "23fdb0e125ed27266b1fd82446c17d687ffcd15a",
+      "license": "Game text dump (FromSoftware). No license file.",
+      "redistribute": false,
+      "paths": ["GameText/GR/data/INTERROOT_win64/msg/engUS"],
+      "use": "Audit only: verify DLC item names against in-game text"
+    }
+  },
+  "fandom": {
+    "api": "https://eldenring.fandom.com/api.php",
+    "license": "CC BY-SA 3.0 (https://www.fandom.com/licensing)",
+    "redistribute": true,
+    "attribution": "Elden Ring Wiki on Fandom contributors"
+  }
+}

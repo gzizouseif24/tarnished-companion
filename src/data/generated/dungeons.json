@@ -1,0 +1,1884 @@
+{
+ "meta": {
+  "dataset": "dungeons",
+  "generated": "2026-12-01T13:15:31Z",
+  "sources": {
+   "game": "In-game place-name table (map IDs m10–m43, evergaol names)",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — dungeon categories"
+  },
+  "license": "Dungeon names/map IDs are factual game identifiers; wiki links CC BY-SA 3.0."
+ },
+ "records": [
+  {
+   "id": "dungeon-auriza-side-tomb",
+   "name": "Auriza Side Tomb",
+   "type": "Catacombs",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30130800"
+   ],
+   "map": "m30_13",
+   "wiki": "https://eldenring.fandom.com/wiki/Auriza_Side_Tomb"
+  },
+  {
+   "id": "dungeon-unsightly-catacombs",
+   "name": "Unsightly Catacombs",
+   "type": "Catacombs",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30120800"
+   ],
+   "map": "m30_12",
+   "wiki": "https://eldenring.fandom.com/wiki/Unsightly_Catacombs"
+  },
+  {
+   "id": "dungeon-perfumers-grotto",
+   "name": "Perfumer's Grotto",
+   "type": "Cave",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31180800"
+   ],
+   "map": "m31_18",
+   "wiki": "https://eldenring.fandom.com/wiki/Perfumer%27s_Grotto"
+  },
+  {
+   "id": "dungeon-sages-cave",
+   "name": "Sage's Cave",
+   "type": "Cave",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31190800",
+    "boss-31190850"
+   ],
+   "map": "m31_19",
+   "wiki": "https://eldenring.fandom.com/wiki/Sage%27s_Cave"
+  },
+  {
+   "id": "dungeon-divine-tower-of-west-altus",
+   "name": "Divine Tower of West Altus",
+   "type": "Divine Tower",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-34120800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_West_Altus"
+  },
+  {
+   "id": "dungeon-golden-lineage-evergaol",
+   "name": "Golden Lineage Evergaol",
+   "type": "Evergaol",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1039500800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Golden_Lineage_Evergaol"
+  },
+  {
+   "id": "dungeon-auriza-heros-grave",
+   "name": "Auriza Hero's Grave",
+   "type": "Hero's Grave",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30100800"
+   ],
+   "map": "m30_10",
+   "wiki": "https://eldenring.fandom.com/wiki/Auriza_Hero%27s_Grave"
+  },
+  {
+   "id": "dungeon-sainted-heros-grave",
+   "name": "Sainted Hero's Grave",
+   "type": "Hero's Grave",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30080800"
+   ],
+   "map": "m30_08",
+   "wiki": "https://eldenring.fandom.com/wiki/Sainted_Hero%27s_Grave"
+  },
+  {
+   "id": "dungeon-altus-tunnel",
+   "name": "Altus Tunnel",
+   "type": "Tunnel",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32050800"
+   ],
+   "map": "m32_05",
+   "wiki": "https://eldenring.fandom.com/wiki/Altus_Tunnel"
+  },
+  {
+   "id": "dungeon-old-altus-tunnel",
+   "name": "Old Altus Tunnel",
+   "type": "Tunnel",
+   "region": "Altus Plateau",
+   "area": "Altus Plateau",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32040800"
+   ],
+   "map": "m32_04",
+   "wiki": "https://eldenring.fandom.com/wiki/Old_Altus_Tunnel"
+  },
+  {
+   "id": "dungeon-sealed-tunnel",
+   "name": "Sealed Tunnel",
+   "type": "Tunnel",
+   "region": "Altus Plateau",
+   "area": "Capital Outskirts",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m34_12",
+   "wiki": "https://eldenring.fandom.com/wiki/Sealed_Tunnel"
+  },
+  {
+   "id": "dungeon-caelid-catacombs",
+   "name": "Caelid Catacombs",
+   "type": "Catacombs",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30150800"
+   ],
+   "map": "m30_15",
+   "wiki": "https://eldenring.fandom.com/wiki/Caelid_Catacombs"
+  },
+  {
+   "id": "dungeon-minor-erdtree-catacombs",
+   "name": "Minor Erdtree Catacombs",
+   "type": "Catacombs",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30140800"
+   ],
+   "map": "m30_14",
+   "wiki": "https://eldenring.fandom.com/wiki/Minor_Erdtree_Catacombs"
+  },
+  {
+   "id": "dungeon-war-dead-catacombs",
+   "name": "War-Dead Catacombs",
+   "type": "Catacombs",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30160800"
+   ],
+   "map": "m30_16",
+   "wiki": "https://eldenring.fandom.com/wiki/War-Dead_Catacombs"
+  },
+  {
+   "id": "dungeon-abandoned-cave",
+   "name": "Abandoned Cave",
+   "type": "Cave",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31200800"
+   ],
+   "map": "m31_20",
+   "wiki": "https://eldenring.fandom.com/wiki/Abandoned_Cave"
+  },
+  {
+   "id": "dungeon-dragonbarrow-cave",
+   "name": "Dragonbarrow Cave",
+   "type": "Cave",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31100800"
+   ],
+   "map": "m31_10",
+   "wiki": "https://eldenring.fandom.com/wiki/Dragonbarrow_Cave"
+  },
+  {
+   "id": "dungeon-gaol-cave",
+   "name": "Gaol Cave",
+   "type": "Cave",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31210800"
+   ],
+   "map": "m31_21",
+   "wiki": "https://eldenring.fandom.com/wiki/Gaol_Cave"
+  },
+  {
+   "id": "dungeon-sellia-hideaway",
+   "name": "Sellia Hideaway",
+   "type": "Cave",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31110800"
+   ],
+   "map": "m31_11",
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Hideaway"
+  },
+  {
+   "id": "dungeon-divine-tower-of-caelid",
+   "name": "Divine Tower of Caelid",
+   "type": "Divine Tower",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-34130800"
+   ],
+   "map": "m34_13",
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Caelid"
+  },
+  {
+   "id": "dungeon-isolated-divine-tower",
+   "name": "Isolated Divine Tower",
+   "type": "Divine Tower",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m34_15",
+   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Divine_Tower"
+  },
+  {
+   "id": "dungeon-sellia-evergaol",
+   "name": "Sellia Evergaol",
+   "type": "Evergaol",
+   "region": "Caelid",
+   "area": "Greyoll's Dragonbarrow",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Evergaol"
+  },
+  {
+   "id": "dungeon-gael-tunnel",
+   "name": "Gael Tunnel",
+   "type": "Tunnel",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32070800"
+   ],
+   "map": "m32_07",
+   "wiki": "https://eldenring.fandom.com/wiki/Gael_Tunnel"
+  },
+  {
+   "id": "dungeon-sellia-crystal-tunnel",
+   "name": "Sellia Crystal Tunnel",
+   "type": "Tunnel",
+   "region": "Caelid",
+   "area": "Caelid",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32080800"
+   ],
+   "map": "m32_08",
+   "wiki": "https://eldenring.fandom.com/wiki/Sellia_Crystal_Tunnel"
+  },
+  {
+   "id": "dungeon-consecrated-snowfield-catacombs",
+   "name": "Consecrated Snowfield Catacombs",
+   "type": "Catacombs",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30190800"
+   ],
+   "map": "m30_19",
+   "wiki": "https://eldenring.fandom.com/wiki/Consecrated_Snowfield_Catacombs"
+  },
+  {
+   "id": "dungeon-cave-of-the-forlorn",
+   "name": "Cave of the Forlorn",
+   "type": "Cave",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31120800"
+   ],
+   "map": "m31_12",
+   "wiki": "https://eldenring.fandom.com/wiki/Cave_of_the_Forlorn"
+  },
+  {
+   "id": "dungeon-yelough-anix-tunnel",
+   "name": "Yelough Anix Tunnel",
+   "type": "Tunnel",
+   "region": "Consecrated Snowfield",
+   "area": "Consecrated Snowfield",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32110800"
+   ],
+   "map": "m32_11",
+   "wiki": "https://eldenring.fandom.com/wiki/Yelough_Anix_Tunnel"
+  },
+  {
+   "id": "dungeon-crumbling-farum-azula",
+   "name": "Crumbling Farum Azula",
+   "type": "Legacy dungeon",
+   "region": "Crumbling Farum Azula",
+   "area": "Crumbling Farum Azula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-13000830",
+    "boss-13000850",
+    "boss-13000800"
+   ],
+   "map": "m13_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Crumbling_Farum_Azula"
+  },
+  {
+   "id": "dungeon-leyndell-catacombs",
+   "name": "Leyndell Catacombs",
+   "type": "Catacombs",
+   "region": "Leyndell",
+   "area": "Subterranean Shunning-Grounds",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Leyndell_Catacombs"
+  },
+  {
+   "id": "dungeon-leyndell-ashen-capital",
+   "name": "Leyndell, Ashen Capital",
+   "type": "Legacy dungeon",
+   "region": "Leyndell",
+   "area": "Leyndell, Capital of Ash",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-11050800",
+    "boss-11050850"
+   ],
+   "map": "m11_05",
+   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Ashen_Capital"
+  },
+  {
+   "id": "dungeon-leyndell-royal-capital",
+   "name": "Leyndell, Royal Capital",
+   "type": "Legacy dungeon",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-11000850",
+    "boss-11000800"
+   ],
+   "map": "m11_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Leyndell%2C_Royal_Capital"
+  },
+  {
+   "id": "dungeon-stone-platform",
+   "name": "Stone Platform",
+   "type": "Legacy dungeon",
+   "region": "Leyndell",
+   "area": "Leyndell, Capital of Ash",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-19000800"
+   ],
+   "map": "m19_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Stone_Platform"
+  },
+  {
+   "id": "dungeon-subterranean-shunning-grounds",
+   "name": "Subterranean Shunning-Grounds",
+   "type": "Legacy dungeon",
+   "region": "Leyndell",
+   "area": "Leyndell, Royal Capital",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-35000850",
+    "boss-35000800"
+   ],
+   "map": "m35_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Shunning-Grounds"
+  },
+  {
+   "id": "dungeon-deathtouched-catacombs",
+   "name": "Deathtouched Catacombs",
+   "type": "Catacombs",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30110800"
+   ],
+   "map": "m30_11",
+   "wiki": "https://eldenring.fandom.com/wiki/Deathtouched_Catacombs"
+  },
+  {
+   "id": "dungeon-murkwater-catacombs",
+   "name": "Murkwater Catacombs",
+   "type": "Catacombs",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30040800"
+   ],
+   "map": "m30_04",
+   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Catacombs"
+  },
+  {
+   "id": "dungeon-stormfoot-catacombs",
+   "name": "Stormfoot Catacombs",
+   "type": "Catacombs",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30020800"
+   ],
+   "map": "m30_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Stormfoot_Catacombs"
+  },
+  {
+   "id": "dungeon-coastal-cave",
+   "name": "Coastal Cave",
+   "type": "Cave",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31150800"
+   ],
+   "map": "m31_15",
+   "wiki": "https://eldenring.fandom.com/wiki/Coastal_Cave"
+  },
+  {
+   "id": "dungeon-groveside-cave",
+   "name": "Groveside Cave",
+   "type": "Cave",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31030800"
+   ],
+   "map": "m31_03",
+   "wiki": "https://eldenring.fandom.com/wiki/Groveside_Cave"
+  },
+  {
+   "id": "dungeon-highroad-cave",
+   "name": "Highroad Cave",
+   "type": "Cave",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31170800"
+   ],
+   "map": "m31_17",
+   "wiki": "https://eldenring.fandom.com/wiki/Highroad_Cave"
+  },
+  {
+   "id": "dungeon-murkwater-cave",
+   "name": "Murkwater Cave",
+   "type": "Cave",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31000800"
+   ],
+   "map": "m31_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Murkwater_Cave"
+  },
+  {
+   "id": "dungeon-divine-tower-of-limgrave",
+   "name": "Divine Tower of Limgrave",
+   "type": "Divine Tower",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m34_10",
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Limgrave"
+  },
+  {
+   "id": "dungeon-forlorn-hound-evergaol",
+   "name": "Forlorn Hound Evergaol",
+   "type": "Evergaol",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1044350800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Forlorn_Hound_Evergaol"
+  },
+  {
+   "id": "dungeon-stormhill-evergaol",
+   "name": "Stormhill Evergaol",
+   "type": "Evergaol",
+   "region": "Limgrave",
+   "area": "Stormhill",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1042370800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Stormhill_Evergaol"
+  },
+  {
+   "id": "dungeon-fringefolk-heros-grave",
+   "name": "Fringefolk Hero's Grave",
+   "type": "Hero's Grave",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Fringefolk_Hero%27s_Grave"
+  },
+  {
+   "id": "dungeon-chapel-of-anticipation",
+   "name": "Chapel of Anticipation",
+   "type": "Legacy dungeon",
+   "region": "Limgrave",
+   "area": "Stormveil Castle",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-10010800"
+   ],
+   "map": "m10_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Chapel_of_Anticipation"
+  },
+  {
+   "id": "dungeon-stormveil-castle",
+   "name": "Stormveil Castle",
+   "type": "Legacy dungeon",
+   "region": "Limgrave",
+   "area": "Stormveil Castle",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-10000800"
+   ],
+   "map": "m10_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Stormveil_Castle"
+  },
+  {
+   "id": "dungeon-stranded-graveyard",
+   "name": "Stranded Graveyard",
+   "type": "Legacy dungeon",
+   "region": "Limgrave",
+   "area": "Stranded Graveyard",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-18000850"
+   ],
+   "map": "m18_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Stranded_Graveyard"
+  },
+  {
+   "id": "dungeon-limgrave-tunnels",
+   "name": "Limgrave Tunnels",
+   "type": "Tunnel",
+   "region": "Limgrave",
+   "area": "Limgrave",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32010800"
+   ],
+   "map": "m32_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Limgrave_Tunnels"
+  },
+  {
+   "id": "dungeon-black-knife-catacombs",
+   "name": "Black Knife Catacombs",
+   "type": "Catacombs",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30050850",
+    "boss-30050800"
+   ],
+   "map": "m30_05",
+   "wiki": "https://eldenring.fandom.com/wiki/Black_Knife_Catacombs"
+  },
+  {
+   "id": "dungeon-cliffbottom-catacombs",
+   "name": "Cliffbottom Catacombs",
+   "type": "Catacombs",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30060800"
+   ],
+   "map": "m30_06",
+   "wiki": "https://eldenring.fandom.com/wiki/Cliffbottom_Catacombs"
+  },
+  {
+   "id": "dungeon-roads-end-catacombs",
+   "name": "Road's End Catacombs",
+   "type": "Catacombs",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30030800"
+   ],
+   "map": "m30_03",
+   "wiki": "https://eldenring.fandom.com/wiki/Road%27s_End_Catacombs"
+  },
+  {
+   "id": "dungeon-academy-crystal-cave",
+   "name": "Academy Crystal Cave",
+   "type": "Cave",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31060800"
+   ],
+   "map": "m31_06",
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_Crystal_Cave"
+  },
+  {
+   "id": "dungeon-lakeside-crystal-cave",
+   "name": "Lakeside Crystal Cave",
+   "type": "Cave",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31050800"
+   ],
+   "map": "m31_05",
+   "wiki": "https://eldenring.fandom.com/wiki/Lakeside_Crystal_Cave"
+  },
+  {
+   "id": "dungeon-stillwater-cave",
+   "name": "Stillwater Cave",
+   "type": "Cave",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31040800"
+   ],
+   "map": "m31_04",
+   "wiki": "https://eldenring.fandom.com/wiki/Stillwater_Cave"
+  },
+  {
+   "id": "dungeon-carian-study-hall",
+   "name": "Carian Study Hall",
+   "type": "Divine Tower",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "map": "m34_11",
+   "wiki": "https://eldenring.fandom.com/wiki/Carian_Study_Hall"
+  },
+  {
+   "id": "dungeon-divine-tower-of-liurnia",
+   "name": "Divine Tower of Liurnia",
+   "type": "Divine Tower",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_Liurnia"
+  },
+  {
+   "id": "dungeon-cuckoos-evergaol",
+   "name": "Cuckoo's Evergaol",
+   "type": "Evergaol",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1033450800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Cuckoo%27s_Evergaol"
+  },
+  {
+   "id": "dungeon-malefactors-evergaol",
+   "name": "Malefactor's Evergaol",
+   "type": "Evergaol",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1038410800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Malefactor%27s_Evergaol"
+  },
+  {
+   "id": "dungeon-ringleaders-evergaol",
+   "name": "Ringleader's Evergaol",
+   "type": "Evergaol",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Ringleader%27s_Evergaol"
+  },
+  {
+   "id": "dungeon-royal-grave-evergaol",
+   "name": "Royal Grave Evergaol",
+   "type": "Evergaol",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1036500800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Royal_Grave_Evergaol"
+  },
+  {
+   "id": "dungeon-academy-of-raya-lucaria",
+   "name": "Academy of Raya Lucaria",
+   "type": "Legacy dungeon",
+   "region": "Liurnia of the Lakes",
+   "area": "Academy of Raya Lucaria",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-14000850",
+    "boss-14000800"
+   ],
+   "map": "m14_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Academy_of_Raya_Lucaria"
+  },
+  {
+   "id": "dungeon-ruin-strewn-precipice",
+   "name": "Ruin-Strewn Precipice",
+   "type": "Legacy dungeon",
+   "region": "Liurnia of the Lakes",
+   "area": "Ruin-Strewn Precipice",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-39200800"
+   ],
+   "map": "m39_20",
+   "wiki": "https://eldenring.fandom.com/wiki/Ruin-Strewn_Precipice"
+  },
+  {
+   "id": "dungeon-raya-lucaria-crystal-tunnel",
+   "name": "Raya Lucaria Crystal Tunnel",
+   "type": "Tunnel",
+   "region": "Liurnia of the Lakes",
+   "area": "Liurnia of the Lakes",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32020800"
+   ],
+   "map": "m32_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Raya_Lucaria_Crystal_Tunnel"
+  },
+  {
+   "id": "dungeon-elphael-brace-of-the-haligtree",
+   "name": "Elphael, Brace of the Haligtree",
+   "type": "Legacy dungeon",
+   "region": "Miquella's Haligtree",
+   "area": "Miquella's Haligtree",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "map": "m15_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Elphael%2C_Brace_of_the_Haligtree"
+  },
+  {
+   "id": "dungeon-miquellas-haligtree",
+   "name": "Miquella's Haligtree",
+   "type": "Legacy dungeon",
+   "region": "Miquella's Haligtree",
+   "area": "Miquella's Haligtree",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-15000850",
+    "boss-15000800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Miquella%27s_Haligtree"
+  },
+  {
+   "id": "dungeon-giants-mountaintop-catacombs",
+   "name": "Giants' Mountaintop Catacombs",
+   "type": "Catacombs",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-30180800"
+   ],
+   "map": "m30_18",
+   "wiki": "https://eldenring.fandom.com/wiki/Giants%27_Mountaintop_Catacombs"
+  },
+  {
+   "id": "dungeon-hidden-path-to-the-haligtree",
+   "name": "Hidden Path to the Haligtree",
+   "type": "Catacombs",
+   "region": "Mountaintops of the Giants",
+   "area": "Forbidden Lands",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30200800"
+   ],
+   "map": "m30_20",
+   "wiki": "https://eldenring.fandom.com/wiki/Hidden_Path_to_the_Haligtree"
+  },
+  {
+   "id": "dungeon-spiritcallers-cave",
+   "name": "Spiritcaller's Cave",
+   "type": "Cave",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31220800"
+   ],
+   "map": "m31_22",
+   "wiki": "https://eldenring.fandom.com/wiki/Spiritcaller_Cave"
+  },
+  {
+   "id": "dungeon-divine-tower-of-east-altus",
+   "name": "Divine Tower of East Altus",
+   "type": "Divine Tower",
+   "region": "Mountaintops of the Giants",
+   "area": "Forbidden Lands",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-34140850"
+   ],
+   "map": "m34_14",
+   "wiki": "https://eldenring.fandom.com/wiki/Divine_Tower_of_East_Altus"
+  },
+  {
+   "id": "dungeon-lord-contenders-evergaol",
+   "name": "Lord Contender's Evergaol",
+   "type": "Evergaol",
+   "region": "Mountaintops of the Giants",
+   "area": "Mountaintops of the Giants",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1053560800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Lord_Contender%27s_Evergaol"
+  },
+  {
+   "id": "dungeon-giant-conquering-heros-grave",
+   "name": "Giant-Conquering Hero's Grave",
+   "type": "Hero's Grave",
+   "region": "Mountaintops of the Giants",
+   "area": "Flame Peak",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30170800"
+   ],
+   "map": "m30_17",
+   "wiki": "https://eldenring.fandom.com/wiki/Giant-Conquering_Hero%27s_Grave"
+  },
+  {
+   "id": "dungeon-wyndham-catacombs",
+   "name": "Wyndham Catacombs",
+   "type": "Catacombs",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30070800"
+   ],
+   "map": "m30_07",
+   "wiki": "https://eldenring.fandom.com/wiki/Wyndham_Catacombs"
+  },
+  {
+   "id": "dungeon-seethewater-cave",
+   "name": "Seethewater Cave",
+   "type": "Cave",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31070800"
+   ],
+   "map": "m31_07",
+   "wiki": "https://eldenring.fandom.com/wiki/Seethewater_Cave"
+  },
+  {
+   "id": "dungeon-subterranean-inquisition-chamber",
+   "name": "Subterranean Inquisition Chamber",
+   "type": "Cave",
+   "region": "Mt. Gelmir",
+   "area": "Volcano Manor",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Subterranean_Inquisition_Chamber"
+  },
+  {
+   "id": "dungeon-volcano-cave",
+   "name": "Volcano Cave",
+   "type": "Cave",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31090800"
+   ],
+   "map": "m31_09",
+   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Cave"
+  },
+  {
+   "id": "dungeon-gelmir-heros-grave",
+   "name": "Gelmir Hero's Grave",
+   "type": "Hero's Grave",
+   "region": "Mt. Gelmir",
+   "area": "Mt. Gelmir",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30090800"
+   ],
+   "map": "m30_09",
+   "wiki": "https://eldenring.fandom.com/wiki/Gelmir_Hero%27s_Grave"
+  },
+  {
+   "id": "dungeon-volcano-manor",
+   "name": "Volcano Manor",
+   "type": "Legacy dungeon",
+   "region": "Mt. Gelmir",
+   "area": "Volcano Manor",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-16000850"
+   ],
+   "map": "m16_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Manor"
+  },
+  {
+   "id": "dungeon-lake-of-rot",
+   "name": "Lake of Rot",
+   "type": "Legacy dungeon",
+   "region": "Underground",
+   "area": "Lake of Rot",
+   "dlc": false,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-12040800",
+    "boss-12010850"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Lake_of_Rot"
+  },
+  {
+   "id": "dungeon-ainsel-river-main",
+   "name": "Ainsel River Main",
+   "type": "Underground",
+   "region": "Underground",
+   "area": "Ainsel River Main",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m12_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Ainsel_River_Main"
+  },
+  {
+   "id": "dungeon-deeproot-depths",
+   "name": "Deeproot Depths",
+   "type": "Underground",
+   "region": "Underground",
+   "area": "Deeproot Depths",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-12030390",
+    "boss-12030800",
+    "boss-12030850"
+   ],
+   "map": "m12_03",
+   "wiki": "https://eldenring.fandom.com/wiki/Deeproot_Depths"
+  },
+  {
+   "id": "dungeon-mohgwyn-palace",
+   "name": "Mohgwyn Palace",
+   "type": "Underground",
+   "region": "Underground",
+   "area": "Mohgwyn Palace",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-12050800"
+   ],
+   "map": "m12_05",
+   "wiki": "https://eldenring.fandom.com/wiki/Mohgwyn_Palace"
+  },
+  {
+   "id": "dungeon-nokron-eternal-city",
+   "name": "Nokron, Eternal City",
+   "type": "Underground",
+   "region": "Underground",
+   "area": "Nokron, Eternal City",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-12020850",
+    "boss-12090800"
+   ],
+   "map": "m12_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Nokron%2C_Eternal_City"
+  },
+  {
+   "id": "dungeon-siofra-river",
+   "name": "Siofra River",
+   "type": "Underground",
+   "region": "Underground",
+   "area": "Siofra River",
+   "dlc": false,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-12080800",
+    "boss-12020830"
+   ],
+   "map": "m12_07",
+   "wiki": "https://eldenring.fandom.com/wiki/Siofra_River"
+  },
+  {
+   "id": "dungeon-impalers-catacombs",
+   "name": "Impaler's Catacombs",
+   "type": "Catacombs",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30010800"
+   ],
+   "map": "m30_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Impaler%27s_Catacombs"
+  },
+  {
+   "id": "dungeon-tombsward-catacombs",
+   "name": "Tombsward Catacombs",
+   "type": "Catacombs",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-30000800"
+   ],
+   "map": "m30_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Catacombs"
+  },
+  {
+   "id": "dungeon-earthbore-cave",
+   "name": "Earthbore Cave",
+   "type": "Cave",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31010800"
+   ],
+   "map": "m31_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Earthbore_Cave"
+  },
+  {
+   "id": "dungeon-tombsward-cave",
+   "name": "Tombsward Cave",
+   "type": "Cave",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-31020800"
+   ],
+   "map": "m31_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Tombsward_Cave"
+  },
+  {
+   "id": "dungeon-weeping-evergaol",
+   "name": "Weeping Evergaol",
+   "type": "Evergaol",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-1042330800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Weeping_Evergaol"
+  },
+  {
+   "id": "dungeon-morne-tunnel",
+   "name": "Morne Tunnel",
+   "type": "Tunnel",
+   "region": "Weeping Peninsula",
+   "area": "Weeping Peninsula",
+   "dlc": false,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-32000800"
+   ],
+   "map": "m32_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Morne_Tunnel"
+  },
+  {
+   "id": "dungeon-midras-manse",
+   "name": "Midra's Manse",
+   "type": "Legacy dungeon",
+   "region": "Abyssal Woods",
+   "area": "Abyssal Woods",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-28000800"
+   ],
+   "map": "m28_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Midra%27s_Manse"
+  },
+  {
+   "id": "dungeon-stone-coffin-fissure",
+   "name": "Stone Coffin Fissure",
+   "type": "Legacy dungeon",
+   "region": "Cerulean Coast",
+   "area": "Stone Coffin Fissure",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-22000800"
+   ],
+   "map": "m22_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Stone_Coffin_Fissure"
+  },
+  {
+   "id": "dungeon-enir-ilim",
+   "name": "Enir-Ilim",
+   "type": "Legacy dungeon",
+   "region": "Enir-Ilim",
+   "area": "Enir-Ilim",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-20010800"
+   ],
+   "map": "m20_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Enir-Ilim"
+  },
+  {
+   "id": "dungeon-fog-rift-catacombs",
+   "name": "Fog Rift Catacombs",
+   "type": "Catacombs",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-40000800"
+   ],
+   "map": "m40_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Fog_Rift_Catacombs"
+  },
+  {
+   "id": "dungeon-dragons-pit",
+   "name": "Dragon's Pit",
+   "type": "Cave",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-43010800"
+   ],
+   "map": "m43_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon%27s_Pit"
+  },
+  {
+   "id": "dungeon-rivermouth-cave",
+   "name": "Rivermouth Cave",
+   "type": "Cave",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-43000800"
+   ],
+   "map": "m43_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Rivermouth_Cave"
+  },
+  {
+   "id": "dungeon-ruined-forge-lava-intake",
+   "name": "Ruined Forge Lava Intake",
+   "type": "Forge",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m42_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_Lava_Intake"
+  },
+  {
+   "id": "dungeon-belurat-gaol",
+   "name": "Belurat Gaol",
+   "type": "Gaol",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-41000800"
+   ],
+   "map": "m41_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Belurat_Gaol"
+  },
+  {
+   "id": "dungeon-lamenters-gaol",
+   "name": "Lamenter's Gaol",
+   "type": "Gaol",
+   "region": "Gravesite Plain",
+   "area": "Charo's Hidden Grave",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-41020800"
+   ],
+   "map": "m41_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Lamenter%27s_Gaol"
+  },
+  {
+   "id": "dungeon-belurat-tower-settlement",
+   "name": "Belurat, Tower Settlement",
+   "type": "Legacy dungeon",
+   "region": "Gravesite Plain",
+   "area": "Belurat, Tower Settlement",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-20000800"
+   ],
+   "map": "m20_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Belurat%2C_Tower_Settlement"
+  },
+  {
+   "id": "dungeon-castle-ensis",
+   "name": "Castle Ensis",
+   "type": "Legacy dungeon",
+   "region": "Gravesite Plain",
+   "area": "Gravesite Plain",
+   "dlc": true,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-2048440800"
+   ],
+   "wiki": "https://eldenring.fandom.com/wiki/Castle_Ensis"
+  },
+  {
+   "id": "dungeon-scorpion-river-catacombs",
+   "name": "Scorpion River Catacombs",
+   "type": "Catacombs",
+   "region": "Rauh Base",
+   "area": "Rauh Base",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-40010800"
+   ],
+   "map": "m40_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Scorpion_River_Catacombs"
+  },
+  {
+   "id": "dungeon-taylews-ruined-forge",
+   "name": "Taylew's Ruined Forge",
+   "type": "Forge",
+   "region": "Rauh Base",
+   "area": "Rauh Base",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m42_03",
+   "wiki": "https://eldenring.fandom.com/wiki/Taylew%27s_Ruined_Forge"
+  },
+  {
+   "id": "dungeon-darklight-catacombs",
+   "name": "Darklight Catacombs",
+   "type": "Catacombs",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m40_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Darklight_Catacombs"
+  },
+  {
+   "id": "dungeon-ruined-forge-of-starfall-past",
+   "name": "Ruined Forge of Starfall Past",
+   "type": "Forge",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [],
+   "map": "m42_02",
+   "wiki": "https://eldenring.fandom.com/wiki/Ruined_Forge_of_Starfall_Past"
+  },
+  {
+   "id": "dungeon-bonny-gaol",
+   "name": "Bonny Gaol",
+   "type": "Gaol",
+   "region": "Scadu Altus",
+   "area": "Scadu Altus",
+   "dlc": true,
+   "sources": [
+    "game-place-name"
+   ],
+   "regionFrom": "site-of-grace",
+   "bosses": [
+    "boss-41010800"
+   ],
+   "map": "m41_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Bonny_Gaol"
+  },
+  {
+   "id": "dungeon-shadow-keep",
+   "name": "Shadow Keep",
+   "type": "Legacy dungeon",
+   "region": "Scadu Altus",
+   "area": "Shadow Keep",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-21000850"
+   ],
+   "map": "m21_00",
+   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep"
+  },
+  {
+   "id": "dungeon-shadow-keep-church-district",
+   "name": "Shadow Keep, Church District",
+   "type": "Legacy dungeon",
+   "region": "Scadu Altus",
+   "area": "Realm of Shadow",
+   "dlc": true,
+   "sources": [
+    "fandom-category"
+   ],
+   "regionFrom": "wiki-infobox",
+   "bosses": [],
+   "wiki": "https://eldenring.fandom.com/wiki/Shadow_Keep%2C_Church_District"
+  },
+  {
+   "id": "dungeon-specimen-storehouse",
+   "name": "Specimen Storehouse",
+   "type": "Legacy dungeon",
+   "region": "Scadu Altus",
+   "area": "Shadow Keep",
+   "dlc": true,
+   "sources": [
+    "fandom-category",
+    "game-place-name"
+   ],
+   "regionFrom": "boss-location",
+   "bosses": [
+    "boss-21010800"
+   ],
+   "map": "m21_01",
+   "wiki": "https://eldenring.fandom.com/wiki/Specimen_Storehouse"
+  }
+ ]
+}

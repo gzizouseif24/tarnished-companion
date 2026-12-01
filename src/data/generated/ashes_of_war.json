@@ -1,0 +1,1406 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "ashes_of_war"
+ },
+ "records": [
+  {
+   "id": "ash-of-war-2147493648",
+   "gameId": 2147493648,
+   "name": "Ash of War: Lion's Claw",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147493748",
+   "gameId": 2147493748,
+   "name": "Ash of War: Impaling Thrust",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147493848",
+   "gameId": 2147493848,
+   "name": "Ash of War: Piercing Fang",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147493948",
+   "gameId": 2147493948,
+   "name": "Ash of War: Spinning Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494148",
+   "gameId": 2147494148,
+   "name": "Ash of War: Charge Forth",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494248",
+   "gameId": 2147494248,
+   "name": "Ash of War: Stamp (Upward Cut)",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494348",
+   "gameId": 2147494348,
+   "name": "Ash of War: Stamp (Sweep)",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494448",
+   "gameId": 2147494448,
+   "name": "Ash of War: Blood Tax",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Blood",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494548",
+   "gameId": 2147494548,
+   "name": "Ash of War: Repeating Thrust",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494648",
+   "gameId": 2147494648,
+   "name": "Ash of War: Wild Strikes",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494748",
+   "gameId": 2147494748,
+   "name": "Ash of War: Spinning Strikes",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494848",
+   "gameId": 2147494848,
+   "name": "Ash of War: Double Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147494948",
+   "gameId": 2147494948,
+   "name": "Ash of War: Prelate's Charge",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flame Art",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495048",
+   "gameId": 2147495048,
+   "name": "Ash of War: Unsheathe",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495148",
+   "gameId": 2147495148,
+   "name": "Ash of War: Square Off",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495248",
+   "gameId": 2147495248,
+   "name": "Ash of War: Giant Hunt",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495448",
+   "gameId": 2147495448,
+   "name": "Ash of War: Loretta's Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495548",
+   "gameId": 2147495548,
+   "name": "Ash of War: Poison Moth Flight",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Poison",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495648",
+   "gameId": 2147495648,
+   "name": "Ash of War: Spinning Weapon",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495848",
+   "gameId": 2147495848,
+   "name": "Ash of War: Storm Assault",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147495948",
+   "gameId": 2147495948,
+   "name": "Ash of War: Stormcaller",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147496048",
+   "gameId": 2147496048,
+   "name": "Ash of War: Sword Dance",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147503648",
+   "gameId": 2147503648,
+   "name": "Ash of War: Glintblade Phalanx",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147503748",
+   "gameId": 2147503748,
+   "name": "Ash of War: Sacred Blade",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147503848",
+   "gameId": 2147503848,
+   "name": "Ash of War: Ice Spear",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Cold",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147503948",
+   "gameId": 2147503948,
+   "name": "Ash of War: Glintstone Pebble",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504048",
+   "gameId": 2147504048,
+   "name": "Ash of War: Bloody Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Blood",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504148",
+   "gameId": 2147504148,
+   "name": "Ash of War: Lifesteal Fist",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Occult",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504348",
+   "gameId": 2147504348,
+   "name": "Ash of War: Eruption",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fire",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504448",
+   "gameId": 2147504448,
+   "name": "Ash of War: Prayerful Strike",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504548",
+   "gameId": 2147504548,
+   "name": "Ash of War: Gravitas",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504648",
+   "gameId": 2147504648,
+   "name": "Ash of War: Storm Blade",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504848",
+   "gameId": 2147504848,
+   "name": "Ash of War: Earthshaker",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147504948",
+   "gameId": 2147504948,
+   "name": "Ash of War: Golden Land",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505048",
+   "gameId": 2147505048,
+   "name": "Ash of War: Flaming Strike",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fire",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505248",
+   "gameId": 2147505248,
+   "name": "Ash of War: Thunderbolt",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Lightning",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505348",
+   "gameId": 2147505348,
+   "name": "Ash of War: Lightning Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Lightning",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505448",
+   "gameId": 2147505448,
+   "name": "Ash of War: Carian Grandeur",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505548",
+   "gameId": 2147505548,
+   "name": "Ash of War: Carian Greatsword",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505648",
+   "gameId": 2147505648,
+   "name": "Ash of War: Vacuum Slice",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505748",
+   "gameId": 2147505748,
+   "name": "Ash of War: Black Flame Tornado",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flame Art",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147505848",
+   "gameId": 2147505848,
+   "name": "Ash of War: Sacred Ring of Light",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147506048",
+   "gameId": 2147506048,
+   "name": "Ash of War: Blood Blade",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Blood",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147506148",
+   "gameId": 2147506148,
+   "name": "Ash of War: Phantom Slash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147506248",
+   "gameId": 2147506248,
+   "name": "Ash of War: Spectral Lance",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Occult",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147506348",
+   "gameId": 2147506348,
+   "name": "Ash of War: Chilling Mist",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Cold",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147506448",
+   "gameId": 2147506448,
+   "name": "Ash of War: Poisonous Mist",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Poison",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147513648",
+   "gameId": 2147513648,
+   "name": "Ash of War: Shield Bash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147513748",
+   "gameId": 2147513748,
+   "name": "Ash of War: Barricade Shield",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147513848",
+   "gameId": 2147513848,
+   "name": "Ash of War: Parry",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514148",
+   "gameId": 2147514148,
+   "name": "Ash of War: Carian Retaliation",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514248",
+   "gameId": 2147514248,
+   "name": "Ash of War: Storm Wall",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514348",
+   "gameId": 2147514348,
+   "name": "Ash of War: Golden Parry",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514448",
+   "gameId": 2147514448,
+   "name": "Ash of War: Shield Crash",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514548",
+   "gameId": 2147514548,
+   "name": "Ash of War: No Skill",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147514648",
+   "gameId": 2147514648,
+   "name": "Ash of War: Thops's Barrier",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147523648",
+   "gameId": 2147523648,
+   "name": "Ash of War: Through and Through",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147523748",
+   "gameId": 2147523748,
+   "name": "Ash of War: Barrage",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147523848",
+   "gameId": 2147523848,
+   "name": "Ash of War: Mighty Shot",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147524048",
+   "gameId": 2147524048,
+   "name": "Ash of War: Enchanted Shot",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147524148",
+   "gameId": 2147524148,
+   "name": "Ash of War: Sky Shot",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147524248",
+   "gameId": 2147524248,
+   "name": "Ash of War: Rain of Arrows",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147533748",
+   "gameId": 2147533748,
+   "name": "Ash of War: Hoarfrost Stomp",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Cold",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147533848",
+   "gameId": 2147533848,
+   "name": "Ash of War: Storm Stomp",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147533948",
+   "gameId": 2147533948,
+   "name": "Ash of War: Kick",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534048",
+   "gameId": 2147534048,
+   "name": "Ash of War: Lightning Ram",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Lightning",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534148",
+   "gameId": 2147534148,
+   "name": "Ash of War: Flame of the Redmanes",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fire",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534248",
+   "gameId": 2147534248,
+   "name": "Ash of War: Ground Slam",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534348",
+   "gameId": 2147534348,
+   "name": "Ash of War: Golden Slam",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534448",
+   "gameId": 2147534448,
+   "name": "Ash of War: Waves of Darkness",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147534548",
+   "gameId": 2147534548,
+   "name": "Ash of War: Hoarah Loux's Earthshaker",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147543648",
+   "gameId": 2147543648,
+   "name": "Ash of War: Determination",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147543748",
+   "gameId": 2147543748,
+   "name": "Ash of War: Royal Knight's Resolve",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147543848",
+   "gameId": 2147543848,
+   "name": "Ash of War: Assassin's Gambit",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Occult",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147543948",
+   "gameId": 2147543948,
+   "name": "Ash of War: Golden Vow",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147544048",
+   "gameId": 2147544048,
+   "name": "Ash of War: Sacred Order",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147544148",
+   "gameId": 2147544148,
+   "name": "Ash of War: Shared Order",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147544248",
+   "gameId": 2147544248,
+   "name": "Ash of War: Seppuku",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Blood",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147544348",
+   "gameId": 2147544348,
+   "name": "Ash of War: Cragblade",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147548648",
+   "gameId": 2147548648,
+   "name": "Ash of War: Barbaric Roar",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147548748",
+   "gameId": 2147548748,
+   "name": "Ash of War: War Cry",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147548848",
+   "gameId": 2147548848,
+   "name": "Ash of War: Beast's Roar",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147548948",
+   "gameId": 2147548948,
+   "name": "Ash of War: Troll's Roar",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147549048",
+   "gameId": 2147549048,
+   "name": "Ash of War: Braggart's Roar",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147553648",
+   "gameId": 2147553648,
+   "name": "Ash of War: Endure",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147553748",
+   "gameId": 2147553748,
+   "name": "Ash of War: Vow of the Indomitable",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147553848",
+   "gameId": 2147553848,
+   "name": "Ash of War: Holy Ground",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147563648",
+   "gameId": 2147563648,
+   "name": "Ash of War: Quickstep",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147563748",
+   "gameId": 2147563748,
+   "name": "Ash of War: Bloodhound's Step",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147563848",
+   "gameId": 2147563848,
+   "name": "Ash of War: Raptor of the Mists",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147568648",
+   "gameId": 2147568648,
+   "name": "Ash of War: White Shadow's Lure",
+   "category": "Ash of War",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Occult",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147885648",
+   "gameId": 2147885648,
+   "name": "Ash of War: Piercing Throw",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147886648",
+   "gameId": 2147886648,
+   "name": "Ash of War: Scattershot Throw",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147893648",
+   "gameId": 2147893648,
+   "name": "Ash of War: Swift Slash",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147894648",
+   "gameId": 2147894648,
+   "name": "Ash of War: Overhead Stance",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147895648",
+   "gameId": 2147895648,
+   "name": "Ash of War: Wing Stance",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Quality",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147897648",
+   "gameId": 2147897648,
+   "name": "Ash of War: Flame Skewer",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flame Art",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147898648",
+   "gameId": 2147898648,
+   "name": "Ash of War: Savage Lion's Claw",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147899648",
+   "gameId": 2147899648,
+   "name": "Ash of War: Divine Beast Frost Stomp",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Cold",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147905648",
+   "gameId": 2147905648,
+   "name": "Ash of War: Ghostflame Call",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Cold",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147683648",
+   "gameId": 2147683648,
+   "name": "Ash of War: Dryleaf Whirlwind",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147683748",
+   "gameId": 2147683748,
+   "name": "Ash of War: Aspects of the Crucible: Wings",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147883648",
+   "gameId": 2147883648,
+   "name": "Ash of War: Spinning Gravity Thrust",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147884648",
+   "gameId": 2147884648,
+   "name": "Ash of War: Palm Blast",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147887648",
+   "gameId": 2147887648,
+   "name": "Ash of War: Wall of Sparks",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147888648",
+   "gameId": 2147888648,
+   "name": "Ash of War: Rolling Sparks",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147889648",
+   "gameId": 2147889648,
+   "name": "Ash of War: Raging Beast",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147890648",
+   "gameId": 2147890648,
+   "name": "Ash of War: Savage Claws",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147892648",
+   "gameId": 2147892648,
+   "name": "Ash of War: Blind Spot",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Keen",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147896648",
+   "gameId": 2147896648,
+   "name": "Ash of War: Blinkbolt",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Lightning",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147900648",
+   "gameId": 2147900648,
+   "name": "Ash of War: Flame Spear",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flame Art",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147901648",
+   "gameId": 2147901648,
+   "name": "Ash of War: Carian Sovereignty",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Magic",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147902648",
+   "gameId": 2147902648,
+   "name": "Ash of War: Shriek of Sorrow",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Occult",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2147988648",
+   "gameId": 2147988648,
+   "name": "Ash of War: The Poison Flower Blooms Twice",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Poison",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2148031648",
+   "gameId": 2148031648,
+   "name": "Ash of War: Igon's Drake Hunt",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "ash-of-war-2148283648",
+   "gameId": 2148283648,
+   "name": "Ash of War: Shield Strike",
+   "category": "Ash of War",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Standard",
+   "verifiedName": "game-text"
+  }
+ ]
+}

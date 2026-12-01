@@ -1,0 +1,6243 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "weapons"
+ },
+ "records": [
+  {
+   "id": "weapon-1000000",
+   "gameId": 1000000,
+   "name": "Dagger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1010000",
+   "gameId": 1010000,
+   "name": "Black Knife",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1020000",
+   "gameId": 1020000,
+   "name": "Parrying Dagger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1030000",
+   "gameId": 1030000,
+   "name": "Miséricorde",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1040000",
+   "gameId": 1040000,
+   "name": "Reduvia",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1050000",
+   "gameId": 1050000,
+   "name": "Crystal Knife",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1060000",
+   "gameId": 1060000,
+   "name": "Celebrant's Sickle",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1070000",
+   "gameId": 1070000,
+   "name": "Glintstone Kris",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1080000",
+   "gameId": 1080000,
+   "name": "Scorpion's Stinger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1090000",
+   "gameId": 1090000,
+   "name": "Great Knife",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1100000",
+   "gameId": 1100000,
+   "name": "Wakizashi",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1110000",
+   "gameId": 1110000,
+   "name": "Cinquedea",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1130000",
+   "gameId": 1130000,
+   "name": "Ivory Sickle",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1140000",
+   "gameId": 1140000,
+   "name": "Bloodstained Dagger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1150000",
+   "gameId": 1150000,
+   "name": "Erdsteel Dagger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1160000",
+   "gameId": 1160000,
+   "name": "Blade of Calling",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2000000",
+   "gameId": 2000000,
+   "name": "Longsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2010000",
+   "gameId": 2010000,
+   "name": "Short Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2020000",
+   "gameId": 2020000,
+   "name": "Broadsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2040000",
+   "gameId": 2040000,
+   "name": "Lordsworn's Straight Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2050000",
+   "gameId": 2050000,
+   "name": "Weathered Straight Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2060000",
+   "gameId": 2060000,
+   "name": "Ornamental Straight Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2070000",
+   "gameId": 2070000,
+   "name": "Golden Epitaph",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2080000",
+   "gameId": 2080000,
+   "name": "Nox Flowing Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2090000",
+   "gameId": 2090000,
+   "name": "Inseparable Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2110000",
+   "gameId": 2110000,
+   "name": "Coded Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2140000",
+   "gameId": 2140000,
+   "name": "Sword of Night and Flame",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2150000",
+   "gameId": 2150000,
+   "name": "Crystal Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2180000",
+   "gameId": 2180000,
+   "name": "Carian Knight's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2190000",
+   "gameId": 2190000,
+   "name": "Sword of St. Trina",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2200000",
+   "gameId": 2200000,
+   "name": "Miquellan Knight's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2210000",
+   "gameId": 2210000,
+   "name": "Cane Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2220000",
+   "gameId": 2220000,
+   "name": "Regalia of Eochaid",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2230000",
+   "gameId": 2230000,
+   "name": "Noble's Slender Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2240000",
+   "gameId": 2240000,
+   "name": "Warhawk's Talon",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2250000",
+   "gameId": 2250000,
+   "name": "Lazuli Glintstone Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2260000",
+   "gameId": 2260000,
+   "name": "Rotten Crystal Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3000000",
+   "gameId": 3000000,
+   "name": "Bastard Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3010000",
+   "gameId": 3010000,
+   "name": "Forked Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3020000",
+   "gameId": 3020000,
+   "name": "Iron Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3030000",
+   "gameId": 3030000,
+   "name": "Lordsworn's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3040000",
+   "gameId": 3040000,
+   "name": "Knight's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3050000",
+   "gameId": 3050000,
+   "name": "Flamberge",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3060000",
+   "gameId": 3060000,
+   "name": "Ordovis's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3070000",
+   "gameId": 3070000,
+   "name": "Alabaster Lord's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3080000",
+   "gameId": 3080000,
+   "name": "Banished Knight's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3090000",
+   "gameId": 3090000,
+   "name": "Dark Moon Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3100000",
+   "gameId": 3100000,
+   "name": "Sacred Relic Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3130000",
+   "gameId": 3130000,
+   "name": "Helphen's Steeple",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3140000",
+   "gameId": 3140000,
+   "name": "Blasphemous Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3150000",
+   "gameId": 3150000,
+   "name": "Marais Executioner's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3160000",
+   "gameId": 3160000,
+   "name": "Sword of Milos",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3170000",
+   "gameId": 3170000,
+   "name": "Golden Order Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3180000",
+   "gameId": 3180000,
+   "name": "Claymore",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3190000",
+   "gameId": 3190000,
+   "name": "Gargoyle's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3200000",
+   "gameId": 3200000,
+   "name": "Death's Poker",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3210000",
+   "gameId": 3210000,
+   "name": "Gargoyle's Blackblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4000000",
+   "gameId": 4000000,
+   "name": "Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4010000",
+   "gameId": 4010000,
+   "name": "Watchdog's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4020000",
+   "gameId": 4020000,
+   "name": "Maliketh's Black Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4030000",
+   "gameId": 4030000,
+   "name": "Troll's Golden Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4040000",
+   "gameId": 4040000,
+   "name": "Zweihander",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4050000",
+   "gameId": 4050000,
+   "name": "Starscourge Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4060000",
+   "gameId": 4060000,
+   "name": "Royal Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4070000",
+   "gameId": 4070000,
+   "name": "Godslayer's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4080000",
+   "gameId": 4080000,
+   "name": "Ruins Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4100000",
+   "gameId": 4100000,
+   "name": "Grafted Blade Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4110000",
+   "gameId": 4110000,
+   "name": "Troll Knight's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5000000",
+   "gameId": 5000000,
+   "name": "Estoc",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5010000",
+   "gameId": 5010000,
+   "name": "Cleanrot Knight's Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5020000",
+   "gameId": 5020000,
+   "name": "Rapier",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5030000",
+   "gameId": 5030000,
+   "name": "Rogier's Rapier",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5040000",
+   "gameId": 5040000,
+   "name": "Antspur Rapier",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5050000",
+   "gameId": 5050000,
+   "name": "Frozen Needle",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-5060000",
+   "gameId": 5060000,
+   "name": "Noble's Estoc",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-6000000",
+   "gameId": 6000000,
+   "name": "Bloody Helice",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-6010000",
+   "gameId": 6010000,
+   "name": "Godskin Stitcher",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-6020000",
+   "gameId": 6020000,
+   "name": "Great Épée",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-6040000",
+   "gameId": 6040000,
+   "name": "Dragon King's Cragblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7000000",
+   "gameId": 7000000,
+   "name": "Falchion",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7010000",
+   "gameId": 7010000,
+   "name": "Beastman's Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7020000",
+   "gameId": 7020000,
+   "name": "Shotel",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7030000",
+   "gameId": 7030000,
+   "name": "Shamshir",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7040000",
+   "gameId": 7040000,
+   "name": "Bandit's Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7050000",
+   "gameId": 7050000,
+   "name": "Magma Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7060000",
+   "gameId": 7060000,
+   "name": "Flowing Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7070000",
+   "gameId": 7070000,
+   "name": "Wing of Astel",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7080000",
+   "gameId": 7080000,
+   "name": "Scavenger's Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7100000",
+   "gameId": 7100000,
+   "name": "Eclipse Shotel",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7110000",
+   "gameId": 7110000,
+   "name": "Serpent-God's Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7120000",
+   "gameId": 7120000,
+   "name": "Mantis Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7140000",
+   "gameId": 7140000,
+   "name": "Scimitar",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7150000",
+   "gameId": 7150000,
+   "name": "Grossmesser",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8010000",
+   "gameId": 8010000,
+   "name": "Onyx Lord's Greatsword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8020000",
+   "gameId": 8020000,
+   "name": "Dismounter",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8030000",
+   "gameId": 8030000,
+   "name": "Bloodhound's Fang",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8040000",
+   "gameId": 8040000,
+   "name": "Magma Wyrm's Scalesword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8050000",
+   "gameId": 8050000,
+   "name": "Zamor Curved Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8060000",
+   "gameId": 8060000,
+   "name": "Omen Cleaver",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8070000",
+   "gameId": 8070000,
+   "name": "Monk's Flameblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8080000",
+   "gameId": 8080000,
+   "name": "Beastman's Cleaver",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8100000",
+   "gameId": 8100000,
+   "name": "Morgott's Cursed Sword",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9000000",
+   "gameId": 9000000,
+   "name": "Uchigatana",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9010000",
+   "gameId": 9010000,
+   "name": "Nagakiba",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9020000",
+   "gameId": 9020000,
+   "name": "Hand of Malenia",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9030000",
+   "gameId": 9030000,
+   "name": "Meteoric Ore Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9040000",
+   "gameId": 9040000,
+   "name": "Rivers of Blood",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9060000",
+   "gameId": 9060000,
+   "name": "Moonveil",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9070000",
+   "gameId": 9070000,
+   "name": "Dragonscale Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9080000",
+   "gameId": 9080000,
+   "name": "Serpentbone Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10000000",
+   "gameId": 10000000,
+   "name": "Twinblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10010000",
+   "gameId": 10010000,
+   "name": "Godskin Peeler",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10030000",
+   "gameId": 10030000,
+   "name": "Twinned Knight Swords",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10050000",
+   "gameId": 10050000,
+   "name": "Eleonora's Poleblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10080000",
+   "gameId": 10080000,
+   "name": "Gargoyle's Twinblade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10090000",
+   "gameId": 10090000,
+   "name": "Gargoyle's Black Blades",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11000000",
+   "gameId": 11000000,
+   "name": "Mace",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11010000",
+   "gameId": 11010000,
+   "name": "Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11030000",
+   "gameId": 11030000,
+   "name": "Curved Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11040000",
+   "gameId": 11040000,
+   "name": "Warpick",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11050000",
+   "gameId": 11050000,
+   "name": "Morning Star",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11060000",
+   "gameId": 11060000,
+   "name": "Varré's Bouquet",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11070000",
+   "gameId": 11070000,
+   "name": "Spiked Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11080000",
+   "gameId": 11080000,
+   "name": "Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11090000",
+   "gameId": 11090000,
+   "name": "Monk's Flamemace",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11100000",
+   "gameId": 11100000,
+   "name": "Envoy's Horn",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11110000",
+   "gameId": 11110000,
+   "name": "Scepter of the All-Knowing",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11120000",
+   "gameId": 11120000,
+   "name": "Nox Flowing Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11130000",
+   "gameId": 11130000,
+   "name": "Ringed Finger",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11140000",
+   "gameId": 11140000,
+   "name": "Stone Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11150000",
+   "gameId": 11150000,
+   "name": "Marika's Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12000000",
+   "gameId": 12000000,
+   "name": "Large Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12010000",
+   "gameId": 12010000,
+   "name": "Greathorn Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12020000",
+   "gameId": 12020000,
+   "name": "Battle Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12060000",
+   "gameId": 12060000,
+   "name": "Great Mace",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12080000",
+   "gameId": 12080000,
+   "name": "Curved Great Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12130000",
+   "gameId": 12130000,
+   "name": "Celebrant's Skull",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12140000",
+   "gameId": 12140000,
+   "name": "Pickaxe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12150000",
+   "gameId": 12150000,
+   "name": "Beastclaw Greathammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12160000",
+   "gameId": 12160000,
+   "name": "Envoy's Long Horn",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12170000",
+   "gameId": 12170000,
+   "name": "Cranial Vessel Candlestand",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12180000",
+   "gameId": 12180000,
+   "name": "Great Stars",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12190000",
+   "gameId": 12190000,
+   "name": "Brick Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12200000",
+   "gameId": 12200000,
+   "name": "Devourer's Scepter",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12210000",
+   "gameId": 12210000,
+   "name": "Rotten Battle Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13000000",
+   "gameId": 13000000,
+   "name": "Nightrider Flail",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13010000",
+   "gameId": 13010000,
+   "name": "Flail",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13020000",
+   "gameId": 13020000,
+   "name": "Family Heads",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13030000",
+   "gameId": 13030000,
+   "name": "Bastard's Stars",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13040000",
+   "gameId": 13040000,
+   "name": "Chainlink Flail",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14000000",
+   "gameId": 14000000,
+   "name": "Battle Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14010000",
+   "gameId": 14010000,
+   "name": "Forked Hatchet",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14020000",
+   "gameId": 14020000,
+   "name": "Hand Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14030000",
+   "gameId": 14030000,
+   "name": "Jawbone Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14040000",
+   "gameId": 14040000,
+   "name": "Iron Cleaver",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14050000",
+   "gameId": 14050000,
+   "name": "Ripple Blade",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14060000",
+   "gameId": 14060000,
+   "name": "Celebrant's Cleaver",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14080000",
+   "gameId": 14080000,
+   "name": "Icerind Hatchet",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14100000",
+   "gameId": 14100000,
+   "name": "Highland Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14110000",
+   "gameId": 14110000,
+   "name": "Sacrificial Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14120000",
+   "gameId": 14120000,
+   "name": "Rosus' Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14140000",
+   "gameId": 14140000,
+   "name": "Stormhawk Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15000000",
+   "gameId": 15000000,
+   "name": "Greataxe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15010000",
+   "gameId": 15010000,
+   "name": "Warped Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15020000",
+   "gameId": 15020000,
+   "name": "Great Omenkiller Cleaver",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15030000",
+   "gameId": 15030000,
+   "name": "Crescent Moon Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15040000",
+   "gameId": 15040000,
+   "name": "Axe of Godrick",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15050000",
+   "gameId": 15050000,
+   "name": "Longhaft Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15060000",
+   "gameId": 15060000,
+   "name": "Rusted Anchor",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15080000",
+   "gameId": 15080000,
+   "name": "Executioner's Greataxe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15110000",
+   "gameId": 15110000,
+   "name": "Winged Greathorn",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15120000",
+   "gameId": 15120000,
+   "name": "Butchering Knife",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15130000",
+   "gameId": 15130000,
+   "name": "Gargoyle's Great Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15140000",
+   "gameId": 15140000,
+   "name": "Gargoyle's Black Axe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16000000",
+   "gameId": 16000000,
+   "name": "Short Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16010000",
+   "gameId": 16010000,
+   "name": "Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16020000",
+   "gameId": 16020000,
+   "name": "Crystal Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16030000",
+   "gameId": 16030000,
+   "name": "Clayman's Harpoon",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16040000",
+   "gameId": 16040000,
+   "name": "Cleanrot Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16050000",
+   "gameId": 16050000,
+   "name": "Partisan",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16060000",
+   "gameId": 16060000,
+   "name": "Celebrant's Rib-Rake",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16070000",
+   "gameId": 16070000,
+   "name": "Pike",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16080000",
+   "gameId": 16080000,
+   "name": "Torchpole",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16090000",
+   "gameId": 16090000,
+   "name": "Bolt of Gransax",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16110000",
+   "gameId": 16110000,
+   "name": "Cross-Naginata",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16120000",
+   "gameId": 16120000,
+   "name": "Death Ritual Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16130000",
+   "gameId": 16130000,
+   "name": "Inquisitor's Girandole",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16140000",
+   "gameId": 16140000,
+   "name": "Spiked Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16150000",
+   "gameId": 16150000,
+   "name": "Iron Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16160000",
+   "gameId": 16160000,
+   "name": "Rotten Crystal Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17010000",
+   "gameId": 17010000,
+   "name": "Mohgwyn's Sacred Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17020000",
+   "gameId": 17020000,
+   "name": "Siluria's Tree",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17030000",
+   "gameId": 17030000,
+   "name": "Serpent-Hunter",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17050000",
+   "gameId": 17050000,
+   "name": "Vyke's War Spear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17060000",
+   "gameId": 17060000,
+   "name": "Lance",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17070000",
+   "gameId": 17070000,
+   "name": "Treespear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18000000",
+   "gameId": 18000000,
+   "name": "Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18010000",
+   "gameId": 18010000,
+   "name": "Pest's Glaive",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18020000",
+   "gameId": 18020000,
+   "name": "Lucerne",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18030000",
+   "gameId": 18030000,
+   "name": "Banished Knight's Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18040000",
+   "gameId": 18040000,
+   "name": "Commander's Standard",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18050000",
+   "gameId": 18050000,
+   "name": "Nightrider Glaive",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18060000",
+   "gameId": 18060000,
+   "name": "Ripple Crescent Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18070000",
+   "gameId": 18070000,
+   "name": "Vulgar Militia Saw",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18080000",
+   "gameId": 18080000,
+   "name": "Golden Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18090000",
+   "gameId": 18090000,
+   "name": "Glaive",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18100000",
+   "gameId": 18100000,
+   "name": "Loretta's War Sickle",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18110000",
+   "gameId": 18110000,
+   "name": "Guardian's Swordspear",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18130000",
+   "gameId": 18130000,
+   "name": "Vulgar Militia Shotel",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18140000",
+   "gameId": 18140000,
+   "name": "Dragon Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18150000",
+   "gameId": 18150000,
+   "name": "Gargoyle's Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18160000",
+   "gameId": 18160000,
+   "name": "Gargoyle's Black Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-19000000",
+   "gameId": 19000000,
+   "name": "Scythe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Reaper",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-19010000",
+   "gameId": 19010000,
+   "name": "Grave Scythe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Reaper",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-19020000",
+   "gameId": 19020000,
+   "name": "Halo Scythe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Reaper",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-19060000",
+   "gameId": 19060000,
+   "name": "Winged Scythe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Reaper",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20000000",
+   "gameId": 20000000,
+   "name": "Whip",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20020000",
+   "gameId": 20020000,
+   "name": "Thorned Whip",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20030000",
+   "gameId": 20030000,
+   "name": "Magma Whip Candlestick",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20050000",
+   "gameId": 20050000,
+   "name": "Hoslow's Petal Whip",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20060000",
+   "gameId": 20060000,
+   "name": "Giant's Red Braid",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20070000",
+   "gameId": 20070000,
+   "name": "Urumi",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21000000",
+   "gameId": 21000000,
+   "name": "Caestus",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21010000",
+   "gameId": 21010000,
+   "name": "Spiked Caestus",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21060000",
+   "gameId": 21060000,
+   "name": "Grafted Dragon",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21070000",
+   "gameId": 21070000,
+   "name": "Iron Ball",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21080000",
+   "gameId": 21080000,
+   "name": "Star Fist",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21100000",
+   "gameId": 21100000,
+   "name": "Katar",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21110000",
+   "gameId": 21110000,
+   "name": "Clinging Bone",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21120000",
+   "gameId": 21120000,
+   "name": "Veteran's Prosthesis",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21130000",
+   "gameId": 21130000,
+   "name": "Cipher Pata",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-22000000",
+   "gameId": 22000000,
+   "name": "Hookclaws",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-22010000",
+   "gameId": 22010000,
+   "name": "Venomous Fang",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-22020000",
+   "gameId": 22020000,
+   "name": "Bloodhound Claws",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-22030000",
+   "gameId": 22030000,
+   "name": "Raptor Talons",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23000000",
+   "gameId": 23000000,
+   "name": "Prelate's Inferno Crozier",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23010000",
+   "gameId": 23010000,
+   "name": "Watchdog's Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23020000",
+   "gameId": 23020000,
+   "name": "Great Club",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23030000",
+   "gameId": 23030000,
+   "name": "Envoy's Greathorn",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23040000",
+   "gameId": 23040000,
+   "name": "Duelist Greataxe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23050000",
+   "gameId": 23050000,
+   "name": "Axe of Godfrey",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23060000",
+   "gameId": 23060000,
+   "name": "Dragon Greatclaw",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23070000",
+   "gameId": 23070000,
+   "name": "Staff of the Avatar",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23080000",
+   "gameId": 23080000,
+   "name": "Fallingstar Beast Jaw",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23100000",
+   "gameId": 23100000,
+   "name": "Ghiza's Wheel",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23110000",
+   "gameId": 23110000,
+   "name": "Giant-Crusher",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23120000",
+   "gameId": 23120000,
+   "name": "Golem's Halberd",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23130000",
+   "gameId": 23130000,
+   "name": "Troll's Hammer",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23140000",
+   "gameId": 23140000,
+   "name": "Rotten Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23150000",
+   "gameId": 23150000,
+   "name": "Rotten Greataxe",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24000000",
+   "gameId": 24000000,
+   "name": "Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24020000",
+   "gameId": 24020000,
+   "name": "Steel-Wire Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24040000",
+   "gameId": 24040000,
+   "name": "St. Trina's Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24050000",
+   "gameId": 24050000,
+   "name": "Ghostflame Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24060000",
+   "gameId": 24060000,
+   "name": "Beast-Repellent Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24070000",
+   "gameId": 24070000,
+   "name": "Sentry's Torch",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-30000000",
+   "gameId": 30000000,
+   "name": "Buckler",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30010000",
+   "gameId": 30010000,
+   "name": "Perfumer's Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30020000",
+   "gameId": 30020000,
+   "name": "Man-Serpent's Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30030000",
+   "gameId": 30030000,
+   "name": "Rickety Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30040000",
+   "gameId": 30040000,
+   "name": "Pillory Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30060000",
+   "gameId": 30060000,
+   "name": "Beastman's Jar-Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30070000",
+   "gameId": 30070000,
+   "name": "Red Thorn Roundshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30080000",
+   "gameId": 30080000,
+   "name": "Scripture Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30090000",
+   "gameId": 30090000,
+   "name": "Riveted Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30100000",
+   "gameId": 30100000,
+   "name": "Blue-White Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30110000",
+   "gameId": 30110000,
+   "name": "Rift Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30120000",
+   "gameId": 30120000,
+   "name": "Iron Roundshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30130000",
+   "gameId": 30130000,
+   "name": "Gilded Iron Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30140000",
+   "gameId": 30140000,
+   "name": "Ice Crest Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30150000",
+   "gameId": 30150000,
+   "name": "Smoldering Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30190000",
+   "gameId": 30190000,
+   "name": "Spiralhorn Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30200000",
+   "gameId": 30200000,
+   "name": "Coil Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31000000",
+   "gameId": 31000000,
+   "name": "Kite Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31010000",
+   "gameId": 31010000,
+   "name": "Marred Leather Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31020000",
+   "gameId": 31020000,
+   "name": "Marred Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31030000",
+   "gameId": 31030000,
+   "name": "Banished Knight's Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31040000",
+   "gameId": 31040000,
+   "name": "Albinauric Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31050000",
+   "gameId": 31050000,
+   "name": "Sun Realm Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31060000",
+   "gameId": 31060000,
+   "name": "Silver Mirrorshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31070000",
+   "gameId": 31070000,
+   "name": "Round Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31080000",
+   "gameId": 31080000,
+   "name": "Scorpion Kite Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31090000",
+   "gameId": 31090000,
+   "name": "Twinbird Kite Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31100000",
+   "gameId": 31100000,
+   "name": "Blue-Gold Kite Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31130000",
+   "gameId": 31130000,
+   "name": "Brass Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31140000",
+   "gameId": 31140000,
+   "name": "Great Turtle Shell",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31170000",
+   "gameId": 31170000,
+   "name": "Shield of the Guilty",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31190000",
+   "gameId": 31190000,
+   "name": "Carian Knight's Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31230000",
+   "gameId": 31230000,
+   "name": "Large Leather Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31240000",
+   "gameId": 31240000,
+   "name": "Horse Crest Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31250000",
+   "gameId": 31250000,
+   "name": "Candletree Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31260000",
+   "gameId": 31260000,
+   "name": "Flame Crest Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31270000",
+   "gameId": 31270000,
+   "name": "Hawk Crest Wooden Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31280000",
+   "gameId": 31280000,
+   "name": "Beast Crest Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31290000",
+   "gameId": 31290000,
+   "name": "Red Crest Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31300000",
+   "gameId": 31300000,
+   "name": "Blue Crest Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31310000",
+   "gameId": 31310000,
+   "name": "Eclipse Crest Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31320000",
+   "gameId": 31320000,
+   "name": "Inverted Hawk Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31330000",
+   "gameId": 31330000,
+   "name": "Heater Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31340000",
+   "gameId": 31340000,
+   "name": "Black Leather Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-32000000",
+   "gameId": 32000000,
+   "name": "Dragon Towershield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32020000",
+   "gameId": 32020000,
+   "name": "Distinguished Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32030000",
+   "gameId": 32030000,
+   "name": "Crucible Hornshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32040000",
+   "gameId": 32040000,
+   "name": "Dragonclaw Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32050000",
+   "gameId": 32050000,
+   "name": "Briar Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32080000",
+   "gameId": 32080000,
+   "name": "Erdtree Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32090000",
+   "gameId": 32090000,
+   "name": "Golden Beast Crest Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32120000",
+   "gameId": 32120000,
+   "name": "Jellyfish Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32130000",
+   "gameId": 32130000,
+   "name": "Fingerprint Stone Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32140000",
+   "gameId": 32140000,
+   "name": "Icon Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32150000",
+   "gameId": 32150000,
+   "name": "One-Eyed Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32160000",
+   "gameId": 32160000,
+   "name": "Visage Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32170000",
+   "gameId": 32170000,
+   "name": "Spiked Palisade Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32190000",
+   "gameId": 32190000,
+   "name": "Manor Towershield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32200000",
+   "gameId": 32200000,
+   "name": "Crossed-Tree Towershield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32210000",
+   "gameId": 32210000,
+   "name": "Inverted Hawk Towershield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32220000",
+   "gameId": 32220000,
+   "name": "Ant's Skull Plate",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32230000",
+   "gameId": 32230000,
+   "name": "Redmane Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32240000",
+   "gameId": 32240000,
+   "name": "Eclipse Crest Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32250000",
+   "gameId": 32250000,
+   "name": "Cuckoo Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32260000",
+   "gameId": 32260000,
+   "name": "Golden Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32270000",
+   "gameId": 32270000,
+   "name": "Gilded Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32280000",
+   "gameId": 32280000,
+   "name": "Haligtree Crest Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32290000",
+   "gameId": 32290000,
+   "name": "Wooden Greatshield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32300000",
+   "gameId": 32300000,
+   "name": "Lordsworn's Shield",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-33000000",
+   "gameId": 33000000,
+   "name": "Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33040000",
+   "gameId": 33040000,
+   "name": "Crystal Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33050000",
+   "gameId": 33050000,
+   "name": "Gelmir Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33060000",
+   "gameId": 33060000,
+   "name": "Demi-Human Queen's Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33090000",
+   "gameId": 33090000,
+   "name": "Carian Regal Scepter",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33120000",
+   "gameId": 33120000,
+   "name": "Digger's Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33130000",
+   "gameId": 33130000,
+   "name": "Astrologer's Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33170000",
+   "gameId": 33170000,
+   "name": "Carian Glintblade Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33180000",
+   "gameId": 33180000,
+   "name": "Prince of Death's Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33190000",
+   "gameId": 33190000,
+   "name": "Albinauric Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33200000",
+   "gameId": 33200000,
+   "name": "Academy Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33210000",
+   "gameId": 33210000,
+   "name": "Carian Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33230000",
+   "gameId": 33230000,
+   "name": "Azur's Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33240000",
+   "gameId": 33240000,
+   "name": "Lusat's Glintstone Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33250000",
+   "gameId": 33250000,
+   "name": "Meteorite Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33260000",
+   "gameId": 33260000,
+   "name": "Staff of the Guilty",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33270000",
+   "gameId": 33270000,
+   "name": "Rotten Crystal Staff",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33280000",
+   "gameId": 33280000,
+   "name": "Staff of Loss",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34000000",
+   "gameId": 34000000,
+   "name": "Finger Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34010000",
+   "gameId": 34010000,
+   "name": "Godslayer's Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34020000",
+   "gameId": 34020000,
+   "name": "Giant's Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34030000",
+   "gameId": 34030000,
+   "name": "Gravel Stone Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34040000",
+   "gameId": 34040000,
+   "name": "Clawmark Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34060000",
+   "gameId": 34060000,
+   "name": "Golden Order Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34070000",
+   "gameId": 34070000,
+   "name": "Erdtree Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34080000",
+   "gameId": 34080000,
+   "name": "Dragon Communion Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34090000",
+   "gameId": 34090000,
+   "name": "Frenzied Flame Seal",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-40000000",
+   "gameId": 40000000,
+   "name": "Shortbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-40010000",
+   "gameId": 40010000,
+   "name": "Misbegotten Shortbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-40020000",
+   "gameId": 40020000,
+   "name": "Red Branch Shortbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-40030000",
+   "gameId": 40030000,
+   "name": "Harp Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-40050000",
+   "gameId": 40050000,
+   "name": "Composite Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41000000",
+   "gameId": 41000000,
+   "name": "Longbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41010000",
+   "gameId": 41010000,
+   "name": "Albinauric Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41020000",
+   "gameId": 41020000,
+   "name": "Horn Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41030000",
+   "gameId": 41030000,
+   "name": "Erdtree Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41040000",
+   "gameId": 41040000,
+   "name": "Serpent Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41060000",
+   "gameId": 41060000,
+   "name": "Pulley Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41070000",
+   "gameId": 41070000,
+   "name": "Black Bow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-42000000",
+   "gameId": 42000000,
+   "name": "Lion Greatbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-42010000",
+   "gameId": 42010000,
+   "name": "Golem Greatbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-42030000",
+   "gameId": 42030000,
+   "name": "Erdtree Greatbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-42040000",
+   "gameId": 42040000,
+   "name": "Greatbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43000000",
+   "gameId": 43000000,
+   "name": "Soldier's Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43020000",
+   "gameId": 43020000,
+   "name": "Light Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43030000",
+   "gameId": 43030000,
+   "name": "Heavy Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43050000",
+   "gameId": 43050000,
+   "name": "Pulley Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43060000",
+   "gameId": 43060000,
+   "name": "Full Moon Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43080000",
+   "gameId": 43080000,
+   "name": "Arbalest",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43110000",
+   "gameId": 43110000,
+   "name": "Crepus's Black-Key Crossbow",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-44000000",
+   "gameId": 44000000,
+   "name": "Hand Ballista",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Ballista",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-44010000",
+   "gameId": 44010000,
+   "name": "Jar Cannon",
+   "category": "Weapon",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Ballista",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-1500000",
+   "gameId": 1500000,
+   "name": "Main-gauche",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Dagger",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-1510000",
+   "gameId": 1510000,
+   "name": "Fire Knight's Shortsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2540000",
+   "gameId": 2540000,
+   "name": "Stone-Sheathed Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2550000",
+   "gameId": 2550000,
+   "name": "Sword of Light",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2560000",
+   "gameId": 2560000,
+   "name": "Sword of Darkness",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2510000",
+   "gameId": 2510000,
+   "name": "Velvet Sword of St. Trina",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Straight Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8510000",
+   "gameId": 8510000,
+   "name": "Freyja's Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3510000",
+   "gameId": 3510000,
+   "name": "Greatsword of Damnation",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3550000",
+   "gameId": 3550000,
+   "name": "Greatsword of Solitude",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3520000",
+   "gameId": 3520000,
+   "name": "Lizard Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4500000",
+   "gameId": 4500000,
+   "name": "Ancient Meteoric Ore Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4520000",
+   "gameId": 4520000,
+   "name": "Fire Knight's Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4550000",
+   "gameId": 4550000,
+   "name": "Greatsword of Radahn (Light)",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4530000",
+   "gameId": 4530000,
+   "name": "Greatsword of Radahn (Lord)",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-4540000",
+   "gameId": 4540000,
+   "name": "Moonrithyll's Knight Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2530000",
+   "gameId": 2530000,
+   "name": "Carian Sorcery Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-6500000",
+   "gameId": 6500000,
+   "name": "Queelign's Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-3500000",
+   "gameId": 3500000,
+   "name": "Sword Lance",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Heavy Thrusting Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7520000",
+   "gameId": 7520000,
+   "name": "Dancing Blade of Ranah",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7510000",
+   "gameId": 7510000,
+   "name": "Falx",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7530000",
+   "gameId": 7530000,
+   "name": "Horned Warrior's Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-7500000",
+   "gameId": 7500000,
+   "name": "Spirit Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Sword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8520000",
+   "gameId": 8520000,
+   "name": "Horned Warrior's Greatsword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Curved Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14520000",
+   "gameId": 14520000,
+   "name": "Messmer Soldier's Axe",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14510000",
+   "gameId": 14510000,
+   "name": "Death Knight's Twin Axes",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14540000",
+   "gameId": 14540000,
+   "name": "Forked-Tongue Hatchet",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-14500000",
+   "gameId": 14500000,
+   "name": "Smithscript Axe",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Axe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15500000",
+   "gameId": 15500000,
+   "name": "Death Knight's Longhaft Axe",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-8500000",
+   "gameId": 8500000,
+   "name": "Putrescence Cleaver",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-15510000",
+   "gameId": 15510000,
+   "name": "Bonny Butchering Knife",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greataxe",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-11500000",
+   "gameId": 11500000,
+   "name": "Flowerstone Gavel",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-13500000",
+   "gameId": 13500000,
+   "name": "Serpent Flail",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Flail",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12500000",
+   "gameId": 12500000,
+   "name": "Smithscript Greathammer",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12520000",
+   "gameId": 12520000,
+   "name": "Black Steel Greathammer",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Hammer",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12510000",
+   "gameId": 12510000,
+   "name": "Anvil Hammer",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-12530000",
+   "gameId": 12530000,
+   "name": "Bloodfiend's Arm",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23500000",
+   "gameId": 23500000,
+   "name": "Devonia's Hammer",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23520000",
+   "gameId": 23520000,
+   "name": "Gazing Finger",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-23510000",
+   "gameId": 23510000,
+   "name": "Shadow Sunflower Blossom",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Colossal Weapon",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16540000",
+   "gameId": 16540000,
+   "name": "Bloodfiend's Fork",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16500000",
+   "gameId": 16500000,
+   "name": "Smithscript Spear",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16520000",
+   "gameId": 16520000,
+   "name": "Swift Spear",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17520000",
+   "gameId": 17520000,
+   "name": "Barbed Staff-Spear",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-16550000",
+   "gameId": 16550000,
+   "name": "Bloodfiend's Sacred Spear",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17510000",
+   "gameId": 17510000,
+   "name": "Messmer Soldier's Spear",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-17500000",
+   "gameId": 17500000,
+   "name": "Spear of the Impaler",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Spear",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18510000",
+   "gameId": 18510000,
+   "name": "Poleblade of the Bud",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-18500000",
+   "gameId": 18500000,
+   "name": "Spirit Glaive",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Halberd",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-19500000",
+   "gameId": 19500000,
+   "name": "Obsidian Lamina",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Reaper",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-20500000",
+   "gameId": 20500000,
+   "name": "Tooth Whip",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Whip",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21540000",
+   "gameId": 21540000,
+   "name": "Golem Fist",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21530000",
+   "gameId": 21530000,
+   "name": "Madding Hand",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21520000",
+   "gameId": 21520000,
+   "name": "Poisoned Hand",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21510000",
+   "gameId": 21510000,
+   "name": "Pata",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21500000",
+   "gameId": 21500000,
+   "name": "Thiollier's Hidden Needle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Fist",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-60510000",
+   "gameId": 60510000,
+   "name": "Dane's Footwork",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hand-To-Hand",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-60500000",
+   "gameId": 60500000,
+   "name": "Dryleaf Arts",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Hand-To-Hand",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-22500000",
+   "gameId": 22500000,
+   "name": "Claws of Night",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-68500000",
+   "gameId": 68500000,
+   "name": "Beast Claw",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Beast Claw",
+   "verifiedName": "game-text",
+   "sourceName": "Beast Claw (Weapon)",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-68510000",
+   "gameId": 68510000,
+   "name": "Red Bear's Claw",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Beast Claw",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-61510000",
+   "gameId": 61510000,
+   "name": "Chilling Perfume Bottle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Perfume Bottle",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-61540000",
+   "gameId": 61540000,
+   "name": "Deadly Poison Perfume Bottle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Perfume Bottle",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-61500000",
+   "gameId": 61500000,
+   "name": "Firespark Perfume Bottle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Perfume Bottle",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-61520000",
+   "gameId": 61520000,
+   "name": "Frenzyflame Perfume Bottle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Perfume Bottle",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-61530000",
+   "gameId": 61530000,
+   "name": "Lightning Perfume Bottle",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Perfume Bottle",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-40500000",
+   "gameId": 40500000,
+   "name": "Bone Bow",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-41510000",
+   "gameId": 41510000,
+   "name": "Ansbach's Longbow",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Bow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-42500000",
+   "gameId": 42500000,
+   "name": "Igon's Greatbow",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43500000",
+   "gameId": 43500000,
+   "name": "Repeating Crossbow",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-43510000",
+   "gameId": 43510000,
+   "name": "Spread Crossbow",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Crossbow",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-44500000",
+   "gameId": 44500000,
+   "name": "Rabbath's Cannon",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Ballista",
+   "verifiedName": "game-text",
+   "group": "Ranged"
+  },
+  {
+   "id": "weapon-33510000",
+   "gameId": 33510000,
+   "name": "Staff of the Great Beyond",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-33520000",
+   "gameId": 33520000,
+   "name": "Maternal Staff",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Glintstone Staff",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34500000",
+   "gameId": 34500000,
+   "name": "Dryleaf Seal",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34510000",
+   "gameId": 34510000,
+   "name": "Fire Knight's Seal",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-34520000",
+   "gameId": 34520000,
+   "name": "Spiraltree Seal",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sacred Seal",
+   "verifiedName": "game-text",
+   "group": "Catalysts"
+  },
+  {
+   "id": "weapon-24500000",
+   "gameId": 24500000,
+   "name": "Nanaya's Torch",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-24510000",
+   "gameId": 24510000,
+   "name": "Lamenting Visage",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Torch",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-21550000",
+   "gameId": 21550000,
+   "name": "Shield of Night",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-30510000",
+   "gameId": 30510000,
+   "name": "Smithscript Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Small Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31530000",
+   "gameId": 31530000,
+   "name": "Golden Lion Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31500000",
+   "gameId": 31500000,
+   "name": "Messmer Soldier Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31520000",
+   "gameId": 31520000,
+   "name": "Serpent Crest Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-31510000",
+   "gameId": 31510000,
+   "name": "Wolf Crest Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Medium Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-32500000",
+   "gameId": 32500000,
+   "name": "Black Steel Greatshield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-32520000",
+   "gameId": 32520000,
+   "name": "Verdigris Greatshield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Greatshield",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-62500000",
+   "gameId": 62500000,
+   "name": "Dueling Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-62510000",
+   "gameId": 62510000,
+   "name": "Carian Thrusting Shield",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Thrusting Shield",
+   "verifiedName": "game-text",
+   "group": "Shields"
+  },
+  {
+   "id": "weapon-64500000",
+   "gameId": 64500000,
+   "name": "Backhand Blade",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Backhand Blade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-64510000",
+   "gameId": 64510000,
+   "name": "Smithscript Cirque",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Backhand Blade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-64520000",
+   "gameId": 64520000,
+   "name": "Curseblade's Cirque",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Backhand Blade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-63500000",
+   "gameId": 63500000,
+   "name": "Smithscript Dagger",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Throwing Blade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-2520000",
+   "gameId": 2520000,
+   "name": "Star-Lined Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-9500000",
+   "gameId": 9500000,
+   "name": "Sword of Night",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-66510000",
+   "gameId": 66510000,
+   "name": "Dragon-Hunter's Great Katana",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-66500000",
+   "gameId": 66500000,
+   "name": "Great Katana",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-66520000",
+   "gameId": 66520000,
+   "name": "Rakshasa's Great Katana",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Great Katana",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10500000",
+   "gameId": 10500000,
+   "name": "Euporia",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-10510000",
+   "gameId": 10510000,
+   "name": "Black Steel Twinblade",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Twinblade",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-67510000",
+   "gameId": 67510000,
+   "name": "Leda's Sword",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-67500000",
+   "gameId": 67500000,
+   "name": "Milady",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Greatsword",
+   "verifiedName": "game-text",
+   "group": "Melee armaments"
+  },
+  {
+   "id": "weapon-67520000",
+   "gameId": 67520000,
+   "name": "Rellana's Twin Blades",
+   "category": "Weapon",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Light Greatsword",
+   "verifiedName": "game-text",
+   "sourceName": "Rellana's Twinblade",
+   "group": "Melee armaments"
+  }
+ ]
+}

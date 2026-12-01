@@ -1,0 +1,607 @@
+{
+ "meta": {
+  "dataset": "achievements",
+  "generated": "2026-12-01T13:15:31Z",
+  "sources": {
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — Achievements and Trophies (rev 81701)",
+   "gobluebro": "https://github.com/Gobluebro/Elden-Ring-Checklist.git@4682d46f1e"
+  },
+  "license": "CC BY-SA 3.0 (Fandom) / MIT (Gobluebro requirement lists)."
+ },
+ "records": [
+  {
+   "id": "ach-age-of-the-stars",
+   "name": "Age of the Stars",
+   "description": "Achieved the \"Age of the Stars\" ending",
+   "trophy": "Gold",
+   "gamerscore": 50,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-ancestor-spirit",
+   "name": "Ancestor Spirit",
+   "description": "Defeated Ancestor Spirit",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12080800"
+   ]
+  },
+  {
+   "id": "ach-astel-naturalborn-of-the-void",
+   "name": "Astel, Naturalborn of the Void",
+   "description": "Defeated Astel, Naturalborn of the Void",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12040800"
+   ]
+  },
+  {
+   "id": "ach-commander-niall",
+   "name": "Commander Niall",
+   "description": "Defeated Commander Niall",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1051570800"
+   ]
+  },
+  {
+   "id": "ach-dragonkin-soldier-of-nokstella",
+   "name": "Dragonkin Soldier of Nokstella",
+   "description": "Defeated Dragonkin Soldier of Nokstella",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12010800"
+   ]
+  },
+  {
+   "id": "ach-dragonlord-placidusax",
+   "name": "Dragonlord Placidusax",
+   "description": "Defeated Dragonlord Placidusax",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-13000830"
+   ]
+  },
+  {
+   "id": "ach-elden-lord",
+   "name": "Elden Lord",
+   "description": "Achieved the \"Elden Lord\" ending",
+   "trophy": "Gold",
+   "gamerscore": 50,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-elden-ring",
+   "name": "Elden Ring",
+   "description": "Obtained all trophies",
+   "trophy": "Platinum",
+   "gamerscore": 70,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-elemer-of-the-briar",
+   "name": "Elemer of the Briar",
+   "description": "Defeated Elemer of the Briar",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1039540800"
+   ]
+  },
+  {
+   "id": "ach-erdtree-aflame",
+   "name": "Erdtree Aflame",
+   "description": "Used kindling to set the Erdtree aflame",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-fire-giant",
+   "name": "Fire Giant",
+   "description": "Defeated Fire Giant",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1252520800"
+   ]
+  },
+  {
+   "id": "ach-god-slaying-armament",
+   "name": "God-Slaying Armament",
+   "description": "Upgraded any armament to its highest stage",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-godfrey-first-elden-lord",
+   "name": "Godfrey, First Elden Lord",
+   "description": "Defeated Godfrey, First Elden Lord (Erdtree Sanctuary)",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-11050800"
+   ]
+  },
+  {
+   "id": "ach-godskin-duo",
+   "name": "Godskin Duo",
+   "description": "Defeated Godskin Duo",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-13000850"
+   ]
+  },
+  {
+   "id": "ach-godskin-noble",
+   "name": "Godskin Noble",
+   "description": "Defeated Godskin Noble",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-16000850"
+   ]
+  },
+  {
+   "id": "ach-great-rune",
+   "name": "Great Rune",
+   "description": "Restored the power of a Great Rune",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-hoarah-loux-warrior",
+   "name": "Hoarah Loux, Warrior",
+   "description": "Defeated Hoarah Loux, Warrior (Leyndell, Ashen Capital)",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-11050800"
+   ]
+  },
+  {
+   "id": "ach-legendary-armaments",
+   "name": "Legendary Armaments",
+   "description": "Acquired all legendary armaments",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements",
+    "gobluebro"
+   ],
+   "items": [
+    "weapon-4100000",
+    "weapon-3150000",
+    "weapon-7100000",
+    "weapon-2140000",
+    "weapon-12200000",
+    "weapon-3170000",
+    "weapon-4080000",
+    "weapon-16090000",
+    "weapon-3090000"
+   ]
+  },
+  {
+   "id": "ach-legendary-ashen-remains",
+   "name": "Legendary Ashen Remains",
+   "description": "Acquired all legendary ashen remains",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements",
+    "gobluebro"
+   ],
+   "items": [
+    "spirit-ash-1073999824",
+    "spirit-ash-1073997824",
+    "spirit-ash-1073941824",
+    "spirit-ash-1073948824",
+    "spirit-ash-1073998824",
+    "spirit-ash-1073964824"
+   ]
+  },
+  {
+   "id": "ach-legendary-sorceries-and-incantations",
+   "name": "Legendary Sorceries and Incantations",
+   "description": "Acquired all legendary sorceries and incantations",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements",
+    "gobluebro"
+   ],
+   "items": [
+    "spell-1073747934",
+    "spell-1073746034",
+    "spell-1073748544",
+    "spell-1073746185",
+    "spell-1073746024",
+    "spell-1073746044",
+    "spell-1073748914"
+   ]
+  },
+  {
+   "id": "ach-legendary-talismans",
+   "name": "Legendary Talismans",
+   "description": "Acquired all legendary talismans",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements",
+    "gobluebro"
+   ],
+   "items": [
+    "talisman-536873982",
+    "talisman-536871963",
+    "talisman-536874002",
+    "talisman-536872052",
+    "talisman-536874915",
+    "talisman-536872133",
+    "talisman-536873972",
+    "talisman-536871954"
+   ]
+  },
+  {
+   "id": "ach-leonine-misbegotten",
+   "name": "Leonine Misbegotten",
+   "description": "Defeated the Leonine Misbegotten",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1043300800"
+   ]
+  },
+  {
+   "id": "ach-lichdragon-fortissax",
+   "name": "Lichdragon Fortissax",
+   "description": "Defeated Lichdragon Fortissax",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12030850"
+   ]
+  },
+  {
+   "id": "ach-lord-of-frenzied-flame",
+   "name": "Lord of Frenzied Flame",
+   "description": "Achieved the \"Lord of Frenzied Flame\" ending",
+   "trophy": "Gold",
+   "gamerscore": 50,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-loretta-knight-of-the-haligtree",
+   "name": "Loretta, Knight of the Haligtree",
+   "description": "Defeated Loretta, Knight of the Haligtree",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-15000850"
+   ]
+  },
+  {
+   "id": "ach-magma-wyrm-makar",
+   "name": "Magma Wyrm Makar",
+   "description": "Defeated Magma Wyrm Makar",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-39200800"
+   ]
+  },
+  {
+   "id": "ach-maliketh-the-black-blade",
+   "name": "Maliketh the Black Blade",
+   "description": "Defeated Maliketh the Black Blade",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-13000800"
+   ]
+  },
+  {
+   "id": "ach-margit-the-fell-omen",
+   "name": "Margit, the Fell Omen",
+   "description": "Defeated Margit, the Fell Omen",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-10000850"
+   ]
+  },
+  {
+   "id": "ach-mimic-tear",
+   "name": "Mimic Tear",
+   "description": "Defeated Mimic Tear",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12020850"
+   ]
+  },
+  {
+   "id": "ach-mohg-the-omen",
+   "name": "Mohg, the Omen",
+   "description": "Defeated Mohg, the Omen",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-35000800"
+   ]
+  },
+  {
+   "id": "ach-red-wolf-of-radagon",
+   "name": "Red Wolf of Radagon",
+   "description": "Defeated the Red Wolf of Radagon",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-14000850"
+   ]
+  },
+  {
+   "id": "ach-regal-ancestor-spirit",
+   "name": "Regal Ancestor Spirit",
+   "description": "Defeated Regal Ancestor Spirit",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12090800"
+   ]
+  },
+  {
+   "id": "ach-rennala-queen-of-the-full-moon",
+   "name": "Rennala, Queen of the Full Moon",
+   "description": "Defeated Rennala, Queen of the Full Moon",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-14000800"
+   ]
+  },
+  {
+   "id": "ach-roundtable-hold",
+   "name": "Roundtable Hold",
+   "description": "Arrived at Roundtable Hold",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ]
+  },
+  {
+   "id": "ach-royal-knight-loretta",
+   "name": "Royal Knight Loretta",
+   "description": "Defeated Royal Knight Loretta",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1035500800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-godrick",
+   "name": "Shardbearer Godrick",
+   "description": "Defeated Shardbearer Godrick",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-10000800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-malenia",
+   "name": "Shardbearer Malenia",
+   "description": "Defeated Shardbearer Malenia",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-15000800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-mohg",
+   "name": "Shardbearer Mohg",
+   "description": "Defeated Shardbearer Mohg",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-35000800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-morgott",
+   "name": "Shardbearer Morgott",
+   "description": "Defeated Shardbearer Morgott",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-11000800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-radahn",
+   "name": "Shardbearer Radahn",
+   "description": "Defeated Shardbearer Radahn",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-1252380800"
+   ]
+  },
+  {
+   "id": "ach-shardbearer-rykard",
+   "name": "Shardbearer Rykard",
+   "description": "Defeated Shardbearer Rykard",
+   "trophy": "Silver",
+   "gamerscore": 30,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-16000800"
+   ]
+  },
+  {
+   "id": "ach-valiant-gargoyles",
+   "name": "Valiant Gargoyles",
+   "description": "Defeated Valiant Gargoyles",
+   "trophy": "Bronze",
+   "gamerscore": 15,
+   "dlc": false,
+   "sources": [
+    "fandom-achievements"
+   ],
+   "bosses": [
+    "boss-12020800"
+   ]
+  }
+ ]
+}

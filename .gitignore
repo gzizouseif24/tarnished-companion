@@ -3,3 +3,5 @@ node_modules/
 *.tsbuildinfo
 .env
 .env.*
+pipeline/.cache/
+__pycache__/

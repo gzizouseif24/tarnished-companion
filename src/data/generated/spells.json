@@ -1,0 +1,2571 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "spells"
+ },
+ "records": [
+  {
+   "id": "spell-1073745824",
+   "gameId": 1073745824,
+   "name": "Glintstone Pebble",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745825",
+   "gameId": 1073745825,
+   "name": "Great Glintstone Shard",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745834",
+   "gameId": 1073745834,
+   "name": "Swift Glintstone Shard",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745844",
+   "gameId": 1073745844,
+   "name": "Glintstone Cometshard",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745845",
+   "gameId": 1073745845,
+   "name": "Comet",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745854",
+   "gameId": 1073745854,
+   "name": "Shard Spiral",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745864",
+   "gameId": 1073745864,
+   "name": "Glintstone Stars",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745874",
+   "gameId": 1073745874,
+   "name": "Star Shower",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745884",
+   "gameId": 1073745884,
+   "name": "Crystal Barrage",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745894",
+   "gameId": 1073745894,
+   "name": "Glintstone Arc",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745904",
+   "gameId": 1073745904,
+   "name": "Cannon of Haima",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745914",
+   "gameId": 1073745914,
+   "name": "Crystal Burst",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745924",
+   "gameId": 1073745924,
+   "name": "Shatter Earth",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745934",
+   "gameId": 1073745934,
+   "name": "Rock Blaster",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745944",
+   "gameId": 1073745944,
+   "name": "Gavel of Haima",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745954",
+   "gameId": 1073745954,
+   "name": "Terra Magicus",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073745964",
+   "gameId": 1073745964,
+   "name": "Starlight",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746024",
+   "gameId": 1073746024,
+   "name": "Comet Azur",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746034",
+   "gameId": 1073746034,
+   "name": "Founding Rain of Stars",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746044",
+   "gameId": 1073746044,
+   "name": "Stars of Ruin",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746124",
+   "gameId": 1073746124,
+   "name": "Glintblade Phalanx",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746125",
+   "gameId": 1073746125,
+   "name": "Carian Phalanx",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746126",
+   "gameId": 1073746126,
+   "name": "Greatblade Phalanx",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746184",
+   "gameId": 1073746184,
+   "name": "Rennala's Full Moon",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746185",
+   "gameId": 1073746185,
+   "name": "Ranni's Dark Moon",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746194",
+   "gameId": 1073746194,
+   "name": "Magic Downpour",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746204",
+   "gameId": 1073746204,
+   "name": "Loretta's Greatbow",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746205",
+   "gameId": 1073746205,
+   "name": "Loretta's Mastery",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746214",
+   "gameId": 1073746214,
+   "name": "Magic Glintblade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746224",
+   "gameId": 1073746224,
+   "name": "Glintstone Icecrag",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746234",
+   "gameId": 1073746234,
+   "name": "Zamor Ice Storm",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746244",
+   "gameId": 1073746244,
+   "name": "Freezing Mist",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746254",
+   "gameId": 1073746254,
+   "name": "Carian Greatsword",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746255",
+   "gameId": 1073746255,
+   "name": "Adula's Moonblade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746264",
+   "gameId": 1073746264,
+   "name": "Carian Slicer",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746274",
+   "gameId": 1073746274,
+   "name": "Carian Piercer",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746284",
+   "gameId": 1073746284,
+   "name": "Scholar's Armament",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746294",
+   "gameId": 1073746294,
+   "name": "Scholar's Shield",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746304",
+   "gameId": 1073746304,
+   "name": "Lucidity",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746314",
+   "gameId": 1073746314,
+   "name": "Frozen Armament",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746324",
+   "gameId": 1073746324,
+   "name": "Shattering Crystal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746334",
+   "gameId": 1073746334,
+   "name": "Crystal Release",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746344",
+   "gameId": 1073746344,
+   "name": "Crystal Torrent",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746424",
+   "gameId": 1073746424,
+   "name": "Ambush Shard",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746434",
+   "gameId": 1073746434,
+   "name": "Night Shard",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746444",
+   "gameId": 1073746444,
+   "name": "Night Comet",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746454",
+   "gameId": 1073746454,
+   "name": "Thops's Barrier",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746464",
+   "gameId": 1073746464,
+   "name": "Carian Retaliation",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746474",
+   "gameId": 1073746474,
+   "name": "Eternal Darkness",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746484",
+   "gameId": 1073746484,
+   "name": "Unseen Blade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746494",
+   "gameId": 1073746494,
+   "name": "Unseen Form",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746524",
+   "gameId": 1073746524,
+   "name": "Meteorite",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746525",
+   "gameId": 1073746525,
+   "name": "Meteorite of Astel",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746534",
+   "gameId": 1073746534,
+   "name": "Rock Sling",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746544",
+   "gameId": 1073746544,
+   "name": "Gravity Well",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746545",
+   "gameId": 1073746545,
+   "name": "Collapsing Stars",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746624",
+   "gameId": 1073746624,
+   "name": "Magma Shot",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746634",
+   "gameId": 1073746634,
+   "name": "Gelmir's Fury",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746644",
+   "gameId": 1073746644,
+   "name": "Roiling Magma",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746654",
+   "gameId": 1073746654,
+   "name": "Rykard's Rancor",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746724",
+   "gameId": 1073746724,
+   "name": "Briars of Sin",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746734",
+   "gameId": 1073746734,
+   "name": "Briars of Punishment",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746824",
+   "gameId": 1073746824,
+   "name": "Rancorcall",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746825",
+   "gameId": 1073746825,
+   "name": "Ancient Death Rancor",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746834",
+   "gameId": 1073746834,
+   "name": "Explosive Ghostflame",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746844",
+   "gameId": 1073746844,
+   "name": "Fia's Mist",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746854",
+   "gameId": 1073746854,
+   "name": "Tibia's Summons",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746864",
+   "gameId": 1073746864,
+   "name": "Death Lightning",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746924",
+   "gameId": 1073746924,
+   "name": "Oracle Bubbles",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073746934",
+   "gameId": 1073746934,
+   "name": "Great Oracular Bubble",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747824",
+   "gameId": 1073747824,
+   "name": "Catch Flame",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747825",
+   "gameId": 1073747825,
+   "name": "O, Flame!",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747834",
+   "gameId": 1073747834,
+   "name": "Flame Sling",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747844",
+   "gameId": 1073747844,
+   "name": "Flame, Fall Upon Them",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747854",
+   "gameId": 1073747854,
+   "name": "Whirl, O Flame!",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747864",
+   "gameId": 1073747864,
+   "name": "Flame, Cleanse Me",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747874",
+   "gameId": 1073747874,
+   "name": "Flame, Grant Me Strength",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747884",
+   "gameId": 1073747884,
+   "name": "Flame, Protect Me",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747924",
+   "gameId": 1073747924,
+   "name": "Giantsflame Take Thee",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747934",
+   "gameId": 1073747934,
+   "name": "Flame of the Fell God",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073747944",
+   "gameId": 1073747944,
+   "name": "Burn, O Flame!",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748034",
+   "gameId": 1073748034,
+   "name": "Black Flame",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748044",
+   "gameId": 1073748044,
+   "name": "Surge, O Flame!",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748054",
+   "gameId": 1073748054,
+   "name": "Scouring Black Flame",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748064",
+   "gameId": 1073748064,
+   "name": "Black Flame Ritual",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748074",
+   "gameId": 1073748074,
+   "name": "Black Flame Blade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748084",
+   "gameId": 1073748084,
+   "name": "Black Flame's Protection",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748094",
+   "gameId": 1073748094,
+   "name": "Noble Presence",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748124",
+   "gameId": 1073748124,
+   "name": "Bloodflame Talons",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748134",
+   "gameId": 1073748134,
+   "name": "Bloodboon",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748144",
+   "gameId": 1073748144,
+   "name": "Bloodflame Blade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748154",
+   "gameId": 1073748154,
+   "name": "Barrier of Gold",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748164",
+   "gameId": 1073748164,
+   "name": "Protection of the Erdtree",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748224",
+   "gameId": 1073748224,
+   "name": "Rejection",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748234",
+   "gameId": 1073748234,
+   "name": "Wrath of Gold",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748244",
+   "gameId": 1073748244,
+   "name": "Urgent Heal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748245",
+   "gameId": 1073748245,
+   "name": "Heal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748246",
+   "gameId": 1073748246,
+   "name": "Great Heal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748247",
+   "gameId": 1073748247,
+   "name": "Lord's Heal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748248",
+   "gameId": 1073748248,
+   "name": "Erdtree Heal",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748254",
+   "gameId": 1073748254,
+   "name": "Blessing's Boon",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748255",
+   "gameId": 1073748255,
+   "name": "Blessing of the Erdtree",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748264",
+   "gameId": 1073748264,
+   "name": "Cure Poison",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748265",
+   "gameId": 1073748265,
+   "name": "Lord's Aid",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748274",
+   "gameId": 1073748274,
+   "name": "Flame Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748284",
+   "gameId": 1073748284,
+   "name": "Magic Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748294",
+   "gameId": 1073748294,
+   "name": "Lightning Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748304",
+   "gameId": 1073748304,
+   "name": "Divine Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748314",
+   "gameId": 1073748314,
+   "name": "Lord's Divine Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748324",
+   "gameId": 1073748324,
+   "name": "Night Maiden's Mist",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748334",
+   "gameId": 1073748334,
+   "name": "Assassin's Approach",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748344",
+   "gameId": 1073748344,
+   "name": "Shadow Bait",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748354",
+   "gameId": 1073748354,
+   "name": "Darkness",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748424",
+   "gameId": 1073748424,
+   "name": "Golden Vow",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748524",
+   "gameId": 1073748524,
+   "name": "Discus of Light",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748525",
+   "gameId": 1073748525,
+   "name": "Triple Rings of Light",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748534",
+   "gameId": 1073748534,
+   "name": "Radagon's Rings of Light",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748544",
+   "gameId": 1073748544,
+   "name": "Elden Stars",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748554",
+   "gameId": 1073748554,
+   "name": "Law of Regression",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748564",
+   "gameId": 1073748564,
+   "name": "Immutable Shield",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748574",
+   "gameId": 1073748574,
+   "name": "Litany of Proper Death",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748584",
+   "gameId": 1073748584,
+   "name": "Law of Causality",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748594",
+   "gameId": 1073748594,
+   "name": "Order's Blade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748604",
+   "gameId": 1073748604,
+   "name": "Order Healing",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748624",
+   "gameId": 1073748624,
+   "name": "Bestial Sling",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748634",
+   "gameId": 1073748634,
+   "name": "Stone of Gurranq",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748644",
+   "gameId": 1073748644,
+   "name": "Beast Claw",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748654",
+   "gameId": 1073748654,
+   "name": "Gurranq's Beast Claw",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748664",
+   "gameId": 1073748664,
+   "name": "Bestial Vitality",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748674",
+   "gameId": 1073748674,
+   "name": "Bestial Constitution",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748724",
+   "gameId": 1073748724,
+   "name": "Lightning Spear",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748734",
+   "gameId": 1073748734,
+   "name": "Ancient Dragons' Lightning Strike",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748744",
+   "gameId": 1073748744,
+   "name": "Lightning Strike",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748745",
+   "gameId": 1073748745,
+   "name": "Frozen Lightning Spear",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748754",
+   "gameId": 1073748754,
+   "name": "Honed Bolt",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748764",
+   "gameId": 1073748764,
+   "name": "Ancient Dragons' Lightning Spear",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748765",
+   "gameId": 1073748765,
+   "name": "Fortissax's Lightning Spear",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748774",
+   "gameId": 1073748774,
+   "name": "Lansseax's Glaive",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748784",
+   "gameId": 1073748784,
+   "name": "Electrify Armament",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748794",
+   "gameId": 1073748794,
+   "name": "Vyke's Dragonbolt",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748795",
+   "gameId": 1073748795,
+   "name": "Dragonbolt Blessing",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748824",
+   "gameId": 1073748824,
+   "name": "Dragonfire",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748825",
+   "gameId": 1073748825,
+   "name": "Agheel's Flame",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748834",
+   "gameId": 1073748834,
+   "name": "Magma Breath",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748835",
+   "gameId": 1073748835,
+   "name": "Theodorix's Magma",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748844",
+   "gameId": 1073748844,
+   "name": "Dragonice",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748845",
+   "gameId": 1073748845,
+   "name": "Borealis's Mist",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748854",
+   "gameId": 1073748854,
+   "name": "Rotten Breath",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748855",
+   "gameId": 1073748855,
+   "name": "Ekzykes's Decay",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748864",
+   "gameId": 1073748864,
+   "name": "Glintstone Breath",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748865",
+   "gameId": 1073748865,
+   "name": "Smarag's Glintstone Breath",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748874",
+   "gameId": 1073748874,
+   "name": "Placidusax's Ruin",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748884",
+   "gameId": 1073748884,
+   "name": "Dragonclaw",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748904",
+   "gameId": 1073748904,
+   "name": "Dragonmaw",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073748914",
+   "gameId": 1073748914,
+   "name": "Greyoll's Roar",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749024",
+   "gameId": 1073749024,
+   "name": "Pest Threads",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749034",
+   "gameId": 1073749034,
+   "name": "Swarm of Flies",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749044",
+   "gameId": 1073749044,
+   "name": "Poison Mist",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749054",
+   "gameId": 1073749054,
+   "name": "Poison Armament",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749064",
+   "gameId": 1073749064,
+   "name": "Scarlet Aeonia",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749124",
+   "gameId": 1073749124,
+   "name": "Inescapable Frenzy",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749134",
+   "gameId": 1073749134,
+   "name": "The Flame of Frenzy",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749135",
+   "gameId": 1073749135,
+   "name": "Unendurable Frenzy",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749144",
+   "gameId": 1073749144,
+   "name": "Frenzied Burst",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749154",
+   "gameId": 1073749154,
+   "name": "Howl of Shabriri",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749324",
+   "gameId": 1073749324,
+   "name": "Aspects of the Crucible: Tail",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749334",
+   "gameId": 1073749334,
+   "name": "Aspects of the Crucible: Horns",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749344",
+   "gameId": 1073749344,
+   "name": "Aspects of the Crucible: Breath",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749354",
+   "gameId": 1073749354,
+   "name": "Black Blade",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749724",
+   "gameId": 1073749724,
+   "name": "Fire's Deadly Sin",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1073749727",
+   "gameId": 1073749727,
+   "name": "Golden Lightning Fortification",
+   "category": "Spell",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746124",
+   "gameId": 1075746124,
+   "name": "Miriam's Vanishing",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746134",
+   "gameId": 1075746134,
+   "name": "Glintblade Trio",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746144",
+   "gameId": 1075746144,
+   "name": "Rellana's Twin Moons",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746324",
+   "gameId": 1075746324,
+   "name": "Glintstone Nail",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746334",
+   "gameId": 1075746334,
+   "name": "Glintstone Nails",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746524",
+   "gameId": 1075746524,
+   "name": "Blades of Stone",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746534",
+   "gameId": 1075746534,
+   "name": "Gravitational Missile",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746724",
+   "gameId": 1075746724,
+   "name": "Mantle of Thorns",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746734",
+   "gameId": 1075746734,
+   "name": "Impenetrable Thorns",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749234",
+   "gameId": 1075749234,
+   "name": "Fleeting Microcosm",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749244",
+   "gameId": 1075749244,
+   "name": "Cherishing Fingers",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075746824",
+   "gameId": 1075746824,
+   "name": "Rings of Spectral Light",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748024",
+   "gameId": 1075748024,
+   "name": "Vortex of Putrescence",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748034",
+   "gameId": 1075748034,
+   "name": "Mass of Putrescence",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Sorcery",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748224",
+   "gameId": 1075748224,
+   "name": "Heal from Afar",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748474",
+   "gameId": 1075748474,
+   "name": "Aspects of the Crucible: Thorns",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748484",
+   "gameId": 1075748484,
+   "name": "Aspects of the Crucible: Bloom",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748494",
+   "gameId": 1075748494,
+   "name": "Minor Erdtree",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748504",
+   "gameId": 1075748504,
+   "name": "Land of Shadow",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text",
+   "sourceName": "Land of Shadow (Incantation)"
+  },
+  {
+   "id": "spell-1075748514",
+   "gameId": 1075748514,
+   "name": "Wrath from Afar",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748534",
+   "gameId": 1075748534,
+   "name": "Multilayered Ring of Light",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748524",
+   "gameId": 1075748524,
+   "name": "Light of Miquella",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748724",
+   "gameId": 1075748724,
+   "name": "Knight's Lightning Spear",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748734",
+   "gameId": 1075748734,
+   "name": "Dragonbolt of Florissax",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748744",
+   "gameId": 1075748744,
+   "name": "Electrocharge",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749424",
+   "gameId": 1075749424,
+   "name": "Watchful Spirit",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749524",
+   "gameId": 1075749524,
+   "name": "Golden Arcs",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749534",
+   "gameId": 1075749534,
+   "name": "Giant Golden Arc",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749544",
+   "gameId": 1075749544,
+   "name": "Spira",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749554",
+   "gameId": 1075749554,
+   "name": "Divine Beast Tornado",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749564",
+   "gameId": 1075749564,
+   "name": "Divine Bird Feathers",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749624",
+   "gameId": 1075749624,
+   "name": "Fire Serpent",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749634",
+   "gameId": 1075749634,
+   "name": "Rain of Fire",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749644",
+   "gameId": 1075749644,
+   "name": "Messmer's Orb",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748624",
+   "gameId": 1075748624,
+   "name": "Roar of Rugalea",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748124",
+   "gameId": 1075748124,
+   "name": "Furious Blade of Ansbach",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749024",
+   "gameId": 1075749024,
+   "name": "Rotten Butterflies",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749034",
+   "gameId": 1075749034,
+   "name": "Pest-Thread Spears",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075749124",
+   "gameId": 1075749124,
+   "name": "Midra's Flame of Frenzy",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748824",
+   "gameId": 1075748824,
+   "name": "Bayle's Tyranny",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748834",
+   "gameId": 1075748834,
+   "name": "Bayle's Flame Lightning",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "spell-1075748844",
+   "gameId": 1075748844,
+   "name": "Ghostflame Breath",
+   "category": "Spell",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Incantation",
+   "verifiedName": "game-text"
+  }
+ ]
+}

@@ -1,0 +1,1780 @@
+{
+ "meta": {
+  "dataset": "npcs",
+  "generated": "2026-12-01T13:15:31Z",
+  "sources": {
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0) — NPCs (rev 82108)"
+  },
+  "license": "CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors."
+ },
+ "records": [
+  {
+   "id": "npc-abandoned-merchant",
+   "name": "Abandoned Merchant",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Abandoned_Merchant",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-adan-thief-of-fire",
+   "name": "Adan, Thief of Fire",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Adan%2C_Thief_of_Fire",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-alexander-warrior-jar",
+   "name": "Alexander, Warrior Jar",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Alexander%2C_Warrior_Jar",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormhill",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-amy-third-sister",
+   "name": "Amy, Third Sister",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Amy%2C_Third_Sister",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-anastasia-tarnished-eater",
+   "name": "Anastasia, Tarnished-Eater",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Anastasia%2C_Tarnished-Eater",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-ancient-dragon-man",
+   "name": "Ancient Dragon-Man",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Ancient_Dragon-Man",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-aurelia",
+   "name": "Aurelia",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Aurelia",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-aureliette",
+   "name": "Aureliette",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Aureliette",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "npc-baleful-shadow",
+   "name": "Baleful Shadow",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Baleful_Shadow",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-blackguard",
+   "name": "Blackguard",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Blackguard",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-blaidd-the-half-wolf",
+   "name": "Blaidd the Half-Wolf",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Blaidd_the_Half-Wolf",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-bloody-finger-hunter-yura",
+   "name": "Bloody Finger Hunter Yura",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Hunter_Yura",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-bloody-finger-nerijus",
+   "name": "Bloody Finger Nerijus",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Nerijus",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-bloody-finger-okina",
+   "name": "Bloody Finger Okina",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Okina",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-bloody-finger-ravenmount-assassin",
+   "name": "Bloody Finger Ravenmount Assassin",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Bloody_Finger_Ravenmount_Assassin",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-boc-the-seamster",
+   "name": "Boc the Seamster",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Boc_the_Seamster",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-brother-corhyn",
+   "name": "Brother Corhyn",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Brother_Corhyn",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-castellan-edgar",
+   "name": "Castellan Edgar",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Castellan_Edgar",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "npc-castellan-jerren",
+   "name": "Castellan Jerren",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Castellan_Jerren",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-chief-guardian-arghanthy",
+   "name": "Chief Guardian Arghanthy",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Chief_Guardian_Arghanthy",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-count-ymir-high-priest",
+   "name": "Count Ymir, High Priest",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Count_Ymir%2C_High_Priest",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-count-ymir-mother-of-fingers",
+   "name": "Count Ymir, Mother of Fingers",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Count_Ymir%2C_Mother_of_Fingers",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-d-beholder-of-death",
+   "name": "D, Beholder of Death",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/D%2C_Beholder_of_Death",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Nokron, Eternal City",
+   "region": "Underground"
+  },
+  {
+   "id": "npc-d-hunter-of-the-dead",
+   "name": "D, Hunter of the Dead",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/D%2C_Hunter_of_the_Dead",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormhill",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-dancer-of-ranah",
+   "name": "Dancer of Ranah",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Dancer_of_Ranah",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-demi-human-boc",
+   "name": "Demi-Human Boc",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Demi-Human_Boc",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-dolores-the-sleeping-arrow",
+   "name": "Dolores the Sleeping Arrow",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Dolores_the_Sleeping_Arrow",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-dragon-communion-priestess",
+   "name": "Dragon Communion Priestess",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Dragon_Communion_Priestess",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-drake-warrior-igon",
+   "name": "Drake Warrior Igon",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Drake_Warrior_Igon",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-dryleaf-dane",
+   "name": "Dryleaf Dane",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Dryleaf_Dane",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-dung-eater",
+   "name": "Dung Eater",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Dung_Eater",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "npc-edgar-the-revenger",
+   "name": "Edgar the Revenger",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Edgar_the_Revenger",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-eleonora-violet-bloody-finger",
+   "name": "Eleonora, Violet Bloody Finger",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Eleonora%2C_Violet_Bloody_Finger",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-ensha-of-the-royal-remains",
+   "name": "Ensha of the Royal Remains",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Ensha_of_the_Royal_Remains",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-errant-sorcerer-wilhelm",
+   "name": "Errant Sorcerer Wilhelm",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Errant_Sorcerer_Wilhelm",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-esgar-priest-of-blood",
+   "name": "Esgar, Priest of Blood",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Esgar%2C_Priest_of_Blood",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-festering-fingerprint-vyke",
+   "name": "Festering Fingerprint Vyke",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Festering_Fingerprint_Vyke",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-fias-champions",
+   "name": "Fia's Champions",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Fia%27s_Champions",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-fia-deathbed-companion",
+   "name": "Fia, Deathbed Companion",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Fia%2C_Deathbed_Companion",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-finger-maiden",
+   "name": "Finger Maiden",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Finger_Maiden",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-finger-maiden-hyetta",
+   "name": "Finger Maiden Hyetta",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Finger_Maiden_Hyetta",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-finger-maiden-therolina",
+   "name": "Finger Maiden Therolina",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Finger_Maiden_Therolina",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-finger-reader-crone",
+   "name": "Finger Reader Crone",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Finger_Reader_Crone",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormhill",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-finger-reader-enia",
+   "name": "Finger Reader Enia",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Finger_Reader_Enia",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-fire-knight-queelign",
+   "name": "Fire Knight Queelign",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Fire_Knight_Queelign",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-flame-guardian",
+   "name": "Flame Guardian",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Flame_Guardian",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-forager-brood",
+   "name": "Forager Brood",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Forager_Brood",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-fractured-marika",
+   "name": "Fractured Marika",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Fractured_Marika",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-gatekeeper-gostoc",
+   "name": "Gatekeeper Gostoc",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Gatekeeper_Gostoc",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-godrick-the-grafted",
+   "name": "Godrick the Grafted",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Godrick_the_Grafted",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-godwyns-wet-nurse",
+   "name": "Godwyn's Wet Nurse",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Godwyn%27s_Wet_Nurse",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-great-horned-tragoth",
+   "name": "Great Horned Tragoth",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Great_Horned_Tragoth",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-great-jar",
+   "name": "Great Jar",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Great_Jar",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-greater-potentate",
+   "name": "Greater Potentate",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Greater_Potentate",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-gurranq-beast-clergyman",
+   "name": "Gurranq, Beast Clergyman",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Gurranq%2C_Beast_Clergyman",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Greyoll's Dragonbarrow",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-heartbroken-maiden",
+   "name": "Heartbroken Maiden",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Heartbroken_Maiden",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-hermit-merchant-ainsel-river",
+   "name": "Hermit Merchant (Ainsel River)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Ainsel_River%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-hermit-merchant-altus-plateau",
+   "name": "Hermit Merchant (Altus Plateau)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Altus_Plateau%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-hermit-merchant-mountaintops-of-the-giants",
+   "name": "Hermit Merchant (Mountaintops of the Giants)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Hermit_Merchant_%28Mountaintops_of_the_Giants%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-hornsent-npc",
+   "name": "Hornsent",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Hornsent_%28NPC%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-hornsent-grandam",
+   "name": "Hornsent Grandam",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Hornsent_Grandam",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-igon",
+   "name": "Igon",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Igon",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-imprisoned-merchant",
+   "name": "Imprisoned Merchant",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Imprisoned_Merchant",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-inaba-disciple-of-okina",
+   "name": "Inaba, Disciple of Okina",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Inaba%2C_Disciple_of_Okina",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-inquisitor-ghiza",
+   "name": "Inquisitor Ghiza",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Inquisitor_Ghiza",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-irina-of-morne",
+   "name": "Irina of Morne",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Irina_of_Morne",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Weeping Peninsula",
+   "region": "Weeping Peninsula"
+  },
+  {
+   "id": "npc-isolated-merchant-dragonbarrow",
+   "name": "Isolated Merchant (Dragonbarrow)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Dragonbarrow%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-isolated-merchant-liurnia-of-the-lakes",
+   "name": "Isolated Merchant (Liurnia)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Liurnia_of_the_Lakes%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-isolated-merchant-weeping-peninsula",
+   "name": "Isolated Merchant (Weeping Peninsula)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Isolated_Merchant_%28Weeping_Peninsula%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-jar-bairn",
+   "name": "Jar-Bairn",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Jar-Bairn",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-jarwight",
+   "name": "Jarwight",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Jarwight",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-jol-n-swordhand-of-night",
+   "name": "Jolán, Swordhand of Night",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Jol%C3%A1n%2C_Swordhand_of_Night",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-juno-hoslow-knight-of-blood",
+   "name": "Juno Hoslow, Knight of Blood",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Juno_Hoslow%2C_Knight_of_Blood",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-keeper-of-forbidden-lands",
+   "name": "Keeper of Forbidden Lands",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Keeper_of_Forbidden_Lands",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-kenneth-haight-limgrave-heir",
+   "name": "Kenneth Haight, Limgrave Heir",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Kenneth_Haight%2C_Limgrave_Heir",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-knight-bernahl",
+   "name": "Knight Bernahl",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Knight_Bernahl",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormhill",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-knight-diallos",
+   "name": "Knight Diallos",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Knight_Diallos",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-knight-of-the-great-jar",
+   "name": "Knight of the Great Jar",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Knight_of_the_Great_Jar",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-knight-of-the-solitary-gaol",
+   "name": "Knight of the Solitary Gaol",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Knight_of_the_Solitary_Gaol",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-lamenter",
+   "name": "Lamenter",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Lamenter",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-lanya",
+   "name": "Lanya",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Lanya",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-latenna-the-albinauric",
+   "name": "Latenna the Albinauric",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Latenna_the_Albinauric",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-lightseeker-hyetta",
+   "name": "Lightseeker Hyetta",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Lightseeker_Hyetta",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-lionel-the-lionhearted",
+   "name": "Lionel the Lionhearted",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Lionel_the_Lionhearted",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-lobo",
+   "name": "Lobo",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Lobo",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-logur-the-beast-claw",
+   "name": "Logur, the Beast Claw",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Logur%2C_the_Beast_Claw",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-mad-tongue-alberich",
+   "name": "Mad Tongue Alberich",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Mad_Tongue_Alberich",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-madding-hand",
+   "name": "Madding Hand",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Madding_Hand",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-maleigh-marais-shaded-castle-castellan",
+   "name": "Maleigh Marais, Shaded Castle Castellan",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Maleigh_Marais%2C_Shaded_Castle_Castellan",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-mary-eldest-sister",
+   "name": "Mary, Eldest Sister",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Mary%2C_Eldest_Sister",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-maureen-second-sister",
+   "name": "Maureen, Second Sister",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Maureen%2C_Second_Sister",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-melina",
+   "name": "Melina",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Melina",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-merchant-kal",
+   "name": "Merchant Kalé",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Merchant_Kal%C3%A9",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-millicent",
+   "name": "Millicent",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Millicent",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-miriel-pastor-of-vows",
+   "name": "Miriel, Pastor of Vows",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Miriel%2C_Pastor_of_Vows",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-moongrum-carian-knight",
+   "name": "Moongrum, Carian Knight",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Moongrum%2C_Carian_Knight",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-moonrithyll-carian-knight",
+   "name": "Moonrithyll, Carian Knight",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Moonrithyll%2C_Carian_Knight",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-moore",
+   "name": "Moore",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Moore",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-morgott-the-omen-king",
+   "name": "Morgott, the Omen King",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Morgott%2C_the_Omen_King",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nameless-white-mask",
+   "name": "Nameless White Mask",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nameless_White_Mask",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nanaya",
+   "name": "Nanaya",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nanaya",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-necromancer-garris",
+   "name": "Necromancer Garris",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Necromancer_Garris",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-needle-knight-leda",
+   "name": "Needle Knight Leda",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Needle_Knight_Leda",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-nepheli-loux-warrior",
+   "name": "Nepheli Loux, Warrior",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nepheli_Loux%2C_Warrior",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-nomadic-merchant-altus-plateau",
+   "name": "Nomadic Merchant (Altus Plateau)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Altus_Plateau%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-caelid-highway-north",
+   "name": "Nomadic Merchant (Caelid, north)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Caelid_Highway_North%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-southern-caelid",
+   "name": "Nomadic Merchant (Caelid, south)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Southern_Caelid%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-eastern-limgrave",
+   "name": "Nomadic Merchant (Limgrave, east)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Eastern_Limgrave%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-northern-limgrave",
+   "name": "Nomadic Merchant (Limgrave, north)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Northern_Limgrave%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-western-limgrave",
+   "name": "Nomadic Merchant (Limgrave, west)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Western_Limgrave%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-northern-liurnia",
+   "name": "Nomadic Merchant (Liurnia, north)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Northern_Liurnia%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-liurnia-lake-shore",
+   "name": "Nomadic Merchant (Liurnia, west)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Liurnia_Lake_Shore%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-mt-gelmir",
+   "name": "Nomadic Merchant (Mt. Gelmir)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Mt._Gelmir%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-nomadic-merchant-weeping-peninsula",
+   "name": "Nomadic Merchant (Weeping Peninsula)",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Nomadic_Merchant_%28Weeping_Peninsula%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-okina",
+   "name": "Okina",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Okina",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-old-albus",
+   "name": "Old Albus",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Old_Albus",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-old-knight-istvan",
+   "name": "Old Knight Istvan",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Old_Knight_Istvan",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-painter-spirit",
+   "name": "Painter Spirit",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Painter_Spirit",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-patches",
+   "name": "Patches",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Patches",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-phillia-towering-little-sister",
+   "name": "Phillia, Towering Little Sister",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Phillia%2C_Towering_Little_Sister",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Consecrated Snowfield",
+   "region": "Consecrated Snowfield"
+  },
+  {
+   "id": "npc-pidia-carian-servant",
+   "name": "Pidia, Carian Servant",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Pidia%2C_Carian_Servant",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-polyanna-youngest-sister",
+   "name": "Polyanna, Youngest Sister",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Polyanna%2C_Youngest_Sister",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-potentate-diallos",
+   "name": "Potentate Diallos",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Potentate_Diallos",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-preceptor-miriam",
+   "name": "Preceptor Miriam",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Preceptor_Miriam",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-preceptor-seluvis",
+   "name": "Preceptor Seluvis",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Preceptor_Seluvis",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-primeval-sorcerer-azur",
+   "name": "Primeval Sorcerer Azur",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Azur",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "npc-primeval-sorcerer-lusat",
+   "name": "Primeval Sorcerer Lusat",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Primeval_Sorcerer_Lusat",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-pureblood-knight-ansbach",
+   "name": "Pureblood Knight Ansbach",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Pureblood_Knight_Ansbach",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-rakshasa",
+   "name": "Rakshasa",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Rakshasa",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-ranni-the-witch",
+   "name": "Ranni the Witch",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Ranni_the_Witch",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-recusant-henricus",
+   "name": "Recusant Henricus",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Recusant_Henricus",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-recusant-bernahl",
+   "name": "Recusant Bernahl",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Recusant_Bernahl",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-red-bear",
+   "name": "Red Bear",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Red_Bear",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-redmane-freyja",
+   "name": "Redmane Freyja",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Redmane_Freyja",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-renna-the-witch",
+   "name": "Renna the Witch",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Renna_the_Witch",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-rennala-queen-of-the-full-moon",
+   "name": "Rennala, Queen of the Full Moon",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Rennala%2C_Queen_of_the_Full_Moon",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Academy of Raya Lucaria",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-rileigh-the-idle",
+   "name": "Rileigh the Idle",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Rileigh_the_Idle",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-roderika",
+   "name": "Roderika",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Roderika",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-roderika-spirit-tuner",
+   "name": "Roderika, Spirit Tuner",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Roderika%2C_Spirit_Tuner",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormhill",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-roundtable-knight-vyke",
+   "name": "Roundtable Knight Vyke",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Roundtable_Knight_Vyke",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-rya-the-scout",
+   "name": "Rya the Scout",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Rya_the_Scout",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-sage-gowry",
+   "name": "Sage Gowry",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sage_Gowry",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Caelid",
+   "region": "Caelid"
+  },
+  {
+   "id": "npc-sanguine-noble-invader",
+   "name": "Sanguine Noble",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sanguine_Noble_%28invader%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-sanguine-noble-nataan",
+   "name": "Sanguine Noble Nataan",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sanguine_Noble_Nataan",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-scribe-corhyn",
+   "name": "Scribe Corhyn",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Scribe_Corhyn",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-shabriri",
+   "name": "Shabriri",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Shabriri",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Mountaintops of the Giants",
+   "region": "Mountaintops of the Giants"
+  },
+  {
+   "id": "npc-silver-tear-npc",
+   "name": "Silver Tear",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Silver_Tear_%28NPC%29",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-sir-ansbach",
+   "name": "Sir Ansbach",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Sir_Ansbach",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-sir-gideon-ofnir-the-all-knowing",
+   "name": "Sir Gideon Ofnir, the All-Knowing",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sir_Gideon_Ofnir%2C_the_All-Knowing",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-smithing-master-hewg",
+   "name": "Smithing Master Hewg",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Smithing_Master_Hewg",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-smithing-master-iji",
+   "name": "Smithing Master Iji",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Smithing_Master_Iji",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-sorcerer-rogier",
+   "name": "Sorcerer Rogier",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sorcerer_Rogier",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Stormveil Castle",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-sorcerer-thops",
+   "name": "Sorcerer Thops",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sorcerer_Thops",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-sorceress-sellen",
+   "name": "Sorceress Sellen",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Sorceress_Sellen",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-st-trina",
+   "name": "St. Trina",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/St._Trina",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-stranded-souls",
+   "name": "Stranded Souls",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Stranded_Souls",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-swordhand-of-night-anna",
+   "name": "Swordhand of Night Anna",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Swordhand_of_Night_Anna",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-swordhand-of-night-jol-n",
+   "name": "Swordhand of Night Jolán",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Swordhand_of_Night_Jol%C3%A1n",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-taniths-knight",
+   "name": "Tanith's Knight",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Tanith%27s_Knight",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-tanith-volcano-manor-proprietress",
+   "name": "Tanith, Volcano Manor Proprietress",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Tanith%2C_Volcano_Manor_Proprietress",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir"
+  },
+  {
+   "id": "npc-goldmask",
+   "name": "The Noble Goldmask",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Goldmask",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Altus Plateau",
+   "region": "Altus Plateau"
+  },
+  {
+   "id": "npc-two-fingers",
+   "name": "The Two Fingers",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Two_Fingers",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-three-fingers",
+   "name": "The Three Fingers",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Three_Fingers",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-thiollier",
+   "name": "Thiollier",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Thiollier",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-torrent",
+   "name": "Torrent",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Torrent",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-twin-maiden-husks",
+   "name": "Twin Maiden Husks",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Twin_Maiden_Husks",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Roundtable Hold",
+   "region": "Roundtable Hold"
+  },
+  {
+   "id": "npc-vargram-the-raging-wolf",
+   "name": "Vargram the Raging Wolf",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Vargram_the_Raging_Wolf",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-volcano-manor-apparition",
+   "name": "Volcano Manor Apparition",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Volcano_Manor_Apparition",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Volcano Manor",
+   "region": "Mt. Gelmir"
+  },
+  {
+   "id": "npc-vykes-finger-maiden",
+   "name": "Vyke's Finger Maiden",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Vyke%27s_Finger_Maiden",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-war-counselor-iji",
+   "name": "War Counselor Iji",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/War_Counselor_Iji",
+   "sources": [
+    "fandom-npcs"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-white-mask-varr",
+   "name": "White Mask Varré",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/White_Mask_Varr%C3%A9",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-witch-hunter-jerren",
+   "name": "Witch-Hunter Jerren",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Witch-Hunter_Jerren",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-yura-hunter-of-bloody-fingers",
+   "name": "Yura, Hunter of Bloody Fingers",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Yura%2C_Hunter_of_Bloody_Fingers",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-zorayas-the-scout",
+   "name": "Zorayas the Scout",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Zorayas_the_Scout",
+   "sources": [
+    "fandom-npcs"
+   ]
+  },
+  {
+   "id": "npc-white-faced-varr",
+   "name": "White-Faced Varré",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/White-Faced_Varr%C3%A9",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-kenneth-haight",
+   "name": "Kenneth Haight",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Kenneth_Haight",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "area": "Limgrave",
+   "region": "Limgrave"
+  },
+  {
+   "id": "npc-thops",
+   "name": "Thops",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Thops",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-blackguard-big-boggart",
+   "name": "Blackguard Big Boggart",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Blackguard_Big_Boggart",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-seluvis",
+   "name": "Seluvis",
+   "dlc": false,
+   "wiki": "https://eldenring.fandom.com/wiki/Seluvis",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "area": "Liurnia of the Lakes",
+   "region": "Liurnia of the Lakes"
+  },
+  {
+   "id": "npc-fire-knight-queelign-npc",
+   "name": "Fire Knight Queelign (NPC)",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Fire_Knight_Queelign_%28NPC%29",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-hornsent-character",
+   "name": "Hornsent (character)",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Hornsent_%28character%29",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "region": "Realm of Shadow"
+  },
+  {
+   "id": "npc-puppet-of-anna",
+   "name": "Puppet of Anna",
+   "dlc": true,
+   "wiki": "https://eldenring.fandom.com/wiki/Puppet_of_Anna",
+   "sources": [
+    "fandom-npcs-gallery"
+   ],
+   "region": "Realm of Shadow"
+  }
+ ]
+}

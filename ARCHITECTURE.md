@@ -6,16 +6,18 @@ The application is a client-only React PWA built with Vite and strict TypeScript
 
 ## Domain separation
 
-- `src/data.ts`: immutable, versioned reference records.
+- `pipeline/`: Python (stdlib only) ingestion. It fetches pinned sources, normalises them, verifies them against independent registries, and writes `src/data/generated/*.json` plus `DATA_COVERAGE.md`.
+- `src/data.ts`: typed access to the generated datasets, plus lookups and region ordering. No hand-entered records.
 - `src/types.ts`: domain contracts.
-- `src/store.ts`: profiles and player-owned progression only.
-- `src/App.tsx`: responsive feature routes and interaction surfaces.
+- `src/store.ts`: profiles and player-owned progression only. It is versioned (v2), with `normalizeProfile` validating everything loaded from storage or backups.
+- `src/ui.tsx`: shell, navigation, global search and shared components.
+- `src/pages/*`: feature routes.
 
-Reference records use stable semantic IDs. Profile records refer to those IDs, so a future dataset update does not rewrite player data. Custom records and corrections should live in a separate overlay store.
+Reference records use stable IDs derived from game identifiers: boss-defeat flags, item IDs and grace flags. Profile records refer to those IDs, so a future dataset update does not rewrite player data. Custom records and corrections should live in a separate overlay store.
 
 ## Persistence roadmap
 
-The vertical slice uses versioned local storage for a zero-failure bootstrap. Before large datasets or media are added, reference tables and progression events should move to Dexie/IndexedDB with explicit `version(n).stores(...)` migrations. The JSON export envelope already has a `version` field for importer migrations.
+Progress uses versioned local storage. The reference data (about 1.1 MB of JSON, 210 KB gzipped) is bundled and precached for offline use. If media or much larger datasets are added, reference tables and progression events should move to Dexie/IndexedDB with explicit `version(n).stores(...)` migrations. The JSON export envelope already has a `version` field for importer migrations.
 
 ## Adapter boundaries
 

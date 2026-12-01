@@ -1,0 +1,150 @@
+{
+ "generated": "2026-12-01T13:15:04Z",
+ "graceNameCorrections": [
+  [
+   "Leyendell, Capital of Ash",
+   "Leyndell, Capital of Ash"
+  ],
+  [
+   "Debate Parlour",
+   "Debate Parlor"
+  ],
+  [
+   "Auzira Hero's Grave",
+   "Auriza Hero's Grave"
+  ],
+  [
+   "Divine Tower of the East Altus: Gate",
+   "Divine Tower of East Altus: Gate"
+  ],
+  [
+   "Divine Tower of the East Altus",
+   "Divine Tower of East Altus"
+  ]
+ ],
+ "sourceDuplicatesRemoved": [
+  [
+   "talismans",
+   "Perfumer's Talisman",
+   true
+  ]
+ ],
+ "armorSetsParsed": 156,
+ "armorPiecesWithSet": 663,
+ "keyItemsListed": 334,
+ "keyItemsWithoutGameTextMatch": [
+  "Lord of Blood's Favor (Soaked)"
+ ],
+ "renamedToGameText": {
+  "weapons": [
+   [
+    "Beast Claw (Weapon)",
+    "Beast Claw"
+   ],
+   [
+    "Rellana's Twinblade",
+    "Rellana's Twin Blades"
+   ]
+  ],
+  "armor": [
+   [
+    "Nox Bracelets",
+    "Nox Monk Bracelets"
+   ],
+   [
+    "Gauntlets",
+    "Chain Gauntlets"
+   ],
+   [
+    "Nox Greaves",
+    "Nox Monk Greaves"
+   ]
+  ],
+  "ashes_of_war": [],
+  "spells": [
+   [
+    "Land of Shadow (Incantation)",
+    "Land of Shadow"
+   ]
+  ],
+  "spirit_ashes": [
+   [
+    "Banished Knight Oleg Ashes",
+    "Banished Knight Oleg"
+   ],
+   [
+    "Banished Knight Engvall Ashes",
+    "Banished Knight Engvall"
+   ],
+   [
+    "Depraved Perfumer Carmaan Ashes",
+    "Depraved Perfumer Carmaan"
+   ],
+   [
+    "Cleanrot Knight Finlay Ashes",
+    "Cleanrot Knight Finlay"
+   ],
+   [
+    "Blackflame Monk Amon Ashes",
+    "Blackflame Monk Amon"
+   ],
+   [
+    "Ancient Dragon Knight Kristoff Ashes",
+    "Ancient Dragon Knight Kristoff"
+   ],
+   [
+    "Redmane Knight Ogha Ashes",
+    "Redmane Knight Ogha"
+   ]
+  ],
+  "talismans": [],
+  "gestures": [
+   [
+    "The Ring (Co-op)",
+    "The Ring"
+   ]
+  ],
+  "cookbooks": [],
+  "bell_bearings": [],
+  "crystal_tears": [],
+  "whetblades": [],
+  "graces": [
+   [
+    "Leyendell, Capital of Ash",
+    "Leyndell, Capital of Ash"
+   ],
+   [
+    "Debate Parlour",
+    "Debate Parlor"
+   ],
+   [
+    "Auzira Hero's Grave",
+    "Auriza Hero's Grave"
+   ],
+   [
+    "Divine Tower of the East Altus: Gate",
+    "Divine Tower of East Altus: Gate"
+   ],
+   [
+    "Divine Tower of the East Altus",
+    "Divine Tower of East Altus"
+   ]
+  ],
+  "key_items": []
+ },
+ "unverifiedNames": {
+  "weapons": 0,
+  "armor": 0,
+  "ashes_of_war": 0,
+  "spells": 0,
+  "spirit_ashes": 0,
+  "talismans": 0,
+  "gestures": 0,
+  "cookbooks": 0,
+  "bell_bearings": 0,
+  "crystal_tears": 0,
+  "whetblades": 0,
+  "graces": 0,
+  "key_items": 1
+ }
+}

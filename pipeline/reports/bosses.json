@@ -1,0 +1,165 @@
+{
+ "generated": "2026-12-01T13:15:29Z",
+ "registry": 209,
+ "fandomListed": {
+  "base": 166,
+  "dlc": 42,
+  "unmarked": 22
+ },
+ "matched": 206,
+ "gameAreaUnmatched": [
+  1044320342
+ ],
+ "issues": [
+  {
+   "flag": 1050400800,
+   "issue": "No Fandom list entry; name/location from game registries only",
+   "names": [
+    "Elder Dragon Greyoll",
+    "Elder Dragon Greyoll"
+   ]
+  },
+  {
+   "flag": 2049410800,
+   "issue": "No Fandom list entry; name/location from game registries only",
+   "names": [
+    "Jagged Peak Drake",
+    "Jagged Peak Drake (Solo)"
+   ]
+  },
+  {
+   "flag": 2050470800,
+   "issue": "No Fandom list entry; name/location from game registries only",
+   "names": [
+    "Tree Sentinel (Ambush)",
+    "Tree Sentinel - Torch"
+   ]
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scorched-ruins",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ellac-river",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scadu-altus-west",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ruins-of-unte-x2-one-must-be-awakened",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-ancient-ruins-of-rauh-west",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-charos-hidden-grave",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-furnace-golem-scadu-altus-north-of-bonny-village",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "id": "boss-wiki-tibia-mariner-charos-hidden-grave",
+   "issue": "Listed by Fandom but no boss-defeat flag in TGA/CyberGiant7/GameAreaParam"
+  },
+  {
+   "issue": "shardbearer title not matched",
+   "title": "Miquella of the Haligtree"
+  }
+ ],
+ "excludedUnmarked": [
+  {
+   "label": "Ash of War Scarab",
+   "page": "Ash of War Scarab"
+  },
+  {
+   "label": "Baleful Shadow",
+   "page": "Baleful Shadow"
+  },
+  {
+   "label": "Blaidd the Half-Wolf",
+   "page": "Blaidd the Half-Wolf"
+  },
+  {
+   "label": "Crucible Knight Devonia",
+   "page": "Crucible Knight Devonia"
+  },
+  {
+   "label": "Divine Beast Warrior",
+   "page": "Divine Beast Warrior"
+  },
+  {
+   "label": "Dragon Imp",
+   "page": "Imp"
+  },
+  {
+   "label": "Elder Dragon Greyoll",
+   "page": "Elder Dragon Greyoll"
+  },
+  {
+   "label": "Ensha of the Royal Remains",
+   "page": "Ensha of the Royal Remains"
+  },
+  {
+   "label": "Erdtree Avatar",
+   "page": "Erdtree Avatar"
+  },
+  {
+   "label": "Fire Knight Kood",
+   "page": "Fire Knight Kood"
+  },
+  {
+   "label": "Fire Knight Salza",
+   "page": "Fire Knight Salza"
+  },
+  {
+   "label": "Fire Knight Wego",
+   "page": "Fire Knight Wego"
+  },
+  {
+   "label": "Fire Prelate",
+   "page": "Fire Prelate"
+  },
+  {
+   "label": "Furnace Golem",
+   "page": "Furnace Golem"
+  },
+  {
+   "label": "Golden Hippopotamus",
+   "page": "Golden Hippopotamus"
+  },
+  {
+   "label": "Mimic Tear",
+   "page": "Mimic Tear"
+  },
+  {
+   "label": "Miquella's Followers",
+   "page": "Miquella's Followers"
+  },
+  {
+   "label": "Putrid Avatar",
+   "page": "Putrid Avatar"
+  },
+  {
+   "label": "Putrid Tree Spirit",
+   "page": "Putrid Tree Spirit"
+  },
+  {
+   "label": "Scorched Tree Spirit",
+   "page": "Scorched Tree Spirit"
+  },
+  {
+   "label": "Troll Pot-Thrower",
+   "page": "Troll"
+  },
+  {
+   "label": "Ulcerated Tree Spirit",
+   "page": "Ulcerated Tree Spirit"
+  }
+ ]
+}

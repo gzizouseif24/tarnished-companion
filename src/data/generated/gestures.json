@@ -1,0 +1,610 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "gestures"
+ },
+ "records": [
+  {
+   "id": "gesture-1073750825",
+   "gameId": 1073750825,
+   "name": "Polite Bow",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750832",
+   "gameId": 1073750832,
+   "name": "Casual Greeting",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750833",
+   "gameId": 1073750833,
+   "name": "Strength!",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750834",
+   "gameId": 1073750834,
+   "name": "As You Wish",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750840",
+   "gameId": 1073750840,
+   "name": "Calm Down!",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750841",
+   "gameId": 1073750841,
+   "name": "Nod In Thought",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750848",
+   "gameId": 1073750848,
+   "name": "Fire Spur Me",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750850",
+   "gameId": 1073750850,
+   "name": "Bravo!",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750852",
+   "gameId": 1073750852,
+   "name": "Triumphant Delight",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750853",
+   "gameId": 1073750853,
+   "name": "Fancy Spin",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750854",
+   "gameId": 1073750854,
+   "name": "Finger Snap",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750856",
+   "gameId": 1073750856,
+   "name": "Patches' Crouch",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750857",
+   "gameId": 1073750857,
+   "name": "Crossed Legs",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750864",
+   "gameId": 1073750864,
+   "name": "What Do You Want?",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750865",
+   "gameId": 1073750865,
+   "name": "Prayer",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750866",
+   "gameId": 1073750866,
+   "name": "Desperate Prayer",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750867",
+   "gameId": 1073750867,
+   "name": "Rapture",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750869",
+   "gameId": 1073750869,
+   "name": "Erudition",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750870",
+   "gameId": 1073750870,
+   "name": "Outer Order",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750871",
+   "gameId": 1073750871,
+   "name": "Inner Order",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750872",
+   "gameId": 1073750872,
+   "name": "Golden Order Totality",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750873",
+   "gameId": 1073750873,
+   "name": "The Ring",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750874",
+   "gameId": 1073750874,
+   "name": "The Ring",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "sourceName": "The Ring (Co-op)"
+  },
+  {
+   "id": "gesture-1073750826",
+   "gameId": 1073750826,
+   "name": "My Thanks",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750827",
+   "gameId": 1073750827,
+   "name": "Curtsy",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750828",
+   "gameId": 1073750828,
+   "name": "Reverential Bow",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750829",
+   "gameId": 1073750829,
+   "name": "My Lord",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750842",
+   "gameId": 1073750842,
+   "name": "Extreme Repentance",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750843",
+   "gameId": 1073750843,
+   "name": "Grovel For Mercy",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750845",
+   "gameId": 1073750845,
+   "name": "Heartening Cry",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750846",
+   "gameId": 1073750846,
+   "name": "By My Sword",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750847",
+   "gameId": 1073750847,
+   "name": "Hoslow's Oath",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750859",
+   "gameId": 1073750859,
+   "name": "Sitting Sideways",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750860",
+   "gameId": 1073750860,
+   "name": "Dozing Cross-Legged",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750861",
+   "gameId": 1073750861,
+   "name": "Spread Out",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750863",
+   "gameId": 1073750863,
+   "name": "Balled Up",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1073750835",
+   "gameId": 1073750835,
+   "name": "Point Forwards",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750836",
+   "gameId": 1073750836,
+   "name": "Point Upwards",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750837",
+   "gameId": 1073750837,
+   "name": "Point Downwards",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750839",
+   "gameId": 1073750839,
+   "name": "Wait!",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750831",
+   "gameId": 1073750831,
+   "name": "Wave",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750838",
+   "gameId": 1073750838,
+   "name": "Beckon",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750830",
+   "gameId": 1073750830,
+   "name": "Warm Welcome",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750851",
+   "gameId": 1073750851,
+   "name": "Jump for Joy",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750844",
+   "gameId": 1073750844,
+   "name": "Rallying Cry",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750824",
+   "gameId": 1073750824,
+   "name": "Bow",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750858",
+   "gameId": 1073750858,
+   "name": "Rest",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1073750855",
+   "gameId": 1073750855,
+   "name": "Dejection",
+   "category": "Gesture",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text",
+   "default": true
+  },
+  {
+   "id": "gesture-1075750824",
+   "gameId": 1075750824,
+   "name": "Ring of Miquella",
+   "category": "Gesture",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1075750825",
+   "gameId": 1075750825,
+   "name": "May the Best Win",
+   "category": "Gesture",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1075750826",
+   "gameId": 1075750826,
+   "name": "The Two Fingers",
+   "category": "Gesture",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1075750827",
+   "gameId": 1075750827,
+   "name": "Let Us Go Together",
+   "category": "Gesture",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "gesture-1075750828",
+   "gameId": 1075750828,
+   "name": "O Mother",
+   "category": "Gesture",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "verifiedName": "game-text"
+  }
+ ]
+}

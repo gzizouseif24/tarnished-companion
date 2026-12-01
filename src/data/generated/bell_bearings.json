@@ -1,0 +1,758 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "bell_bearings"
+ },
+ "records": [
+  {
+   "id": "bell-bearing-11109710",
+   "gameId": 11109710,
+   "name": "Pidia's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109711",
+   "gameId": 11109711,
+   "name": "Seluvis's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109712",
+   "gameId": 11109712,
+   "name": "Patches' Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109713",
+   "gameId": 11109713,
+   "name": "Sellen's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109715",
+   "gameId": 11109715,
+   "name": "D's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109716",
+   "gameId": 11109716,
+   "name": "Bernahl's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109717",
+   "gameId": 11109717,
+   "name": "Miriel's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109718",
+   "gameId": 11109718,
+   "name": "Gostoc's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109719",
+   "gameId": 11109719,
+   "name": "Thops's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109720",
+   "gameId": 11109720,
+   "name": "Kalé's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109721",
+   "gameId": 11109721,
+   "name": "Nomadic Merchant's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109722",
+   "gameId": 11109722,
+   "name": "Nomadic Merchant's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109723",
+   "gameId": 11109723,
+   "name": "Nomadic Merchant's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109724",
+   "gameId": 11109724,
+   "name": "Nomadic Merchant's Bell Bearing [4]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109725",
+   "gameId": 11109725,
+   "name": "Nomadic Merchant's Bell Bearing [5]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109726",
+   "gameId": 11109726,
+   "name": "Isolated Merchant's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109727",
+   "gameId": 11109727,
+   "name": "Isolated Merchant's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109728",
+   "gameId": 11109728,
+   "name": "Nomadic Merchant's Bell Bearing [6]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109729",
+   "gameId": 11109729,
+   "name": "Hermit Merchant's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109730",
+   "gameId": 11109730,
+   "name": "Nomadic Merchant's Bell Bearing [7]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109731",
+   "gameId": 11109731,
+   "name": "Nomadic Merchant's Bell Bearing [8]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109732",
+   "gameId": 11109732,
+   "name": "Nomadic Merchant's Bell Bearing [9]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109733",
+   "gameId": 11109733,
+   "name": "Nomadic Merchant's Bell Bearing [10]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109735",
+   "gameId": 11109735,
+   "name": "Isolated Merchant's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109736",
+   "gameId": 11109736,
+   "name": "Hermit Merchant's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109737",
+   "gameId": 11109737,
+   "name": "Abandoned Merchant's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109738",
+   "gameId": 11109738,
+   "name": "Hermit Merchant's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109739",
+   "gameId": 11109739,
+   "name": "Imprisoned Merchant's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109740",
+   "gameId": 11109740,
+   "name": "Iji's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109741",
+   "gameId": 11109741,
+   "name": "Rogier's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109742",
+   "gameId": 11109742,
+   "name": "Blackguard's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109743",
+   "gameId": 11109743,
+   "name": "Corhyn's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109744",
+   "gameId": 11109744,
+   "name": "Gowry's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60730",
+   "gameId": 60730,
+   "name": "Bone Peddler's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60731",
+   "gameId": 60731,
+   "name": "Meat Peddler's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60732",
+   "gameId": 60732,
+   "name": "Medicine Peddler's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60733",
+   "gameId": 60733,
+   "name": "Gravity Stone Peddler's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60701",
+   "gameId": 60701,
+   "name": "Smithing-Stone Miner's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60702",
+   "gameId": 60702,
+   "name": "Smithing-Stone Miner's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60703",
+   "gameId": 60703,
+   "name": "Smithing-Stone Miner's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60704",
+   "gameId": 60704,
+   "name": "Smithing-Stone Miner's Bell Bearing [4]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60705",
+   "gameId": 60705,
+   "name": "Somberstone Miner's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60706",
+   "gameId": 60706,
+   "name": "Somberstone Miner's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60707",
+   "gameId": 60707,
+   "name": "Somberstone Miner's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60708",
+   "gameId": 60708,
+   "name": "Somberstone Miner's Bell Bearing [4]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60709",
+   "gameId": 60709,
+   "name": "Somberstone Miner's Bell Bearing [5]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60710",
+   "gameId": 60710,
+   "name": "Glovewort Picker's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60711",
+   "gameId": 60711,
+   "name": "Glovewort Picker's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60712",
+   "gameId": 60712,
+   "name": "Glovewort Picker's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60713",
+   "gameId": 60713,
+   "name": "Ghost-Glovewort Picker's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60714",
+   "gameId": 60714,
+   "name": "Ghost-Glovewort Picker's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60715",
+   "gameId": 60715,
+   "name": "Ghost-Glovewort Picker's Bell Bearing [3]",
+   "category": "Bell Bearing",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109790",
+   "gameId": 11109790,
+   "name": "Moore's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109791",
+   "gameId": 11109791,
+   "name": "Ymir's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60742",
+   "gameId": 60742,
+   "name": "Herbalist's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60743",
+   "gameId": 60743,
+   "name": "Mushroom-Seller's Bell Bearing [1]",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60744",
+   "gameId": 60744,
+   "name": "Mushroom-Seller's Bell Bearing [2]",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109795",
+   "gameId": 11109795,
+   "name": "Greasemonger's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60745",
+   "gameId": 60745,
+   "name": "Moldmonger's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-11109797",
+   "gameId": 11109797,
+   "name": "Igon's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60748",
+   "gameId": 60748,
+   "name": "Spellmachinist's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  },
+  {
+   "id": "bell-bearing-60749",
+   "gameId": 60749,
+   "name": "String-seller's Bell Bearing",
+   "category": "Bell Bearing",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "flagType": "event-flag",
+   "verifiedName": "game-text-by-name"
+  }
+ ]
+}

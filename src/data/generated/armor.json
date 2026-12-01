@@ -1,0 +1,9216 @@
+{
+ "meta": {
+  "generated": "2026-12-01T13:15:04Z",
+  "sources": {
+   "cybergiant7": "https://github.com/CyberGiant7/Elden-Ring-Automatic-Checklist.git@be4060d21f",
+   "fandom": "Elden Ring Wiki on Fandom (CC BY-SA 3.0)"
+  },
+  "license": "Item names and game IDs are factual game identifiers (list compiled by CyberGiant7, MIT). Set membership and key-item lists: CC BY-SA 3.0, Elden Ring Wiki on Fandom contributors.",
+  "notes": "Upgrade-level talismans (+1, +2, +3) are distinct items in-game and are listed separately.",
+  "dataset": "armor"
+ },
+ "records": [
+  {
+   "id": "armor-269245456",
+   "gameId": 269245456,
+   "name": "Commoner's Headband",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-268805456",
+   "gameId": 268805456,
+   "name": "Aristocrat Headband",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Aristocrat Set"
+  },
+  {
+   "id": "armor-268815456",
+   "gameId": 268815456,
+   "name": "Aristocrat Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Old Aristocrat Set"
+  },
+  {
+   "id": "armor-268825456",
+   "gameId": 268825456,
+   "name": "Old Aristocrat Cowl",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Old Aristocrat Set"
+  },
+  {
+   "id": "armor-268655456",
+   "gameId": 268655456,
+   "name": "Page Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Page Set"
+  },
+  {
+   "id": "armor-270425456",
+   "gameId": 270425456,
+   "name": "High Page Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "High Page Set"
+  },
+  {
+   "id": "armor-268765456",
+   "gameId": 268765456,
+   "name": "Guardian Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Guardian Set"
+  },
+  {
+   "id": "armor-269235456",
+   "gameId": 269235456,
+   "name": "Festive Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-269237456",
+   "gameId": 269237456,
+   "name": "Blue Festive Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-268595456",
+   "gameId": 268595456,
+   "name": "Guilty Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Guilty Set"
+  },
+  {
+   "id": "armor-269325456",
+   "gameId": 269325456,
+   "name": "Prisoner Iron Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Prisoner Set"
+  },
+  {
+   "id": "armor-269326456",
+   "gameId": 269326456,
+   "name": "Blackguard's Iron Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269399456",
+   "gameId": 269399456,
+   "name": "Bloodsoaked Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Bloodsoaked Set"
+  },
+  {
+   "id": "armor-270455456",
+   "gameId": 270455456,
+   "name": "Black Dumpling",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269565456",
+   "gameId": 269565456,
+   "name": "Mushroom Head",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Mushroom Set"
+  },
+  {
+   "id": "armor-270445456",
+   "gameId": 270445456,
+   "name": "Mushroom Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Mushroom Set"
+  },
+  {
+   "id": "armor-269065456",
+   "gameId": 269065456,
+   "name": "Astrologer Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Astrologer Set"
+  },
+  {
+   "id": "armor-269465456",
+   "gameId": 269465456,
+   "name": "Juvenile Scholar Cap",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Juvenile Scholar Set"
+  },
+  {
+   "id": "armor-269268456",
+   "gameId": 269268456,
+   "name": "Karolos Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Sorcerer Set"
+  },
+  {
+   "id": "armor-269266456",
+   "gameId": 269266456,
+   "name": "Olivinus Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Sorcerer Set"
+  },
+  {
+   "id": "armor-269265456",
+   "gameId": 269265456,
+   "name": "Twinsage Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Sorcerer Set"
+  },
+  {
+   "id": "armor-269269456",
+   "gameId": 269269456,
+   "name": "Witch's Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Sorcerer Set"
+  },
+  {
+   "id": "armor-269267456",
+   "gameId": 269267456,
+   "name": "Lazuli Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Lazuli Sorcerer Set"
+  },
+  {
+   "id": "armor-269435456",
+   "gameId": 269435456,
+   "name": "Haima Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Battlemage Set"
+  },
+  {
+   "id": "armor-269425456",
+   "gameId": 269425456,
+   "name": "Hierodas Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Errant Sorcerer Set"
+  },
+  {
+   "id": "armor-268565456",
+   "gameId": 268565456,
+   "name": "Spellblade's Pointed Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Spellblade Set"
+  },
+  {
+   "id": "armor-268555456",
+   "gameId": 268555456,
+   "name": "Alberich's Pointed Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269345456",
+   "gameId": 269345456,
+   "name": "Preceptor's Big Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269346456",
+   "gameId": 269346456,
+   "name": "Mask of Confidence",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269016456",
+   "gameId": 269016456,
+   "name": "Azur's Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Azur's Glintstone Set"
+  },
+  {
+   "id": "armor-269015456",
+   "gameId": 269015456,
+   "name": "Lusat's Glintstone Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Lusat's Set"
+  },
+  {
+   "id": "armor-268945456",
+   "gameId": 268945456,
+   "name": "Queen's Crescent Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Queen's Set"
+  },
+  {
+   "id": "armor-269445456",
+   "gameId": 269445456,
+   "name": "Snow Witch Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Snow Witch Set"
+  },
+  {
+   "id": "armor-270375456",
+   "gameId": 270375456,
+   "name": "Fia's Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fia's Set"
+  },
+  {
+   "id": "armor-269055456",
+   "gameId": 269055456,
+   "name": "Prophet Blindfold",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Prophet Set"
+  },
+  {
+   "id": "armor-269335456",
+   "gameId": 269335456,
+   "name": "Traveling Maiden Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Traveling Maiden Set"
+  },
+  {
+   "id": "armor-269337456",
+   "gameId": 269337456,
+   "name": "Finger Maiden Fillet",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Finger Maiden Set"
+  },
+  {
+   "id": "armor-268865456",
+   "gameId": 268865456,
+   "name": "Sage Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Sage Set"
+  },
+  {
+   "id": "armor-270035456",
+   "gameId": 270035456,
+   "name": "Greathood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269475456",
+   "gameId": 269475456,
+   "name": "Radiant Gold Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Goldmask's Set"
+  },
+  {
+   "id": "armor-268525456",
+   "gameId": 268525456,
+   "name": "Perfumer Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268535456",
+   "gameId": 268535456,
+   "name": "Traveler's Hat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Perfumer's Traveling Set"
+  },
+  {
+   "id": "armor-268975456",
+   "gameId": 268975456,
+   "name": "Depraved Perfumer Headscarf",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Depraved Perfumer Set"
+  },
+  {
+   "id": "armor-269396456",
+   "gameId": 269396456,
+   "name": "Ruler's Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Ruler's Set"
+  },
+  {
+   "id": "armor-269395456",
+   "gameId": 269395456,
+   "name": "Consort's Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Consort's Set"
+  },
+  {
+   "id": "armor-269398456",
+   "gameId": 269398456,
+   "name": "Marais Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Marais Set"
+  },
+  {
+   "id": "armor-268735456",
+   "gameId": 268735456,
+   "name": "Great Horned Headband",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fur Set"
+  },
+  {
+   "id": "armor-268736456",
+   "gameId": 268736456,
+   "name": "Shining Horned Headband",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Shaman Set"
+  },
+  {
+   "id": "armor-268955456",
+   "gameId": 268955456,
+   "name": "Godskin Apostle Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Godskin Apostle set"
+  },
+  {
+   "id": "armor-268965456",
+   "gameId": 268965456,
+   "name": "Godskin Noble Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Godskin Noble Set"
+  },
+  {
+   "id": "armor-268755456",
+   "gameId": 268755456,
+   "name": "Sanguine Noble Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Sanguine Noble Set"
+  },
+  {
+   "id": "armor-270345456",
+   "gameId": 270345456,
+   "name": "Crimson Tear Scarab",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-270355456",
+   "gameId": 270355456,
+   "name": "Cerulean Tear Scarab",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-270335456",
+   "gameId": 270335456,
+   "name": "Ash-of-War Scarab",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-270337456",
+   "gameId": 270337456,
+   "name": "Glintstone Scarab",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-270336456",
+   "gameId": 270336456,
+   "name": "Incantation Scarab",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269515456",
+   "gameId": 269515456,
+   "name": "Imp Head (Cat)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269519456",
+   "gameId": 269519456,
+   "name": "Imp Head (Wolf)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269516456",
+   "gameId": 269516456,
+   "name": "Imp Head (Fanged)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269517456",
+   "gameId": 269517456,
+   "name": "Imp Head (Long-Tongued)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269518456",
+   "gameId": 269518456,
+   "name": "Imp Head (Corpse)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269520456",
+   "gameId": 269520456,
+   "name": "Imp Head (Elder)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269735456",
+   "gameId": 269735456,
+   "name": "Nox Mirrorhelm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-269736456",
+   "gameId": 269736456,
+   "name": "Iji's Mirrorhelm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269525456",
+   "gameId": 269525456,
+   "name": "Silver Tear Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-269255456",
+   "gameId": 269255456,
+   "name": "Envoy Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269545456",
+   "gameId": 269545456,
+   "name": "Octopus Head",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269555456",
+   "gameId": 269555456,
+   "name": "Jar",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269495456",
+   "gameId": 269495456,
+   "name": "Albinauric Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Albinauric Set"
+  },
+  {
+   "id": "armor-268605456",
+   "gameId": 268605456,
+   "name": "Black Wolf Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blaidd's Set"
+  },
+  {
+   "id": "armor-269105456",
+   "gameId": 269105456,
+   "name": "Blue Cloth Cowl",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blue Cloth Set"
+  },
+  {
+   "id": "armor-269175456",
+   "gameId": 269175456,
+   "name": "Crimson Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Noble's Set"
+  },
+  {
+   "id": "armor-269176456",
+   "gameId": 269176456,
+   "name": "Navy Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-269115456",
+   "gameId": 269115456,
+   "name": "White Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-268685456",
+   "gameId": 268685456,
+   "name": "Nomadic Merchant's Chapeau",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Nomadic Merchant's Set"
+  },
+  {
+   "id": "armor-269836456",
+   "gameId": 269836456,
+   "name": "Bandit Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Bandit Set"
+  },
+  {
+   "id": "armor-269835456",
+   "gameId": 269835456,
+   "name": "Black Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269315456",
+   "gameId": 269315456,
+   "name": "Confessor Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-270325456",
+   "gameId": 270325456,
+   "name": "Omensmirk Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Omenkiller Set"
+  },
+  {
+   "id": "armor-269365456",
+   "gameId": 269365456,
+   "name": "Skeletal Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raptor's Set"
+  },
+  {
+   "id": "armor-270295456",
+   "gameId": 270295456,
+   "name": "Foot Soldier Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Radahn Foot Soldier Set"
+  },
+  {
+   "id": "armor-270275456",
+   "gameId": 270275456,
+   "name": "Foot Soldier Helmet",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Foot Soldier Set"
+  },
+  {
+   "id": "armor-270265456",
+   "gameId": 270265456,
+   "name": "Foot Soldier Cap",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Godrick Foot Soldier Set"
+  },
+  {
+   "id": "armor-270285456",
+   "gameId": 270285456,
+   "name": "Gilded Foot Soldier Cap",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Leyndell Foot Soldier Set"
+  },
+  {
+   "id": "armor-270315456",
+   "gameId": 270315456,
+   "name": "Sacred Crown Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Haligtree Foot Soldier Set"
+  },
+  {
+   "id": "armor-270415456",
+   "gameId": 270415456,
+   "name": "Highwayman Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Highwayman Set"
+  },
+  {
+   "id": "armor-268855456",
+   "gameId": 268855456,
+   "name": "Vulgar Militia Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Vulgar Militia Set"
+  },
+  {
+   "id": "armor-268745456",
+   "gameId": 268745456,
+   "name": "Duelist Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Duelist Set"
+  },
+  {
+   "id": "armor-270435456",
+   "gameId": 270435456,
+   "name": "Rotten Duelist Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Rotten Duelist Set"
+  },
+  {
+   "id": "armor-268725456",
+   "gameId": 268725456,
+   "name": "Nox Monk Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-268727456",
+   "gameId": 268727456,
+   "name": "Nox Swordstress Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Nox Swordstress Set"
+  },
+  {
+   "id": "armor-268728456",
+   "gameId": 268728456,
+   "name": "Night Maiden Twin Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Night Maiden Set"
+  },
+  {
+   "id": "armor-269165456",
+   "gameId": 269165456,
+   "name": "Champion Headband",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Champion Set"
+  },
+  {
+   "id": "armor-269535456",
+   "gameId": 269535456,
+   "name": "Chain Coif",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Chain Set"
+  },
+  {
+   "id": "armor-268475456",
+   "gameId": 268475456,
+   "name": "Iron Helmet",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Iron Set"
+  },
+  {
+   "id": "armor-270135456",
+   "gameId": 270135456,
+   "name": "Godrick Soldier Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Godrick Soldier Set"
+  },
+  {
+   "id": "armor-270145456",
+   "gameId": 270145456,
+   "name": "Raya Lucarian Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Soldier Set"
+  },
+  {
+   "id": "armor-270165456",
+   "gameId": 270165456,
+   "name": "Radahn Soldier Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Radahn Soldier Set"
+  },
+  {
+   "id": "armor-270155456",
+   "gameId": 270155456,
+   "name": "Leyndell Soldier Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Leyndell Soldier Set"
+  },
+  {
+   "id": "armor-270185456",
+   "gameId": 270185456,
+   "name": "Haligtree Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Haligtree Soldier Set"
+  },
+  {
+   "id": "armor-268625456",
+   "gameId": 268625456,
+   "name": "Exile Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Exile Set"
+  },
+  {
+   "id": "armor-268485456",
+   "gameId": 268485456,
+   "name": "Kaiden Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Kaiden Set"
+  },
+  {
+   "id": "armor-269305456",
+   "gameId": 269305456,
+   "name": "Land of Reeds Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Land of Reeds Set"
+  },
+  {
+   "id": "armor-269307456",
+   "gameId": 269307456,
+   "name": "Okina Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Rakshasa Set"
+  },
+  {
+   "id": "armor-268585456",
+   "gameId": 268585456,
+   "name": "Iron Kasa",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Ronin's Set"
+  },
+  {
+   "id": "armor-269375456",
+   "gameId": 269375456,
+   "name": "Eccentric's Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Eccentric's Set"
+  },
+  {
+   "id": "armor-269275456",
+   "gameId": 269275456,
+   "name": "Marionette Soldier Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Marionette Soldier Set"
+  },
+  {
+   "id": "armor-269285456",
+   "gameId": 269285456,
+   "name": "Marionette Soldier Birdhelm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Marionette Soldier Set"
+  },
+  {
+   "id": "armor-268675456",
+   "gameId": 268675456,
+   "name": "Blue Silver Mail Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blue Silver Set"
+  },
+  {
+   "id": "armor-268785456",
+   "gameId": 268785456,
+   "name": "Fire Monk Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Monk Set"
+  },
+  {
+   "id": "armor-268786456",
+   "gameId": 268786456,
+   "name": "Blackflame Monk Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Blackflame Monk Set"
+  },
+  {
+   "id": "armor-269505456",
+   "gameId": 269505456,
+   "name": "Zamor Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Zamor Set"
+  },
+  {
+   "id": "armor-268615456",
+   "gameId": 268615456,
+   "name": "Black Knife Hood",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Black Knife Set"
+  },
+  {
+   "id": "armor-269205456",
+   "gameId": 269205456,
+   "name": "Malenia's Winged Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Malenia's Set"
+  },
+  {
+   "id": "armor-268895456",
+   "gameId": 268895456,
+   "name": "Elden Lord Crown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Champion Set"
+  },
+  {
+   "id": "armor-269935456",
+   "gameId": 269935456,
+   "name": "Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Knight Set"
+  },
+  {
+   "id": "armor-269095456",
+   "gameId": 269095456,
+   "name": "Vagabond Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Vagabond Knight Set"
+  },
+  {
+   "id": "armor-269536456",
+   "gameId": 269536456,
+   "name": "Greathelm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269415456",
+   "gameId": 269415456,
+   "name": "Carian Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Carian Knight Set"
+  },
+  {
+   "id": "armor-270205456",
+   "gameId": 270205456,
+   "name": "Godrick Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Godrick Knight Set"
+  },
+  {
+   "id": "armor-270215456",
+   "gameId": 270215456,
+   "name": "Cuckoo Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Cuckoo Knight Set"
+  },
+  {
+   "id": "armor-270235456",
+   "gameId": 270235456,
+   "name": "Redmane Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Redmane Knight Set"
+  },
+  {
+   "id": "armor-270195456",
+   "gameId": 270195456,
+   "name": "Gelmir Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Gelmir Knight Set"
+  },
+  {
+   "id": "armor-270225456",
+   "gameId": 270225456,
+   "name": "Leyndell Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Leyndell Knight Set"
+  },
+  {
+   "id": "armor-270255456",
+   "gameId": 270255456,
+   "name": "Haligtree Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Haligtree Knight Set"
+  },
+  {
+   "id": "armor-269225456",
+   "gameId": 269225456,
+   "name": "Bloodhound Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Bloodhound Knight Set"
+  },
+  {
+   "id": "armor-268775456",
+   "gameId": 268775456,
+   "name": "Cleanrot Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-269295456",
+   "gameId": 269295456,
+   "name": "Raging Wolf Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Raging Wolf Set"
+  },
+  {
+   "id": "armor-269085456",
+   "gameId": 269085456,
+   "name": "Hoslow's Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269086456",
+   "gameId": 269086456,
+   "name": "Diallos's Mask",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269035456",
+   "gameId": 269035456,
+   "name": "Twinned Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Twinned Set"
+  },
+  {
+   "id": "armor-268495456",
+   "gameId": 268495456,
+   "name": "Drake Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268645456",
+   "gameId": 268645456,
+   "name": "Briar Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Briar Set"
+  },
+  {
+   "id": "armor-269385456",
+   "gameId": 269385456,
+   "name": "Fingerprint Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fingerprint Set"
+  },
+  {
+   "id": "armor-269125456",
+   "gameId": 269125456,
+   "name": "Royal Remains Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Royal Remains Set"
+  },
+  {
+   "id": "armor-269025456",
+   "gameId": 269025456,
+   "name": "All-Knowing Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "All-Knowing Set"
+  },
+  {
+   "id": "armor-268715456",
+   "gameId": 268715456,
+   "name": "Royal Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Royal Knight Set"
+  },
+  {
+   "id": "armor-269195456",
+   "gameId": 269195456,
+   "name": "Maliketh's Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Maliketh's Set"
+  },
+  {
+   "id": "armor-268635456",
+   "gameId": 268635456,
+   "name": "Banished Knight Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268665456",
+   "gameId": 268665456,
+   "name": "Night's Cavalry Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269215456",
+   "gameId": 269215456,
+   "name": "Veteran's Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Veteran's Set"
+  },
+  {
+   "id": "armor-268515456",
+   "gameId": 268515456,
+   "name": "Scaled Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Scaled Set"
+  },
+  {
+   "id": "armor-269155456",
+   "gameId": 269155456,
+   "name": "Beast Champion Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Beast Champion Set"
+  },
+  {
+   "id": "armor-268705456",
+   "gameId": 268705456,
+   "name": "Tree Sentinel Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Tree Sentinel Set"
+  },
+  {
+   "id": "armor-268695456",
+   "gameId": 268695456,
+   "name": "Malformed Dragon Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Malformed Dragon Set"
+  },
+  {
+   "id": "armor-269005456",
+   "gameId": 269005456,
+   "name": "Crucible Axe Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Crucible Axe Set"
+  },
+  {
+   "id": "armor-269006456",
+   "gameId": 269006456,
+   "name": "Crucible Tree Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Crucible Tree Set"
+  },
+  {
+   "id": "armor-268905456",
+   "gameId": 268905456,
+   "name": "Radahn's Redmane Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "General Radahn Set"
+  },
+  {
+   "id": "armor-269075456",
+   "gameId": 269075456,
+   "name": "Lionel's Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Lionel's Set"
+  },
+  {
+   "id": "armor-268575456",
+   "gameId": 268575456,
+   "name": "Bull-Goat Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Bull-Goat Set"
+  },
+  {
+   "id": "armor-269405456",
+   "gameId": 269405456,
+   "name": "Omen Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Omen Set"
+  },
+  {
+   "id": "armor-268795456",
+   "gameId": 268795456,
+   "name": "Fire Prelate Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Prelate Set"
+  },
+  {
+   "id": "armor-268875456",
+   "gameId": 268875456,
+   "name": "Pumpkin Helm",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268595556",
+   "gameId": 268595556,
+   "name": "Cloth Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Guilty Set"
+  },
+  {
+   "id": "armor-269455556",
+   "gameId": 269455556,
+   "name": "Traveler's Clothes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Traveler's Set"
+  },
+  {
+   "id": "armor-269247456",
+   "gameId": 269247456,
+   "name": "Commoner's Simple Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-269245556",
+   "gameId": 269245556,
+   "name": "Commoner's Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-268805556",
+   "gameId": 268805556,
+   "name": "Aristocrat Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Aristocrat Set"
+  },
+  {
+   "id": "armor-268815556",
+   "gameId": 268815556,
+   "name": "Aristocrat Coat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Old Aristocrat Set"
+  },
+  {
+   "id": "armor-268825556",
+   "gameId": 268825556,
+   "name": "Old Aristocrat Gown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Old Aristocrat Set"
+  },
+  {
+   "id": "armor-268655556",
+   "gameId": 268655556,
+   "name": "Page Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Page Set"
+  },
+  {
+   "id": "armor-270425556",
+   "gameId": 270425556,
+   "name": "High Page Clothes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "High Page Set"
+  },
+  {
+   "id": "armor-268766556",
+   "gameId": 268766556,
+   "name": "Guardian Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Guardian Set"
+  },
+  {
+   "id": "armor-268765556",
+   "gameId": 268765556,
+   "name": "Guardian Garb (Full Bloom)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Guardian Set"
+  },
+  {
+   "id": "armor-269235556",
+   "gameId": 269235556,
+   "name": "Festive Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-269237556",
+   "gameId": 269237556,
+   "name": "Blue Festive Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-269325556",
+   "gameId": 269325556,
+   "name": "Prisoner Clothing",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Prisoner Set"
+  },
+  {
+   "id": "armor-269565556",
+   "gameId": 269565556,
+   "name": "Mushroom Body",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Mushroom Set"
+  },
+  {
+   "id": "armor-269065556",
+   "gameId": 269065556,
+   "name": "Astrologer Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Astrologer Set"
+  },
+  {
+   "id": "armor-269465556",
+   "gameId": 269465556,
+   "name": "Juvenile Scholar Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Juvenile Scholar Set"
+  },
+  {
+   "id": "armor-269265556",
+   "gameId": 269265556,
+   "name": "Raya Lucarian Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Sorcerer Set"
+  },
+  {
+   "id": "armor-270465456",
+   "gameId": 270465456,
+   "name": "Lazuli Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Lazuli Sorcerer Set"
+  },
+  {
+   "id": "armor-269435556",
+   "gameId": 269435556,
+   "name": "Battlemage Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Battlemage Set"
+  },
+  {
+   "id": "armor-269425556",
+   "gameId": 269425556,
+   "name": "Errant Sorcerer Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Errant Sorcerer Set"
+  },
+  {
+   "id": "armor-268565556",
+   "gameId": 268565556,
+   "name": "Spellblade's Traveling Attire",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Spellblade Set"
+  },
+  {
+   "id": "armor-268555556",
+   "gameId": 268555556,
+   "name": "Alberich's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269345556",
+   "gameId": 269345556,
+   "name": "Preceptor's Long Gown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269016556",
+   "gameId": 269016556,
+   "name": "Azur's Glintstone Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Azur's Glintstone Set"
+  },
+  {
+   "id": "armor-269015556",
+   "gameId": 269015556,
+   "name": "Lusat's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Lusat's Set"
+  },
+  {
+   "id": "armor-268945556",
+   "gameId": 268945556,
+   "name": "Queen's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Queen's Set"
+  },
+  {
+   "id": "armor-269445556",
+   "gameId": 269445556,
+   "name": "Snow Witch Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Snow Witch Set"
+  },
+  {
+   "id": "armor-270375556",
+   "gameId": 270375556,
+   "name": "Fia's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fia's Set"
+  },
+  {
+   "id": "armor-270365556",
+   "gameId": 270365556,
+   "name": "Deathbed Dress",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fia's Set"
+  },
+  {
+   "id": "armor-269057556",
+   "gameId": 269057556,
+   "name": "Prophet Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Prophet Set"
+  },
+  {
+   "id": "armor-269055556",
+   "gameId": 269055556,
+   "name": "Corhyn's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Prophet Set"
+  },
+  {
+   "id": "armor-269335556",
+   "gameId": 269335556,
+   "name": "Traveling Maiden Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Traveling Maiden Set"
+  },
+  {
+   "id": "armor-269337556",
+   "gameId": 269337556,
+   "name": "Finger Maiden Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Finger Maiden Set"
+  },
+  {
+   "id": "armor-268865556",
+   "gameId": 268865556,
+   "name": "Sage Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Sage Set"
+  },
+  {
+   "id": "armor-269475556",
+   "gameId": 269475556,
+   "name": "Goldmask's Rags",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Goldmask's Set"
+  },
+  {
+   "id": "armor-268525556",
+   "gameId": 268525556,
+   "name": "Perfumer Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268535556",
+   "gameId": 268535556,
+   "name": "Perfumer's Traveling Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Perfumer's Traveling Set"
+  },
+  {
+   "id": "armor-268975556",
+   "gameId": 268975556,
+   "name": "Depraved Perfumer Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Depraved Perfumer Set"
+  },
+  {
+   "id": "armor-269397556",
+   "gameId": 269397556,
+   "name": "Upper-Class Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269396556",
+   "gameId": 269396556,
+   "name": "Ruler's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Ruler's Set"
+  },
+  {
+   "id": "armor-269395556",
+   "gameId": 269395556,
+   "name": "Consort's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Consort's Set"
+  },
+  {
+   "id": "armor-269399556",
+   "gameId": 269399556,
+   "name": "Official's Attire",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Marais Set"
+  },
+  {
+   "id": "armor-269398556",
+   "gameId": 269398556,
+   "name": "Marais Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Marais Set"
+  },
+  {
+   "id": "armor-268735556",
+   "gameId": 268735556,
+   "name": "Fur Raiment",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fur Set"
+  },
+  {
+   "id": "armor-268736556",
+   "gameId": 268736556,
+   "name": "Shaman Furs",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Shaman Set"
+  },
+  {
+   "id": "armor-268955556",
+   "gameId": 268955556,
+   "name": "Godskin Apostle Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Godskin Apostle set"
+  },
+  {
+   "id": "armor-268965556",
+   "gameId": 268965556,
+   "name": "Godskin Noble Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Godskin Noble Set"
+  },
+  {
+   "id": "armor-269485556",
+   "gameId": 269485556,
+   "name": "Fell Omen Cloak",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268755556",
+   "gameId": 268755556,
+   "name": "Sanguine Noble Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Sanguine Noble Set"
+  },
+  {
+   "id": "armor-268915556",
+   "gameId": 268915556,
+   "name": "Lord of Blood's Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-269835556",
+   "gameId": 269835556,
+   "name": "Leather Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Leather Set"
+  },
+  {
+   "id": "armor-269105556",
+   "gameId": 269105556,
+   "name": "Blue Cloth Vest",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blue Cloth Set"
+  },
+  {
+   "id": "armor-269175556",
+   "gameId": 269175556,
+   "name": "Noble's Traveling Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Noble's Set"
+  },
+  {
+   "id": "armor-269115556",
+   "gameId": 269115556,
+   "name": "War Surgeon Gown",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-268685556",
+   "gameId": 268685556,
+   "name": "Nomadic Merchant's Finery",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Nomadic Merchant's Set"
+  },
+  {
+   "id": "armor-269366556",
+   "gameId": 269366556,
+   "name": "Bandit Garb",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Bandit Set"
+  },
+  {
+   "id": "armor-269315556",
+   "gameId": 269315556,
+   "name": "Confessor Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-270325556",
+   "gameId": 270325556,
+   "name": "Omenkiller Robe",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Omenkiller Set"
+  },
+  {
+   "id": "armor-269365556",
+   "gameId": 269365556,
+   "name": "Raptor's Black Feathers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Raptor's Set"
+  },
+  {
+   "id": "armor-270275556",
+   "gameId": 270275556,
+   "name": "Foot Soldier Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Foot Soldier Set"
+  },
+  {
+   "id": "armor-270285556",
+   "gameId": 270285556,
+   "name": "Leather-Draped Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Leyndell Foot Soldier Set"
+  },
+  {
+   "id": "armor-270265556",
+   "gameId": 270265556,
+   "name": "Chain-Draped Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Godrick Foot Soldier Set"
+  },
+  {
+   "id": "armor-270315556",
+   "gameId": 270315556,
+   "name": "Ivory-Draped Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Haligtree Foot Soldier Set"
+  },
+  {
+   "id": "armor-270295556",
+   "gameId": 270295556,
+   "name": "Scarlet Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Radahn Foot Soldier Set"
+  },
+  {
+   "id": "armor-270305556",
+   "gameId": 270305556,
+   "name": "Bloodsoaked Tabard",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Foot Soldier Set"
+  },
+  {
+   "id": "armor-270415556",
+   "gameId": 270415556,
+   "name": "Highwayman Cloth Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Highwayman Set"
+  },
+  {
+   "id": "armor-268855556",
+   "gameId": 268855556,
+   "name": "Vulgar Militia Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Vulgar Militia Set"
+  },
+  {
+   "id": "armor-268745556",
+   "gameId": 268745556,
+   "name": "Gravekeeper Cloak",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Duelist Set"
+  },
+  {
+   "id": "armor-270435556",
+   "gameId": 270435556,
+   "name": "Rotten Gravekeeper Cloak",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Rotten Duelist Set"
+  },
+  {
+   "id": "armor-268725556",
+   "gameId": 268725556,
+   "name": "Nox Monk Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-268727556",
+   "gameId": 268727556,
+   "name": "Nox Swordstress Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Nox Swordstress Set"
+  },
+  {
+   "id": "armor-268728556",
+   "gameId": 268728556,
+   "name": "Night Maiden Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Night Maiden Set"
+  },
+  {
+   "id": "armor-269165556",
+   "gameId": 269165556,
+   "name": "Champion Pauldron",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Champion Set"
+  },
+  {
+   "id": "armor-269535556",
+   "gameId": 269535556,
+   "name": "Chain Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Chain Set"
+  },
+  {
+   "id": "armor-269495556",
+   "gameId": 269495556,
+   "name": "Dirty Chainmail",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Albinauric Set"
+  },
+  {
+   "id": "armor-269537556",
+   "gameId": 269537556,
+   "name": "Tree Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-269536556",
+   "gameId": 269536556,
+   "name": "Eye Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-270135556",
+   "gameId": 270135556,
+   "name": "Tree-and-Beast Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Godrick Soldier Set"
+  },
+  {
+   "id": "armor-270145556",
+   "gameId": 270145556,
+   "name": "Cuckoo Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Soldier Set"
+  },
+  {
+   "id": "armor-270165556",
+   "gameId": 270165556,
+   "name": "Redmane Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Radahn Soldier Set"
+  },
+  {
+   "id": "armor-270155556",
+   "gameId": 270155556,
+   "name": "Erdtree Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Leyndell Soldier Set"
+  },
+  {
+   "id": "armor-270185556",
+   "gameId": 270185556,
+   "name": "Haligtree Crest Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Haligtree Soldier Set"
+  },
+  {
+   "id": "armor-270175556",
+   "gameId": 270175556,
+   "name": "Mausoleum Surcoat",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Soldier Set"
+  },
+  {
+   "id": "armor-268475556",
+   "gameId": 268475556,
+   "name": "Scale Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Iron Set"
+  },
+  {
+   "id": "armor-268625556",
+   "gameId": 268625556,
+   "name": "Exile Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Exile Set"
+  },
+  {
+   "id": "armor-268485556",
+   "gameId": 268485556,
+   "name": "Kaiden Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Kaiden Set"
+  },
+  {
+   "id": "armor-269305556",
+   "gameId": 269305556,
+   "name": "Land of Reeds Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Land of Reeds Set"
+  },
+  {
+   "id": "armor-269307556",
+   "gameId": 269307556,
+   "name": "White Reed Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "White Reed Set"
+  },
+  {
+   "id": "armor-268585556",
+   "gameId": 268585556,
+   "name": "Ronin's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Ronin's Set"
+  },
+  {
+   "id": "armor-269375556",
+   "gameId": 269375556,
+   "name": "Eccentric's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Eccentric's Set"
+  },
+  {
+   "id": "armor-269275556",
+   "gameId": 269275556,
+   "name": "Marionette Soldier Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Marionette Soldier Set"
+  },
+  {
+   "id": "armor-268675556",
+   "gameId": 268675556,
+   "name": "Blue Silver Mail Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blue Silver Set"
+  },
+  {
+   "id": "armor-268785556",
+   "gameId": 268785556,
+   "name": "Fire Monk Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fire Monk Set"
+  },
+  {
+   "id": "armor-268786556",
+   "gameId": 268786556,
+   "name": "Blackflame Monk Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blackflame Monk Set"
+  },
+  {
+   "id": "armor-269505556",
+   "gameId": 269505556,
+   "name": "Zamor Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Zamor Set"
+  },
+  {
+   "id": "armor-268615556",
+   "gameId": 268615556,
+   "name": "Black Knife Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Black Knife Set"
+  },
+  {
+   "id": "armor-269205556",
+   "gameId": 269205556,
+   "name": "Malenia's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Malenia's Set"
+  },
+  {
+   "id": "armor-268895556",
+   "gameId": 268895556,
+   "name": "Elden Lord Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Elden Lord Set"
+  },
+  {
+   "id": "armor-269935556",
+   "gameId": 269935556,
+   "name": "Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Knight Set"
+  },
+  {
+   "id": "armor-269095556",
+   "gameId": 269095556,
+   "name": "Vagabond Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Vagabond Knight Set"
+  },
+  {
+   "id": "armor-269415556",
+   "gameId": 269415556,
+   "name": "Carian Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Carian Knight Set"
+  },
+  {
+   "id": "armor-270205556",
+   "gameId": 270205556,
+   "name": "Godrick Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Godrick Knight Set"
+  },
+  {
+   "id": "armor-270215556",
+   "gameId": 270215556,
+   "name": "Cuckoo Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Cuckoo Knight Set"
+  },
+  {
+   "id": "armor-270235556",
+   "gameId": 270235556,
+   "name": "Redmane Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Redmane Knight Set"
+  },
+  {
+   "id": "armor-270195556",
+   "gameId": 270195556,
+   "name": "Gelmir Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Gelmir Knight Set"
+  },
+  {
+   "id": "armor-270225556",
+   "gameId": 270225556,
+   "name": "Leyndell Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Leyndell Knight Set"
+  },
+  {
+   "id": "armor-270255556",
+   "gameId": 270255556,
+   "name": "Haligtree Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Haligtree Knight Set"
+  },
+  {
+   "id": "armor-270245556",
+   "gameId": 270245556,
+   "name": "Mausoleum Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Knight Set"
+  },
+  {
+   "id": "armor-269225556",
+   "gameId": 269225556,
+   "name": "Bloodhound Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Bloodhound Knight Set"
+  },
+  {
+   "id": "armor-268775556",
+   "gameId": 268775556,
+   "name": "Cleanrot Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-269295556",
+   "gameId": 269295556,
+   "name": "Raging Wolf Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Raging Wolf Set"
+  },
+  {
+   "id": "armor-269085556",
+   "gameId": 269085556,
+   "name": "Hoslow's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269035556",
+   "gameId": 269035556,
+   "name": "Twinned Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Twinned Set"
+  },
+  {
+   "id": "armor-268495556",
+   "gameId": 268495556,
+   "name": "Drake Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268605556",
+   "gameId": 268605556,
+   "name": "Blaidd's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Blaidd's Set"
+  },
+  {
+   "id": "armor-268645556",
+   "gameId": 268645556,
+   "name": "Briar Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Briar Set"
+  },
+  {
+   "id": "armor-269385556",
+   "gameId": 269385556,
+   "name": "Fingerprint Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fingerprint Set"
+  },
+  {
+   "id": "armor-269125556",
+   "gameId": 269125556,
+   "name": "Royal Remains Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Royal Remains Set"
+  },
+  {
+   "id": "armor-269025556",
+   "gameId": 269025556,
+   "name": "All-Knowing Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "All-Knowing Set"
+  },
+  {
+   "id": "armor-268715556",
+   "gameId": 268715556,
+   "name": "Royal Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Royal Knight Set"
+  },
+  {
+   "id": "armor-269195556",
+   "gameId": 269195556,
+   "name": "Maliketh's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Maliketh's Set"
+  },
+  {
+   "id": "armor-268635556",
+   "gameId": 268635556,
+   "name": "Banished Knight Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268665556",
+   "gameId": 268665556,
+   "name": "Night's Cavalry Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269215556",
+   "gameId": 269215556,
+   "name": "Veteran's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Veteran's Set"
+  },
+  {
+   "id": "armor-268515556",
+   "gameId": 268515556,
+   "name": "Scaled Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Scaled Set"
+  },
+  {
+   "id": "armor-269155556",
+   "gameId": 269155556,
+   "name": "Beast Champion Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Beast Champion Set"
+  },
+  {
+   "id": "armor-268705556",
+   "gameId": 268705556,
+   "name": "Tree Sentinel Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Tree Sentinel Set"
+  },
+  {
+   "id": "armor-268695556",
+   "gameId": 268695556,
+   "name": "Malformed Dragon Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Malformed Dragon Set"
+  },
+  {
+   "id": "armor-269005556",
+   "gameId": 269005556,
+   "name": "Crucible Axe Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Crucible Axe Set"
+  },
+  {
+   "id": "armor-269006556",
+   "gameId": 269006556,
+   "name": "Crucible Tree Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Crucible Tree Set"
+  },
+  {
+   "id": "armor-268905556",
+   "gameId": 268905556,
+   "name": "Radahn's Lion Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "General Radahn Set"
+  },
+  {
+   "id": "armor-269075556",
+   "gameId": 269075556,
+   "name": "Lionel's Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Lionel's Set"
+  },
+  {
+   "id": "armor-268575556",
+   "gameId": 268575556,
+   "name": "Bull-Goat Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Bull-Goat Set"
+  },
+  {
+   "id": "armor-269405556",
+   "gameId": 269405556,
+   "name": "Omen Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Omen Set"
+  },
+  {
+   "id": "armor-268795556",
+   "gameId": 268795556,
+   "name": "Fire Prelate Armor",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fire Prelate Set"
+  },
+  {
+   "id": "armor-269455656",
+   "gameId": 269455656,
+   "name": "Traveler's Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Traveler's Set"
+  },
+  {
+   "id": "armor-268765656",
+   "gameId": 268765656,
+   "name": "Guardian Bracers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Guardian Set"
+  },
+  {
+   "id": "armor-269398656",
+   "gameId": 269398656,
+   "name": "Bloodsoaked Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Bloodsoaked Set"
+  },
+  {
+   "id": "armor-269565656",
+   "gameId": 269565656,
+   "name": "Mushroom Arms",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Mushroom Set"
+  },
+  {
+   "id": "armor-269065656",
+   "gameId": 269065656,
+   "name": "Astrologer Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Astrologer Set"
+  },
+  {
+   "id": "armor-269265656",
+   "gameId": 269265656,
+   "name": "Sorcerer Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Lazuli Sorcerer Set"
+  },
+  {
+   "id": "armor-269435656",
+   "gameId": 269435656,
+   "name": "Battlemage Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Battlemage Set"
+  },
+  {
+   "id": "armor-269425656",
+   "gameId": 269425656,
+   "name": "Errant Sorcerer Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Errant Sorcerer Set"
+  },
+  {
+   "id": "armor-268565656",
+   "gameId": 268565656,
+   "name": "Spellblade's Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Spellblade Set"
+  },
+  {
+   "id": "armor-268555656",
+   "gameId": 268555656,
+   "name": "Alberich's Bracers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269345656",
+   "gameId": 269345656,
+   "name": "Preceptor's Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269016656",
+   "gameId": 269016656,
+   "name": "Azur's Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Azur's Glintstone Set"
+  },
+  {
+   "id": "armor-269015656",
+   "gameId": 269015656,
+   "name": "Lusat's Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Lusat's Set"
+  },
+  {
+   "id": "armor-268945656",
+   "gameId": 268945656,
+   "name": "Queen's Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Queen's Set"
+  },
+  {
+   "id": "armor-269335656",
+   "gameId": 269335656,
+   "name": "Traveling Maiden Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Traveling Maiden Set"
+  },
+  {
+   "id": "armor-269475656",
+   "gameId": 269475656,
+   "name": "Gold Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Goldmask's Set"
+  },
+  {
+   "id": "armor-268525656",
+   "gameId": 268525656,
+   "name": "Perfumer Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268535656",
+   "gameId": 268535656,
+   "name": "Traveler's Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Perfumer's Traveling Set"
+  },
+  {
+   "id": "armor-268975656",
+   "gameId": 268975656,
+   "name": "Depraved Perfumer Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Depraved Perfumer Set"
+  },
+  {
+   "id": "armor-268955656",
+   "gameId": 268955656,
+   "name": "Godskin Apostle Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Godskin Apostle set"
+  },
+  {
+   "id": "armor-268965656",
+   "gameId": 268965656,
+   "name": "Godskin Noble Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Godskin Noble Set"
+  },
+  {
+   "id": "armor-269835656",
+   "gameId": 269835656,
+   "name": "Leather Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Leather Set"
+  },
+  {
+   "id": "armor-269105656",
+   "gameId": 269105656,
+   "name": "Warrior Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Blue Cloth Set"
+  },
+  {
+   "id": "armor-269175656",
+   "gameId": 269175656,
+   "name": "Noble's Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Noble's Set"
+  },
+  {
+   "id": "armor-269115656",
+   "gameId": 269115656,
+   "name": "War Surgeon Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-269365656",
+   "gameId": 269365656,
+   "name": "Bandit Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Bandit Set"
+  },
+  {
+   "id": "armor-269315656",
+   "gameId": 269315656,
+   "name": "Confessor Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-270325656",
+   "gameId": 270325656,
+   "name": "Omenkiller Long Gloves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Omenkiller Set"
+  },
+  {
+   "id": "armor-270265656",
+   "gameId": 270265656,
+   "name": "Foot Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Godrick Foot Soldier Set"
+  },
+  {
+   "id": "armor-270415656",
+   "gameId": 270415656,
+   "name": "Highwayman Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Highwayman Set"
+  },
+  {
+   "id": "armor-268855656",
+   "gameId": 268855656,
+   "name": "Vulgar Militia Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Vulgar Militia Set"
+  },
+  {
+   "id": "armor-268725656",
+   "gameId": 268725656,
+   "name": "Nox Monk Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "sourceName": "Nox Bracelets"
+  },
+  {
+   "id": "armor-269165656",
+   "gameId": 269165656,
+   "name": "Champion Bracers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Champion Set"
+  },
+  {
+   "id": "armor-269535656",
+   "gameId": 269535656,
+   "name": "Chain Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "sourceName": "Gauntlets",
+   "set": "Chain Set"
+  },
+  {
+   "id": "armor-268475656",
+   "gameId": 268475656,
+   "name": "Iron Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Iron Set"
+  },
+  {
+   "id": "armor-270135656",
+   "gameId": 270135656,
+   "name": "Godrick Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Godrick Soldier Set"
+  },
+  {
+   "id": "armor-270145656",
+   "gameId": 270145656,
+   "name": "Raya Lucarian Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Soldier Set"
+  },
+  {
+   "id": "armor-270165656",
+   "gameId": 270165656,
+   "name": "Radahn Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Radahn Soldier Set"
+  },
+  {
+   "id": "armor-270155656",
+   "gameId": 270155656,
+   "name": "Leyndell Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Leyndell Soldier Set"
+  },
+  {
+   "id": "armor-270185656",
+   "gameId": 270185656,
+   "name": "Haligtree Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Haligtree Soldier Set"
+  },
+  {
+   "id": "armor-270175656",
+   "gameId": 270175656,
+   "name": "Mausoleum Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Soldier Set"
+  },
+  {
+   "id": "armor-268625656",
+   "gameId": 268625656,
+   "name": "Exile Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Exile Set"
+  },
+  {
+   "id": "armor-268485656",
+   "gameId": 268485656,
+   "name": "Kaiden Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Kaiden Set"
+  },
+  {
+   "id": "armor-269305656",
+   "gameId": 269305656,
+   "name": "Land of Reeds Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Land of Reeds Set"
+  },
+  {
+   "id": "armor-269307656",
+   "gameId": 269307656,
+   "name": "White Reed Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "White Reed Set"
+  },
+  {
+   "id": "armor-268585656",
+   "gameId": 268585656,
+   "name": "Ronin's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Ronin's Set"
+  },
+  {
+   "id": "armor-269375656",
+   "gameId": 269375656,
+   "name": "Eccentric's Manchettes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Eccentric's Set"
+  },
+  {
+   "id": "armor-268675656",
+   "gameId": 268675656,
+   "name": "Blue Silver Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Blue Silver Set"
+  },
+  {
+   "id": "armor-268785656",
+   "gameId": 268785656,
+   "name": "Fire Monk Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Fire Monk Set"
+  },
+  {
+   "id": "armor-268786656",
+   "gameId": 268786656,
+   "name": "Blackflame Monk Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Blackflame Monk Set"
+  },
+  {
+   "id": "armor-269505656",
+   "gameId": 269505656,
+   "name": "Zamor Bracelets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Zamor Set"
+  },
+  {
+   "id": "armor-268615656",
+   "gameId": 268615656,
+   "name": "Black Knife Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Black Knife Set"
+  },
+  {
+   "id": "armor-269205656",
+   "gameId": 269205656,
+   "name": "Malenia's Gauntlet",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Malenia's Set"
+  },
+  {
+   "id": "armor-268895656",
+   "gameId": 268895656,
+   "name": "Elden Lord Bracers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Elden Lord Set"
+  },
+  {
+   "id": "armor-269935656",
+   "gameId": 269935656,
+   "name": "Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Knight Set"
+  },
+  {
+   "id": "armor-269095656",
+   "gameId": 269095656,
+   "name": "Vagabond Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Vagabond Knight Set"
+  },
+  {
+   "id": "armor-269415656",
+   "gameId": 269415656,
+   "name": "Carian Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Carian Knight Set"
+  },
+  {
+   "id": "armor-270205656",
+   "gameId": 270205656,
+   "name": "Godrick Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Godrick Knight Set"
+  },
+  {
+   "id": "armor-270215656",
+   "gameId": 270215656,
+   "name": "Cuckoo Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Cuckoo Knight Set"
+  },
+  {
+   "id": "armor-270235656",
+   "gameId": 270235656,
+   "name": "Redmane Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Redmane Knight Set"
+  },
+  {
+   "id": "armor-270195656",
+   "gameId": 270195656,
+   "name": "Gelmir Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Gelmir Knight Set"
+  },
+  {
+   "id": "armor-270225656",
+   "gameId": 270225656,
+   "name": "Leyndell Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Leyndell Knight Set"
+  },
+  {
+   "id": "armor-270255656",
+   "gameId": 270255656,
+   "name": "Haligtree Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Haligtree Knight Set"
+  },
+  {
+   "id": "armor-270245656",
+   "gameId": 270245656,
+   "name": "Mausoleum Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Knight Set"
+  },
+  {
+   "id": "armor-269225656",
+   "gameId": 269225656,
+   "name": "Bloodhound Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Bloodhound Knight Set"
+  },
+  {
+   "id": "armor-268775656",
+   "gameId": 268775656,
+   "name": "Cleanrot Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-269295656",
+   "gameId": 269295656,
+   "name": "Raging Wolf Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Raging Wolf Set"
+  },
+  {
+   "id": "armor-269085656",
+   "gameId": 269085656,
+   "name": "Hoslow's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269035656",
+   "gameId": 269035656,
+   "name": "Twinned Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Twinned Set"
+  },
+  {
+   "id": "armor-268495656",
+   "gameId": 268495656,
+   "name": "Drake Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268605656",
+   "gameId": 268605656,
+   "name": "Blaidd's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Blaidd's Set"
+  },
+  {
+   "id": "armor-268645656",
+   "gameId": 268645656,
+   "name": "Briar Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Briar Set"
+  },
+  {
+   "id": "armor-269385656",
+   "gameId": 269385656,
+   "name": "Fingerprint Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Fingerprint Set"
+  },
+  {
+   "id": "armor-269125656",
+   "gameId": 269125656,
+   "name": "Royal Remains Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Royal Remains Set"
+  },
+  {
+   "id": "armor-269025656",
+   "gameId": 269025656,
+   "name": "All-Knowing Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "All-Knowing Set"
+  },
+  {
+   "id": "armor-268715656",
+   "gameId": 268715656,
+   "name": "Royal Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Royal Knight Set"
+  },
+  {
+   "id": "armor-269195656",
+   "gameId": 269195656,
+   "name": "Maliketh's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Maliketh's Set"
+  },
+  {
+   "id": "armor-268635656",
+   "gameId": 268635656,
+   "name": "Banished Knight Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268665656",
+   "gameId": 268665656,
+   "name": "Night's Cavalry Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269215656",
+   "gameId": 269215656,
+   "name": "Veteran's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Veteran's Set"
+  },
+  {
+   "id": "armor-268515656",
+   "gameId": 268515656,
+   "name": "Scaled Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Scaled Set"
+  },
+  {
+   "id": "armor-269155656",
+   "gameId": 269155656,
+   "name": "Beast Champion Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Beast Champion Set"
+  },
+  {
+   "id": "armor-268705656",
+   "gameId": 268705656,
+   "name": "Tree Sentinel Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Tree Sentinel Set"
+  },
+  {
+   "id": "armor-268695656",
+   "gameId": 268695656,
+   "name": "Malformed Dragon Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Malformed Dragon Set"
+  },
+  {
+   "id": "armor-269005656",
+   "gameId": 269005656,
+   "name": "Crucible Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Crucible Axe Set"
+  },
+  {
+   "id": "armor-268905656",
+   "gameId": 268905656,
+   "name": "Radahn's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "General Radahn Set"
+  },
+  {
+   "id": "armor-269075656",
+   "gameId": 269075656,
+   "name": "Lionel's Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Lionel's Set"
+  },
+  {
+   "id": "armor-268575656",
+   "gameId": 268575656,
+   "name": "Bull-Goat Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Bull-Goat Set"
+  },
+  {
+   "id": "armor-269405656",
+   "gameId": 269405656,
+   "name": "Omen Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Omen Set"
+  },
+  {
+   "id": "armor-268795656",
+   "gameId": 268795656,
+   "name": "Fire Prelate Gauntlets",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Fire Prelate Set"
+  },
+  {
+   "id": "armor-268595756",
+   "gameId": 268595756,
+   "name": "Cloth Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Guilty Set"
+  },
+  {
+   "id": "armor-269455756",
+   "gameId": 269455756,
+   "name": "Traveler's Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Traveler's Set"
+  },
+  {
+   "id": "armor-269245756",
+   "gameId": 269245756,
+   "name": "Commoner's Shoes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-268805756",
+   "gameId": 268805756,
+   "name": "Aristocrat Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Aristocrat Set"
+  },
+  {
+   "id": "armor-268825756",
+   "gameId": 268825756,
+   "name": "Old Aristocrat Shoes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Old Aristocrat Set"
+  },
+  {
+   "id": "armor-268655756",
+   "gameId": 268655756,
+   "name": "Page Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "High Page Set"
+  },
+  {
+   "id": "armor-268765756",
+   "gameId": 268765756,
+   "name": "Guardian Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Guardian Set"
+  },
+  {
+   "id": "armor-269325756",
+   "gameId": 269325756,
+   "name": "Prisoner Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Prisoner Set"
+  },
+  {
+   "id": "armor-269565756",
+   "gameId": 269565756,
+   "name": "Mushroom Legs",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Mushroom Set"
+  },
+  {
+   "id": "armor-269065756",
+   "gameId": 269065756,
+   "name": "Astrologer Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Astrologer Set"
+  },
+  {
+   "id": "armor-269265756",
+   "gameId": 269265756,
+   "name": "Sorcerer Leggings",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Lazuli Sorcerer Set"
+  },
+  {
+   "id": "armor-269435756",
+   "gameId": 269435756,
+   "name": "Battlemage Legwraps",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Battlemage Set"
+  },
+  {
+   "id": "armor-269425756",
+   "gameId": 269425756,
+   "name": "Errant Sorcerer Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Errant Sorcerer Set"
+  },
+  {
+   "id": "armor-268565756",
+   "gameId": 268565756,
+   "name": "Spellblade's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Spellblade Set"
+  },
+  {
+   "id": "armor-268555756",
+   "gameId": 268555756,
+   "name": "Alberich's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269345756",
+   "gameId": 269345756,
+   "name": "Preceptor's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269015756",
+   "gameId": 269015756,
+   "name": "Old Sorcerer's Legwraps",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Azur's Glintstone Set"
+  },
+  {
+   "id": "armor-268945756",
+   "gameId": 268945756,
+   "name": "Queen's Leggings",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Queen's Set"
+  },
+  {
+   "id": "armor-269445756",
+   "gameId": 269445756,
+   "name": "Snow Witch Skirt",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Snow Witch Set"
+  },
+  {
+   "id": "armor-269055756",
+   "gameId": 269055756,
+   "name": "Prophet Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Prophet Set"
+  },
+  {
+   "id": "armor-269335756",
+   "gameId": 269335756,
+   "name": "Traveling Maiden Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Traveling Maiden Set"
+  },
+  {
+   "id": "armor-269337756",
+   "gameId": 269337756,
+   "name": "Finger Maiden Shoes",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Finger Maiden Set"
+  },
+  {
+   "id": "armor-268865756",
+   "gameId": 268865756,
+   "name": "Sage Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Sage Set"
+  },
+  {
+   "id": "armor-269475756",
+   "gameId": 269475756,
+   "name": "Gold Waistwrap",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Goldmask's Set"
+  },
+  {
+   "id": "armor-268525756",
+   "gameId": 268525756,
+   "name": "Perfumer Sarong",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-268535756",
+   "gameId": 268535756,
+   "name": "Traveler's Slops",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Perfumer's Traveling Set"
+  },
+  {
+   "id": "armor-268975756",
+   "gameId": 268975756,
+   "name": "Depraved Perfumer Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Depraved Perfumer Set"
+  },
+  {
+   "id": "armor-269395756",
+   "gameId": 269395756,
+   "name": "Consort's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Consort's Set"
+  },
+  {
+   "id": "armor-268735756",
+   "gameId": 268735756,
+   "name": "Fur Leggings",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Fur Set"
+  },
+  {
+   "id": "armor-268736756",
+   "gameId": 268736756,
+   "name": "Shaman Leggings",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Shaman Set"
+  },
+  {
+   "id": "armor-268955756",
+   "gameId": 268955756,
+   "name": "Godskin Apostle Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Godskin Apostle set"
+  },
+  {
+   "id": "armor-268965756",
+   "gameId": 268965756,
+   "name": "Godskin Noble Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Godskin Noble Set"
+  },
+  {
+   "id": "armor-268755756",
+   "gameId": 268755756,
+   "name": "Sanguine Noble Waistcloth",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Sanguine Noble Set"
+  },
+  {
+   "id": "armor-268475756",
+   "gameId": 268475756,
+   "name": "Leather Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Iron Set"
+  },
+  {
+   "id": "armor-269835756",
+   "gameId": 269835756,
+   "name": "Leather Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Leather Set"
+  },
+  {
+   "id": "armor-269105756",
+   "gameId": 269105756,
+   "name": "Warrior Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Blue Cloth Set"
+  },
+  {
+   "id": "armor-269175756",
+   "gameId": 269175756,
+   "name": "Noble's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Noble's Set"
+  },
+  {
+   "id": "armor-269115756",
+   "gameId": 269115756,
+   "name": "War Surgeon Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-268685756",
+   "gameId": 268685756,
+   "name": "Nomadic Merchant's Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Nomadic Merchant's Set"
+  },
+  {
+   "id": "armor-269365756",
+   "gameId": 269365756,
+   "name": "Bandit Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Bandit Set"
+  },
+  {
+   "id": "armor-269315756",
+   "gameId": 269315756,
+   "name": "Confessor Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-270325756",
+   "gameId": 270325756,
+   "name": "Omenkiller Boots",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Omenkiller Set"
+  },
+  {
+   "id": "armor-270265756",
+   "gameId": 270265756,
+   "name": "Foot Soldier Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Godrick Foot Soldier Set"
+  },
+  {
+   "id": "armor-268855756",
+   "gameId": 268855756,
+   "name": "Vulgar Militia Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Vulgar Militia Set"
+  },
+  {
+   "id": "armor-268745756",
+   "gameId": 268745756,
+   "name": "Duelist Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Duelist Set"
+  },
+  {
+   "id": "armor-270435756",
+   "gameId": 270435756,
+   "name": "Rotten Duelist Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Rotten Duelist Set"
+  },
+  {
+   "id": "armor-268725756",
+   "gameId": 268725756,
+   "name": "Nox Monk Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "sourceName": "Nox Greaves"
+  },
+  {
+   "id": "armor-269165756",
+   "gameId": 269165756,
+   "name": "Champion Gaiters",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Champion Set"
+  },
+  {
+   "id": "armor-269535756",
+   "gameId": 269535756,
+   "name": "Chain Leggings",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Chain Set"
+  },
+  {
+   "id": "armor-270135756",
+   "gameId": 270135756,
+   "name": "Godrick Soldier Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Godrick Soldier Set"
+  },
+  {
+   "id": "armor-270145756",
+   "gameId": 270145756,
+   "name": "Raya Lucarian Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Raya Lucarian Soldier Set"
+  },
+  {
+   "id": "armor-270165756",
+   "gameId": 270165756,
+   "name": "Radahn Soldier Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Radahn Soldier Set"
+  },
+  {
+   "id": "armor-270155756",
+   "gameId": 270155756,
+   "name": "Leyndell Soldier Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Leyndell Soldier Set"
+  },
+  {
+   "id": "armor-270185756",
+   "gameId": 270185756,
+   "name": "Haligtree Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Haligtree Soldier Set"
+  },
+  {
+   "id": "armor-270175756",
+   "gameId": 270175756,
+   "name": "Mausoleum Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Soldier Set"
+  },
+  {
+   "id": "armor-268625756",
+   "gameId": 268625756,
+   "name": "Exile Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Exile Set"
+  },
+  {
+   "id": "armor-268485756",
+   "gameId": 268485756,
+   "name": "Kaiden Trousers",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Kaiden Set"
+  },
+  {
+   "id": "armor-269305756",
+   "gameId": 269305756,
+   "name": "Land of Reeds Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Land of Reeds Set"
+  },
+  {
+   "id": "armor-269307756",
+   "gameId": 269307756,
+   "name": "White Reed Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "White Reed Set"
+  },
+  {
+   "id": "armor-268585756",
+   "gameId": 268585756,
+   "name": "Ronin's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Ronin's Set"
+  },
+  {
+   "id": "armor-269375756",
+   "gameId": 269375756,
+   "name": "Eccentric's Breeches",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Eccentric's Set"
+  },
+  {
+   "id": "armor-268675756",
+   "gameId": 268675756,
+   "name": "Blue Silver Mail Skirt",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Blue Silver Set"
+  },
+  {
+   "id": "armor-268785756",
+   "gameId": 268785756,
+   "name": "Fire Monk Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Fire Monk Set"
+  },
+  {
+   "id": "armor-268786756",
+   "gameId": 268786756,
+   "name": "Blackflame Monk Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Blackflame Monk Set"
+  },
+  {
+   "id": "armor-269505756",
+   "gameId": 269505756,
+   "name": "Zamor Legwraps",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Zamor Set"
+  },
+  {
+   "id": "armor-268615756",
+   "gameId": 268615756,
+   "name": "Black Knife Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Black Knife Set"
+  },
+  {
+   "id": "armor-269205756",
+   "gameId": 269205756,
+   "name": "Malenia's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Malenia's Set"
+  },
+  {
+   "id": "armor-268895756",
+   "gameId": 268895756,
+   "name": "Elden Lord Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Elden Lord Set"
+  },
+  {
+   "id": "armor-269935756",
+   "gameId": 269935756,
+   "name": "Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Knight Set"
+  },
+  {
+   "id": "armor-269095756",
+   "gameId": 269095756,
+   "name": "Vagabond Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Vagabond Knight Set"
+  },
+  {
+   "id": "armor-269415756",
+   "gameId": 269415756,
+   "name": "Carian Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Carian Knight Set"
+  },
+  {
+   "id": "armor-270205756",
+   "gameId": 270205756,
+   "name": "Godrick Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Godrick Knight Set"
+  },
+  {
+   "id": "armor-270215756",
+   "gameId": 270215756,
+   "name": "Cuckoo Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Cuckoo Knight Set"
+  },
+  {
+   "id": "armor-270235756",
+   "gameId": 270235756,
+   "name": "Redmane Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Redmane Knight Set"
+  },
+  {
+   "id": "armor-270195756",
+   "gameId": 270195756,
+   "name": "Gelmir Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Gelmir Knight Set"
+  },
+  {
+   "id": "armor-270225756",
+   "gameId": 270225756,
+   "name": "Leyndell Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Leyndell Knight Set"
+  },
+  {
+   "id": "armor-270255756",
+   "gameId": 270255756,
+   "name": "Haligtree Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Haligtree Knight Set"
+  },
+  {
+   "id": "armor-270245756",
+   "gameId": 270245756,
+   "name": "Mausoleum Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Mausoleum Knight Set"
+  },
+  {
+   "id": "armor-269225756",
+   "gameId": 269225756,
+   "name": "Bloodhound Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Bloodhound Knight Set"
+  },
+  {
+   "id": "armor-268775756",
+   "gameId": 268775756,
+   "name": "Cleanrot Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-269295756",
+   "gameId": 269295756,
+   "name": "Raging Wolf Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Raging Wolf Set"
+  },
+  {
+   "id": "armor-269085756",
+   "gameId": 269085756,
+   "name": "Hoslow's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269035756",
+   "gameId": 269035756,
+   "name": "Twinned Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Twinned Set"
+  },
+  {
+   "id": "armor-268495756",
+   "gameId": 268495756,
+   "name": "Drake Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268605756",
+   "gameId": 268605756,
+   "name": "Blaidd's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Blaidd's Set"
+  },
+  {
+   "id": "armor-268645756",
+   "gameId": 268645756,
+   "name": "Briar Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Briar Set"
+  },
+  {
+   "id": "armor-269385756",
+   "gameId": 269385756,
+   "name": "Fingerprint Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Fingerprint Set"
+  },
+  {
+   "id": "armor-269125756",
+   "gameId": 269125756,
+   "name": "Royal Remains Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Royal Remains Set"
+  },
+  {
+   "id": "armor-269025756",
+   "gameId": 269025756,
+   "name": "All-Knowing Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "All-Knowing Set"
+  },
+  {
+   "id": "armor-268715756",
+   "gameId": 268715756,
+   "name": "Royal Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Royal Knight Set"
+  },
+  {
+   "id": "armor-269195756",
+   "gameId": 269195756,
+   "name": "Maliketh's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Maliketh's Set"
+  },
+  {
+   "id": "armor-268635756",
+   "gameId": 268635756,
+   "name": "Banished Knight Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268665756",
+   "gameId": 268665756,
+   "name": "Night's Cavalry Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269215756",
+   "gameId": 269215756,
+   "name": "Veteran's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Veteran's Set"
+  },
+  {
+   "id": "armor-268515756",
+   "gameId": 268515756,
+   "name": "Scaled Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Scaled Set"
+  },
+  {
+   "id": "armor-269155756",
+   "gameId": 269155756,
+   "name": "Beast Champion Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Beast Champion Set"
+  },
+  {
+   "id": "armor-268705756",
+   "gameId": 268705756,
+   "name": "Tree Sentinel Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Tree Sentinel Set"
+  },
+  {
+   "id": "armor-268695756",
+   "gameId": 268695756,
+   "name": "Malformed Dragon Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Malformed Dragon Set"
+  },
+  {
+   "id": "armor-269005756",
+   "gameId": 269005756,
+   "name": "Crucible Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Crucible Axe Set"
+  },
+  {
+   "id": "armor-268905756",
+   "gameId": 268905756,
+   "name": "Radahn's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "General Radahn Set"
+  },
+  {
+   "id": "armor-269075756",
+   "gameId": 269075756,
+   "name": "Lionel's Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Lionel's Set"
+  },
+  {
+   "id": "armor-268575756",
+   "gameId": 268575756,
+   "name": "Bull-Goat Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Bull-Goat Set"
+  },
+  {
+   "id": "armor-269405756",
+   "gameId": 269405756,
+   "name": "Omen Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Omen Set"
+  },
+  {
+   "id": "armor-268795756",
+   "gameId": 268795756,
+   "name": "Fire Prelate Greaves",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Fire Prelate Set"
+  },
+  {
+   "id": "armor-273687556",
+   "gameId": 273687556,
+   "name": "Divine Beast Warrior Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-273688456",
+   "gameId": 273688456,
+   "name": "Divine Bird Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Divine Bird Warrior Set"
+  },
+  {
+   "id": "armor-273688656",
+   "gameId": 273688656,
+   "name": "Divine Bird Warrior Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Divine Bird Warrior Set"
+  },
+  {
+   "id": "armor-273695556",
+   "gameId": 273695556,
+   "name": "Rellana's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Rellana's Set"
+  },
+  {
+   "id": "armor-273715456",
+   "gameId": 273715456,
+   "name": "Shadow Militiaman Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Shadow Militiaman Set"
+  },
+  {
+   "id": "armor-273715556",
+   "gameId": 273715556,
+   "name": "Shadow Militiaman Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Shadow Militiaman Set"
+  },
+  {
+   "id": "armor-273745456",
+   "gameId": 273745456,
+   "name": "Crucible Hammer-Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-273765456",
+   "gameId": 273765456,
+   "name": "Imp Head (Lion)",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-271435456",
+   "gameId": 271435456,
+   "name": "Dane's Hat",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Dryleaf Set"
+  },
+  {
+   "id": "armor-271435556",
+   "gameId": 271435556,
+   "name": "Dryleaf Robe",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Dryleaf Set"
+  },
+  {
+   "id": "armor-271435656",
+   "gameId": 271435656,
+   "name": "Dryleaf Arm Wraps",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Dryleaf Set"
+  },
+  {
+   "id": "armor-271435756",
+   "gameId": 271435756,
+   "name": "Dryleaf Cuissardes",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Dryleaf Set"
+  },
+  {
+   "id": "armor-271445456",
+   "gameId": 271445456,
+   "name": "Gaius's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Gaius's Set"
+  },
+  {
+   "id": "armor-271445556",
+   "gameId": 271445556,
+   "name": "Gaius's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Gaius's Set"
+  },
+  {
+   "id": "armor-271445656",
+   "gameId": 271445656,
+   "name": "Gaius's Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Gaius's Set"
+  },
+  {
+   "id": "armor-271445756",
+   "gameId": 271445756,
+   "name": "Gaius's Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Gaius's Set"
+  },
+  {
+   "id": "armor-273435456",
+   "gameId": 273435456,
+   "name": "Oathseeker Knight Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Oathseeker Knight Set"
+  },
+  {
+   "id": "armor-273435556",
+   "gameId": 273435556,
+   "name": "Leda's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Oathseeker Knight Set"
+  },
+  {
+   "id": "armor-273435656",
+   "gameId": 273435656,
+   "name": "Oathseeker Knight Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Oathseeker Knight Set"
+  },
+  {
+   "id": "armor-273435756",
+   "gameId": 273435756,
+   "name": "Oathseeker Knight Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Oathseeker Knight Set"
+  },
+  {
+   "id": "armor-273437556",
+   "gameId": 273437556,
+   "name": "Oathseeker Knight Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Oathseeker Knight Set"
+  },
+  {
+   "id": "armor-273445456",
+   "gameId": 273445456,
+   "name": "Verdigris Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Verdigris Set"
+  },
+  {
+   "id": "armor-273445556",
+   "gameId": 273445556,
+   "name": "Verdigris Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Verdigris Set"
+  },
+  {
+   "id": "armor-273445656",
+   "gameId": 273445656,
+   "name": "Verdigris Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Verdigris Set"
+  },
+  {
+   "id": "armor-273445756",
+   "gameId": 273445756,
+   "name": "Verdigris Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Verdigris Set"
+  },
+  {
+   "id": "armor-273455456",
+   "gameId": 273455456,
+   "name": "Pelt of Ralva",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273455556",
+   "gameId": 273455556,
+   "name": "Iron Rivet Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273455656",
+   "gameId": 273455656,
+   "name": "Iron Rivet Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Iron Rivet Set"
+  },
+  {
+   "id": "armor-273455756",
+   "gameId": 273455756,
+   "name": "Iron Rivet Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Iron Rivet Set"
+  },
+  {
+   "id": "armor-273456456",
+   "gameId": 273456456,
+   "name": "Fang Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Iron Rivet Set"
+  },
+  {
+   "id": "armor-273465456",
+   "gameId": 273465456,
+   "name": "Thiollier's Mask",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Thiollier's Set"
+  },
+  {
+   "id": "armor-273465556",
+   "gameId": 273465556,
+   "name": "Thiollier's Garb",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Thiollier's Set"
+  },
+  {
+   "id": "armor-273465656",
+   "gameId": 273465656,
+   "name": "Thiollier's Gloves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Thiollier's Set"
+  },
+  {
+   "id": "armor-273465756",
+   "gameId": 273465756,
+   "name": "Thiollier's Trousers",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Thiollier's Set"
+  },
+  {
+   "id": "armor-273495456",
+   "gameId": 273495456,
+   "name": "High Priest Hat",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "High Priest Set"
+  },
+  {
+   "id": "armor-273495556",
+   "gameId": 273495556,
+   "name": "High Priest Robe",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "High Priest Set"
+  },
+  {
+   "id": "armor-273495656",
+   "gameId": 273495656,
+   "name": "High Priest Gloves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "High Priest Set"
+  },
+  {
+   "id": "armor-273495756",
+   "gameId": 273495756,
+   "name": "High Priest Undergarments",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "High Priest Set"
+  },
+  {
+   "id": "armor-273497556",
+   "gameId": 273497556,
+   "name": "Finger Robe",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "High Priest Set"
+  },
+  {
+   "id": "armor-273505456",
+   "gameId": 273505456,
+   "name": "Caterpillar Mask",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Hornsent Set"
+  },
+  {
+   "id": "armor-273505556",
+   "gameId": 273505556,
+   "name": "Braided Cord Robe",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Hornsent Set"
+  },
+  {
+   "id": "armor-273505656",
+   "gameId": 273505656,
+   "name": "Braided Arm Wraps",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Hornsent Set"
+  },
+  {
+   "id": "armor-273505756",
+   "gameId": 273505756,
+   "name": "Soiled Loincloth",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Hornsent Set"
+  },
+  {
+   "id": "armor-273515456",
+   "gameId": 273515456,
+   "name": "Dancer's Hood",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Dancer's Set"
+  },
+  {
+   "id": "armor-273515556",
+   "gameId": 273515556,
+   "name": "Dancer's Dress",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Dancer's Set"
+  },
+  {
+   "id": "armor-273515656",
+   "gameId": 273515656,
+   "name": "Dancer's Bracer",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Dancer's Set"
+  },
+  {
+   "id": "armor-273515756",
+   "gameId": 273515756,
+   "name": "Dancer's Trousers",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Dancer's Set"
+  },
+  {
+   "id": "armor-273525456",
+   "gameId": 273525456,
+   "name": "Helm of Night",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Night Set"
+  },
+  {
+   "id": "armor-273525556",
+   "gameId": 273525556,
+   "name": "Armor of Night",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Night Set"
+  },
+  {
+   "id": "armor-273525656",
+   "gameId": 273525656,
+   "name": "Gauntlets of Night",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Night Set"
+  },
+  {
+   "id": "armor-273525756",
+   "gameId": 273525756,
+   "name": "Greaves of Night",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Night Set"
+  },
+  {
+   "id": "armor-273535456",
+   "gameId": 273535456,
+   "name": "Igon's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273535556",
+   "gameId": 273535556,
+   "name": "Igon's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273535656",
+   "gameId": 273535656,
+   "name": "Igon's Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273535756",
+   "gameId": 273535756,
+   "name": "Igon's Loincloth",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273545456",
+   "gameId": 273545456,
+   "name": "Wise Man's Mask",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Ansbach's Set"
+  },
+  {
+   "id": "armor-273545556",
+   "gameId": 273545556,
+   "name": "Ansbach's Attire",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Ansbach's Set"
+  },
+  {
+   "id": "armor-273545656",
+   "gameId": 273545656,
+   "name": "Ansbach's Manchettes",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Ansbach's Set"
+  },
+  {
+   "id": "armor-273545756",
+   "gameId": 273545756,
+   "name": "Ansbach's Boots",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Ansbach's Set"
+  },
+  {
+   "id": "armor-273555456",
+   "gameId": 273555456,
+   "name": "Freyja's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Freyja's Set"
+  },
+  {
+   "id": "armor-273555556",
+   "gameId": 273555556,
+   "name": "Freyja's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Freyja's Set"
+  },
+  {
+   "id": "armor-273555656",
+   "gameId": 273555656,
+   "name": "Freyja's Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Freyja's Set"
+  },
+  {
+   "id": "armor-273555756",
+   "gameId": 273555756,
+   "name": "Freyja's Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Freyja's Set"
+  },
+  {
+   "id": "armor-273565456",
+   "gameId": 273565456,
+   "name": "Helm of Solitude",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Solitude Set"
+  },
+  {
+   "id": "armor-273565556",
+   "gameId": 273565556,
+   "name": "Armor of Solitude",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Solitude Set"
+  },
+  {
+   "id": "armor-273565656",
+   "gameId": 273565656,
+   "name": "Gauntlets of Solitude",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Solitude Set"
+  },
+  {
+   "id": "armor-273565756",
+   "gameId": 273565756,
+   "name": "Greaves of Solitude",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Solitude Set"
+  },
+  {
+   "id": "armor-273575456",
+   "gameId": 273575456,
+   "name": "Messmer Soldier Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Messmer Soldier Set"
+  },
+  {
+   "id": "armor-273575556",
+   "gameId": 273575556,
+   "name": "Messmer Soldier Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Messmer Soldier Set"
+  },
+  {
+   "id": "armor-273575656",
+   "gameId": 273575656,
+   "name": "Messmer Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Messmer Soldier Set"
+  },
+  {
+   "id": "armor-273575756",
+   "gameId": 273575756,
+   "name": "Messmer Soldier Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Messmer Soldier Set"
+  },
+  {
+   "id": "armor-273585456",
+   "gameId": 273585456,
+   "name": "Black Knight Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Black Knight Set"
+  },
+  {
+   "id": "armor-273585556",
+   "gameId": 273585556,
+   "name": "Black Knight Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Black Knight Set"
+  },
+  {
+   "id": "armor-273585656",
+   "gameId": 273585656,
+   "name": "Black Knight Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Black Knight Set"
+  },
+  {
+   "id": "armor-273585756",
+   "gameId": 273585756,
+   "name": "Black Knight Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Black Knight Set"
+  },
+  {
+   "id": "armor-273595456",
+   "gameId": 273595456,
+   "name": "Rakshasa Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Rakshasa Set"
+  },
+  {
+   "id": "armor-273595556",
+   "gameId": 273595556,
+   "name": "Rakshasa Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Rakshasa Set"
+  },
+  {
+   "id": "armor-273595656",
+   "gameId": 273595656,
+   "name": "Rakshasa Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Rakshasa Set"
+  },
+  {
+   "id": "armor-273595756",
+   "gameId": 273595756,
+   "name": "Rakshasa Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Rakshasa Set"
+  },
+  {
+   "id": "armor-273615456",
+   "gameId": 273615456,
+   "name": "Fire Knight Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273615556",
+   "gameId": 273615556,
+   "name": "Fire Knight Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273615656",
+   "gameId": 273615656,
+   "name": "Fire Knight Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273615756",
+   "gameId": 273615756,
+   "name": "Fire Knight Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273617456",
+   "gameId": 273617456,
+   "name": "Death Mask Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273618456",
+   "gameId": 273618456,
+   "name": "Winged Serpent Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273619456",
+   "gameId": 273619456,
+   "name": "Salza's Hood",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273625456",
+   "gameId": 273625456,
+   "name": "Leather Headband",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273625556",
+   "gameId": 273625556,
+   "name": "Gloried Attire",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273625656",
+   "gameId": 273625656,
+   "name": "Leather Arm Wraps",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273625756",
+   "gameId": 273625756,
+   "name": "Leather Leg Wraps",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273626456",
+   "gameId": 273626456,
+   "name": "Leather Crown",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273626556",
+   "gameId": 273626556,
+   "name": "Highland Attire",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Highland Set"
+  },
+  {
+   "id": "armor-273635456",
+   "gameId": 273635456,
+   "name": "Death Knight Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Death Knight Set"
+  },
+  {
+   "id": "armor-273635556",
+   "gameId": 273635556,
+   "name": "Death Knight Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Death Knight Set"
+  },
+  {
+   "id": "armor-273635656",
+   "gameId": 273635656,
+   "name": "Death Knight Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Death Knight Set"
+  },
+  {
+   "id": "armor-273635756",
+   "gameId": 273635756,
+   "name": "Death Knight Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Death Knight Set"
+  },
+  {
+   "id": "armor-273645456",
+   "gameId": 273645456,
+   "name": "Curseblade Mask",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Ascetic's Set"
+  },
+  {
+   "id": "armor-273645556",
+   "gameId": 273645556,
+   "name": "Ascetic's Loincloth",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Ascetic's Set"
+  },
+  {
+   "id": "armor-273645656",
+   "gameId": 273645656,
+   "name": "Ascetic's Wrist Guards",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Ascetic's Set"
+  },
+  {
+   "id": "armor-273645756",
+   "gameId": 273645756,
+   "name": "Ascetic's Ankle Guards",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Ascetic's Set"
+  },
+  {
+   "id": "armor-273655456",
+   "gameId": 273655456,
+   "name": "Messmer's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Messmer's Set"
+  },
+  {
+   "id": "armor-273655556",
+   "gameId": 273655556,
+   "name": "Messmer's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Messmer's Set"
+  },
+  {
+   "id": "armor-273655656",
+   "gameId": 273655656,
+   "name": "Messmer's Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Messmer's Set"
+  },
+  {
+   "id": "armor-273655756",
+   "gameId": 273655756,
+   "name": "Messmer's Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Messmer's Set"
+  },
+  {
+   "id": "armor-273665456",
+   "gameId": 273665456,
+   "name": "Gravebird Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Gravebird Set"
+  },
+  {
+   "id": "armor-273665556",
+   "gameId": 273665556,
+   "name": "Gravebird's Blackquill Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Gravebird Set"
+  },
+  {
+   "id": "armor-273665656",
+   "gameId": 273665656,
+   "name": "Gravebird Bracelets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Gravebird Set"
+  },
+  {
+   "id": "armor-273665756",
+   "gameId": 273665756,
+   "name": "Gravebird Anklets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Gravebird Set"
+  },
+  {
+   "id": "armor-273666556",
+   "gameId": 273666556,
+   "name": "Gravebird Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Gravebird Set"
+  },
+  {
+   "id": "armor-273675456",
+   "gameId": 273675456,
+   "name": "Common Soldier Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Common Soldier Set"
+  },
+  {
+   "id": "armor-273675556",
+   "gameId": 273675556,
+   "name": "Common Soldier Cloth Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Common Soldier Set"
+  },
+  {
+   "id": "armor-273675656",
+   "gameId": 273675656,
+   "name": "Common Soldier Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Common Soldier Set"
+  },
+  {
+   "id": "armor-273675756",
+   "gameId": 273675756,
+   "name": "Common Soldier Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Common Soldier Set"
+  },
+  {
+   "id": "armor-273685456",
+   "gameId": 273685456,
+   "name": "Horned Warrior Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Horned Warrior Set"
+  },
+  {
+   "id": "armor-273685556",
+   "gameId": 273685556,
+   "name": "Horned Warrior Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Horned Warrior Set"
+  },
+  {
+   "id": "armor-273685656",
+   "gameId": 273685656,
+   "name": "Horned Warrior Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Horned Warrior Set"
+  },
+  {
+   "id": "armor-273685756",
+   "gameId": 273685756,
+   "name": "Horned Warrior Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Horned Warrior Set"
+  },
+  {
+   "id": "armor-273687456",
+   "gameId": 273687456,
+   "name": "Divine Beast Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Divine Beast Set"
+  },
+  {
+   "id": "armor-273688556",
+   "gameId": 273688556,
+   "name": "Divine Bird Warrior Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Divine Bird Warrior Set"
+  },
+  {
+   "id": "armor-273688756",
+   "gameId": 273688756,
+   "name": "Divine Bird Warrior Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Divine Bird Warrior Set"
+  },
+  {
+   "id": "armor-273695456",
+   "gameId": 273695456,
+   "name": "Rellana's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Rellana's Set"
+  },
+  {
+   "id": "armor-273695656",
+   "gameId": 273695656,
+   "name": "Rellana's Gloves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Rellana's Set"
+  },
+  {
+   "id": "armor-273695756",
+   "gameId": 273695756,
+   "name": "Rellana's Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Rellana's Set"
+  },
+  {
+   "id": "armor-273705456",
+   "gameId": 273705456,
+   "name": "Young Lion's Helm",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Young Lion's Set"
+  },
+  {
+   "id": "armor-273705556",
+   "gameId": 273705556,
+   "name": "Young Lion's Armor",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "set": "Young Lion's Set"
+  },
+  {
+   "id": "armor-273705656",
+   "gameId": 273705656,
+   "name": "Young Lion's Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Young Lion's Set"
+  },
+  {
+   "id": "armor-273705756",
+   "gameId": 273705756,
+   "name": "Young Lion's Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Young Lion's Set"
+  },
+  {
+   "id": "armor-273707456",
+   "gameId": 273707456,
+   "name": "Circlet of Light",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-273715656",
+   "gameId": 273715656,
+   "name": "Shadow Militiaman Gauntlets",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Arms",
+   "verifiedName": "game-text",
+   "set": "Shadow Militiaman Set"
+  },
+  {
+   "id": "armor-273715756",
+   "gameId": 273715756,
+   "name": "Shadow Militiaman Greaves",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Legs",
+   "verifiedName": "game-text",
+   "set": "Shadow Militiaman Set"
+  },
+  {
+   "id": "armor-273725456",
+   "gameId": 273725456,
+   "name": "Divine Beast Head",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Divine Beast Set"
+  },
+  {
+   "id": "armor-273735456",
+   "gameId": 273735456,
+   "name": "St. Trina's Blossom",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text"
+  },
+  {
+   "id": "armor-273755456",
+   "gameId": 273755456,
+   "name": "Greatjar",
+   "category": "Armor",
+   "dlc": true,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "set": "Jarburg Set"
+  },
+  {
+   "id": "armor-269246456",
+   "gameId": 269246456,
+   "name": "Commoner's Headband (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-269236456",
+   "gameId": 269236456,
+   "name": "Festive Hood (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true
+  },
+  {
+   "id": "armor-268556456",
+   "gameId": 268556456,
+   "name": "Alberich's Pointed Hat (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269316456",
+   "gameId": 269316456,
+   "name": "Confessor Hood (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-268726456",
+   "gameId": 268726456,
+   "name": "Nox Monk Hood (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-268729456",
+   "gameId": 268729456,
+   "name": "Nox Swordstress Crown (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Nox Swordstress Set"
+  },
+  {
+   "id": "armor-269376456",
+   "gameId": 269376456,
+   "name": "Eccentric's Hood (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Eccentric's Set"
+  },
+  {
+   "id": "armor-268776456",
+   "gameId": 268776456,
+   "name": "Cleanrot Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-268496456",
+   "gameId": 268496456,
+   "name": "Drake Knight Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268636456",
+   "gameId": 268636456,
+   "name": "Banished Knight Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268666456",
+   "gameId": 268666456,
+   "name": "Night's Cavalry Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269247556",
+   "gameId": 269247556,
+   "name": "Commoner's Simple Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-269246556",
+   "gameId": 269246556,
+   "name": "Commoner's Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Commoner's Set"
+  },
+  {
+   "id": "armor-268806556",
+   "gameId": 268806556,
+   "name": "Aristocrat Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Aristocrat Set"
+  },
+  {
+   "id": "armor-268656556",
+   "gameId": 268656556,
+   "name": "Page Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Page Set"
+  },
+  {
+   "id": "armor-270426556",
+   "gameId": 270426556,
+   "name": "High Page Clothes (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "High Page Set"
+  },
+  {
+   "id": "armor-269236556",
+   "gameId": 269236556,
+   "name": "Festive Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Blue Festive Set"
+  },
+  {
+   "id": "armor-269066556",
+   "gameId": 269066556,
+   "name": "Astrologer Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Astrologer Set"
+  },
+  {
+   "id": "armor-269426556",
+   "gameId": 269426556,
+   "name": "Errant Sorcerer Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Errant Sorcerer Set"
+  },
+  {
+   "id": "armor-268566556",
+   "gameId": 268566556,
+   "name": "Spellblade's Traveling Attire (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Spellblade Set"
+  },
+  {
+   "id": "armor-268556556",
+   "gameId": 268556556,
+   "name": "Alberich's Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Alberich's Set"
+  },
+  {
+   "id": "armor-269346556",
+   "gameId": 269346556,
+   "name": "Preceptor's Long Gown (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Preceptor's Set"
+  },
+  {
+   "id": "armor-269446556",
+   "gameId": 269446556,
+   "name": "Snow Witch Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Snow Witch Set"
+  },
+  {
+   "id": "armor-270376556",
+   "gameId": 270376556,
+   "name": "Fia's Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Fia's Set"
+  },
+  {
+   "id": "armor-269056556",
+   "gameId": 269056556,
+   "name": "Prophet Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Prophet Set"
+  },
+  {
+   "id": "armor-269336556",
+   "gameId": 269336556,
+   "name": "Traveling Maiden Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Traveling Maiden Set"
+  },
+  {
+   "id": "armor-269338556",
+   "gameId": 269338556,
+   "name": "Finger Maiden Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Finger Maiden Set"
+  },
+  {
+   "id": "armor-268526556",
+   "gameId": 268526556,
+   "name": "Perfumer Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true
+  },
+  {
+   "id": "armor-268536556",
+   "gameId": 268536556,
+   "name": "Perfumer's Traveling Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Perfumer's Traveling Set"
+  },
+  {
+   "id": "armor-268976556",
+   "gameId": 268976556,
+   "name": "Depraved Perfumer Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Depraved Perfumer Set"
+  },
+  {
+   "id": "armor-268916556",
+   "gameId": 268916556,
+   "name": "Lord of Blood's Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true
+  },
+  {
+   "id": "armor-269116556",
+   "gameId": 269116556,
+   "name": "War Surgeon Gown (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "War Surgeon Set"
+  },
+  {
+   "id": "armor-268686556",
+   "gameId": 268686556,
+   "name": "Nomadic Merchant's Finery (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Nomadic Merchant's Set"
+  },
+  {
+   "id": "armor-269316556",
+   "gameId": 269316556,
+   "name": "Confessor Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Confessor Set"
+  },
+  {
+   "id": "armor-268746556",
+   "gameId": 268746556,
+   "name": "Gravekeeper Cloak (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true
+  },
+  {
+   "id": "armor-270436556",
+   "gameId": 270436556,
+   "name": "Rotten Gravekeeper Cloak (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Rotten Duelist Set"
+  },
+  {
+   "id": "armor-268726556",
+   "gameId": 268726556,
+   "name": "Nox Monk Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Nox Monk Set"
+  },
+  {
+   "id": "armor-268729556",
+   "gameId": 268729556,
+   "name": "Nox Swordstress Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Nox Swordstress Set"
+  },
+  {
+   "id": "armor-269306556",
+   "gameId": 269306556,
+   "name": "Land of Reeds Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Land of Reeds Set"
+  },
+  {
+   "id": "armor-268586556",
+   "gameId": 268586556,
+   "name": "Ronin's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Ronin's Set"
+  },
+  {
+   "id": "armor-268676556",
+   "gameId": 268676556,
+   "name": "Blue Silver Mail Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Blue Silver Set"
+  },
+  {
+   "id": "armor-268616556",
+   "gameId": 268616556,
+   "name": "Black Knife Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Black Knife Set"
+  },
+  {
+   "id": "armor-269206556",
+   "gameId": 269206556,
+   "name": "Malenia's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Malenia's Set"
+  },
+  {
+   "id": "armor-268896556",
+   "gameId": 268896556,
+   "name": "Elden Lord Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Elden Lord Set"
+  },
+  {
+   "id": "armor-269096556",
+   "gameId": 269096556,
+   "name": "Vagabond Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Vagabond Knight Set"
+  },
+  {
+   "id": "armor-269416556",
+   "gameId": 269416556,
+   "name": "Carian Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Carian Knight Set"
+  },
+  {
+   "id": "armor-270206556",
+   "gameId": 270206556,
+   "name": "Godrick Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Godrick Knight Set"
+  },
+  {
+   "id": "armor-270216556",
+   "gameId": 270216556,
+   "name": "Cuckoo Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Cuckoo Knight Set"
+  },
+  {
+   "id": "armor-270236556",
+   "gameId": 270236556,
+   "name": "Redmane Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Redmane Knight Set"
+  },
+  {
+   "id": "armor-270196556",
+   "gameId": 270196556,
+   "name": "Gelmir Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Gelmir Knight Set"
+  },
+  {
+   "id": "armor-270226556",
+   "gameId": 270226556,
+   "name": "Leyndell Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Leyndell Knight Set"
+  },
+  {
+   "id": "armor-270256556",
+   "gameId": 270256556,
+   "name": "Haligtree Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Haligtree Knight Set"
+  },
+  {
+   "id": "armor-270246556",
+   "gameId": 270246556,
+   "name": "Mausoleum Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Mausoleum Knight Set"
+  },
+  {
+   "id": "armor-269226556",
+   "gameId": 269226556,
+   "name": "Bloodhound Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Bloodhound Knight Set"
+  },
+  {
+   "id": "armor-268776556",
+   "gameId": 268776556,
+   "name": "Cleanrot Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Cleanrot Set"
+  },
+  {
+   "id": "armor-269296556",
+   "gameId": 269296556,
+   "name": "Raging Wolf Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Raging Wolf Set"
+  },
+  {
+   "id": "armor-269087556",
+   "gameId": 269087556,
+   "name": "Hoslow's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Hoslow's Set"
+  },
+  {
+   "id": "armor-269036556",
+   "gameId": 269036556,
+   "name": "Twinned Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Twinned Set"
+  },
+  {
+   "id": "armor-268496556",
+   "gameId": 268496556,
+   "name": "Drake Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Drake Knight Set"
+  },
+  {
+   "id": "armor-268606556",
+   "gameId": 268606556,
+   "name": "Blaidd's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Blaidd's Set"
+  },
+  {
+   "id": "armor-268646556",
+   "gameId": 268646556,
+   "name": "Briar Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Briar Set"
+  },
+  {
+   "id": "armor-269386556",
+   "gameId": 269386556,
+   "name": "Fingerprint Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Fingerprint Set"
+  },
+  {
+   "id": "armor-269026556",
+   "gameId": 269026556,
+   "name": "All-Knowing Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "All-Knowing Set"
+  },
+  {
+   "id": "armor-268716556",
+   "gameId": 268716556,
+   "name": "Royal Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Royal Knight Set"
+  },
+  {
+   "id": "armor-269196556",
+   "gameId": 269196556,
+   "name": "Maliketh's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true
+  },
+  {
+   "id": "armor-268636556",
+   "gameId": 268636556,
+   "name": "Banished Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Banished Knight Set"
+  },
+  {
+   "id": "armor-268666556",
+   "gameId": 268666556,
+   "name": "Night's Cavalry Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Night's Cavalry Set"
+  },
+  {
+   "id": "armor-269216556",
+   "gameId": 269216556,
+   "name": "Veteran's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Veteran's Set"
+  },
+  {
+   "id": "armor-268516556",
+   "gameId": 268516556,
+   "name": "Scaled Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Scaled Set"
+  },
+  {
+   "id": "armor-269156556",
+   "gameId": 269156556,
+   "name": "Beast Champion Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Beast Champion Set"
+  },
+  {
+   "id": "armor-268706556",
+   "gameId": 268706556,
+   "name": "Tree Sentinel Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Tree Sentinel Set"
+  },
+  {
+   "id": "armor-269007556",
+   "gameId": 269007556,
+   "name": "Crucible Axe Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Crucible Axe Set"
+  },
+  {
+   "id": "armor-269008556",
+   "gameId": 269008556,
+   "name": "Crucible Tree Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Crucible Tree Set"
+  },
+  {
+   "id": "armor-268906556",
+   "gameId": 268906556,
+   "name": "Radahn's Lion Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "General Radahn Set"
+  },
+  {
+   "id": "armor-269076556",
+   "gameId": 269076556,
+   "name": "Lionel's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Lionel's Set"
+  },
+  {
+   "id": "armor-268796556",
+   "gameId": 268796556,
+   "name": "Fire Prelate Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Fire Prelate Set"
+  },
+  {
+   "id": "armor-271436556",
+   "gameId": 271436556,
+   "name": "Dryleaf Robe (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Dryleaf Set"
+  },
+  {
+   "id": "armor-273466556",
+   "gameId": 273466556,
+   "name": "Thiollier's Garb (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Thiollier's Set"
+  },
+  {
+   "id": "armor-273516556",
+   "gameId": 273516556,
+   "name": "Dancer's Dress (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Dancer's Set"
+  },
+  {
+   "id": "armor-273536456",
+   "gameId": 273536456,
+   "name": "Igon's Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273536556",
+   "gameId": 273536556,
+   "name": "Igon's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Igon's Set"
+  },
+  {
+   "id": "armor-273546556",
+   "gameId": 273546556,
+   "name": "Ansbach's Attire (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Ansbach's Set"
+  },
+  {
+   "id": "armor-273556556",
+   "gameId": 273556556,
+   "name": "Freyja's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Freyja's Set"
+  },
+  {
+   "id": "armor-273566556",
+   "gameId": 273566556,
+   "name": "Armor of Solitude (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Solitude Set"
+  },
+  {
+   "id": "armor-273576556",
+   "gameId": 273576556,
+   "name": "Messmer Soldier Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Messmer Soldier Set"
+  },
+  {
+   "id": "armor-273616556",
+   "gameId": 273616556,
+   "name": "Fire Knight Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Fire Knight Set"
+  },
+  {
+   "id": "armor-273656456",
+   "gameId": 273656456,
+   "name": "Messmer's Helm (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Head",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Messmer's Set"
+  },
+  {
+   "id": "armor-273706556",
+   "gameId": 273706556,
+   "name": "Young Lion's Armor (Altered)",
+   "category": "Armor",
+   "dlc": false,
+   "sources": [
+    "cybergiant7"
+   ],
+   "subcategory": "Body",
+   "verifiedName": "game-text",
+   "altered": true,
+   "set": "Young Lion's Set"
+  }
+ ]
+}

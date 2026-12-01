@@ -1,0 +1,353 @@
+{
+ "generated": "2026-12-01T13:15:31Z",
+ "rows": [
+  {
+   "cat": "Boss encounters",
+   "expected": "209 registered boss-defeat flags (167 base / 42 DLC) — union of TGA flag table (207), CyberGiant7 flags (167) and GameAreaParam arena rows (210); Fandom lists 166 base + 42 DLC",
+   "actual": 217,
+   "base": 167,
+   "dlc": 50,
+   "missing": "None of the registered flags. 8 DLC fights without a defeat flag are included from Fandom (Furnace Golems ×7, Tibia Mariner at Charo's Hidden Grave). Fandom's 22 'unmarked' special enemies are not boss-bar encounters and are excluded.",
+   "sources": "TGA (audit), CyberGiant7 (MIT), Paramdex GameAreaParam (audit), Fandom Bosses + boss pages (CC BY-SA)",
+   "limits": "Runes/drops attached to 110/217 encounters (only where the wiki gives per-location or single-encounter values). Some DLC field bosses resolve only to region level. Two-phase fights are one encounter.",
+   "status": "Complete (registered encounters)"
+  },
+  {
+   "cat": "Weapons & shields",
+   "expected": "Every obtainable weapons & shields ID named in the in-game text",
+   "actual": 479,
+   "base": 377,
+   "dlc": 102,
+   "missing": "in game text, not imported (cut or unconfirmed): 10 (Abundance Twinblade, Abundance and Decay Twinblade, Buckshot Crossbow, Burial Axe, Father Marika's Hammer, Heretic's Hook, Holy Inferno Greatsword, Igon's Harpoon, Royal Soldier Straight Sword, Sharktooth Curved Sword); ammunition (not tracked): 68",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form).",
+   "status": "Complete vs source; 10 unconfirmed"
+  },
+  {
+   "cat": "Armor pieces",
+   "expected": "Every obtainable armor pieces ID named in the in-game text",
+   "actual": 704,
+   "base": 571,
+   "dlc": 133,
+   "missing": "placeholder/dummy entries: 26; in game text, not imported (cut or unconfirmed): 21 (Brave's Battlewear, Brave's Battlewear (Altered), Brave's Bracer, Brave's Cord Circlet, Brave's Leather Helm, Brave's Legwraps, Deathbed Smalls, Golden Prosthetic, Grass Hair Ornament, Millicent's Boots, Millicent's Gloves, Millicent's Robe…)",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). Includes 88 altered pieces; 663 pieces grouped into 155 Fandom armor sets.",
+   "status": "Complete vs source; 21 unconfirmed"
+  },
+  {
+   "cat": "Talismans",
+   "expected": "Every obtainable talismans ID named in the in-game text",
+   "actual": 154,
+   "base": 115,
+   "dlc": 39,
+   "missing": "in game text, not imported (cut or unconfirmed): 3 (Broken Finger Stalker Contract, Entwining Umbilical Cord, Petition for Help); placeholder/dummy entries: 1",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form).",
+   "status": "Complete vs source; 3 unconfirmed"
+  },
+  {
+   "cat": "Ashes of War",
+   "expected": "Every obtainable ashes of war ID named in the in-game text",
+   "actual": 116,
+   "base": 91,
+   "dlc": 25,
+   "missing": "placeholder/dummy entries: 3; in game text, not imported (cut or unconfirmed): 7 (Ash of War: Buckler Parry, Ash of War: Firebreather, Ash of War: Parry, Ash of War: Spinning Chain, Ash of War: Torch Attack, Ashes of War: Invisible Arrow, Ashes of War: Wicked Stance)",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). TGA duplication-menu flags: 117.",
+   "status": "Complete vs source; 7 unconfirmed"
+  },
+  {
+   "cat": "Sorceries & incantations",
+   "expected": "Every obtainable sorceries & incantations ID named in the in-game text",
+   "actual": 213,
+   "base": 171,
+   "dlc": 42,
+   "missing": "None",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form). Sorceries 84, incantations 129.",
+   "status": "Complete (ID-verified)"
+  },
+  {
+   "cat": "Spirit Ashes",
+   "expected": "Every obtainable spirit ashes ID named in the in-game text",
+   "actual": 84,
+   "base": 64,
+   "dlc": 20,
+   "missing": "None",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form).",
+   "status": "Complete (ID-verified)"
+  },
+  {
+   "cat": "Crystal Tears",
+   "expected": "Every obtainable crystal tears ID named in the in-game text",
+   "actual": 40,
+   "base": 32,
+   "dlc": 8,
+   "missing": "None",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form).",
+   "status": "Complete (ID-verified)"
+  },
+  {
+   "cat": "Gestures",
+   "expected": "Every obtainable gestures ID named in the in-game text",
+   "actual": 53,
+   "base": 48,
+   "dlc": 5,
+   "missing": "in game text, not imported (cut or unconfirmed): 2 (Fetal Position, The Carian Oath)",
+   "sources": "CyberGiant7 game-ID lists (MIT); names verified by ID against in-game text (Carian/Impaler's Archive, audit only)",
+   "limits": "No per-item acquisition location (wiki infoboxes do not provide it in structured form).",
+   "status": "Complete vs source; 2 unconfirmed"
+  },
+  {
+   "cat": "Sites of Grace",
+   "expected": "TGA flag table: 419",
+   "actual": 419,
+   "base": 314,
+   "dlc": 105,
+   "missing": "None",
+   "sources": "CyberGiant7 (MIT); cross-checked against TGA flags (audit only)",
+   "limits": "Grouped by sub-area and region. No map coordinates.",
+   "status": "Complete (flag-verified)"
+  },
+  {
+   "cat": "Cookbooks",
+   "expected": "TGA flag table: 105; Fandom states 59 base + 45 DLC",
+   "actual": 104,
+   "base": 59,
+   "dlc": 45,
+   "missing": "None",
+   "sources": "CyberGiant7 (MIT); cross-checked against TGA flags (audit only); Fandom",
+   "limits": "",
+   "status": "Complete (flag-verified)"
+  },
+  {
+   "cat": "Bell Bearings",
+   "expected": "TGA flag table: 62; Fandom states 51 base + 10 DLC",
+   "actual": 62,
+   "base": 52,
+   "dlc": 10,
+   "missing": "None",
+   "sources": "CyberGiant7 (MIT); cross-checked against TGA flags (audit only); Fandom",
+   "limits": "Fandom's base count (51) differs by one from the game flag tables (52).",
+   "status": "Complete (flag-verified)"
+  },
+  {
+   "cat": "Whetblades",
+   "expected": "TGA flag table: 6",
+   "actual": 6,
+   "base": 6,
+   "dlc": 0,
+   "missing": "None",
+   "sources": "CyberGiant7 (MIT); cross-checked against TGA flags (audit only)",
+   "limits": "",
+   "status": "Complete (flag-verified)"
+  },
+  {
+   "cat": "Key items",
+   "expected": "No complete independent count available; Fandom 'Key Items' list used",
+   "actual": 109,
+   "base": 91,
+   "dlc": 18,
+   "missing": "Not verified against game data for: Lord of Blood's Favor (Soaked). Cookbooks, bell bearings, crystal tears and whetblades are tracked as their own categories.",
+   "sources": "Fandom Key Items (CC BY-SA); names verified against in-game goods text",
+   "limits": "Coverage equals the Fandom list; generic consumable keys (e.g. Stonesword Key) are not tracked as unique items.",
+   "status": "Partial (source-limited)"
+  },
+  {
+   "cat": "Dungeons",
+   "expected": "In-game place-name table: map IDs m10–m43 + evergaol names; plus Fandom dungeon categories",
+   "actual": 107,
+   "base": 88,
+   "dlc": 19,
+   "missing": "None found in the game map registry. Fandom-only (overworld-tile) entries kept: Castle Ensis, Lake of Rot, Miquella's Haligtree, Shadow Keep, Church District, Leyndell Catacombs, Subterranean Inquisition Chamber, Fringefolk Hero's Grave, Divine Tower of Liurnia, Divine Tower of West Altus",
+   "sources": "In-game place names (audit), Fandom dungeon categories (CC BY-SA)",
+   "limits": "Minor landmarks (ruins, churches, shacks) are not treated as dungeons. Region derived from Sites of Grace, boss locations or wiki infobox.",
+   "status": "Complete (game registry)"
+  },
+  {
+   "cat": "NPCs",
+   "expected": "No authoritative total; Fandom 'NPCs' list (named characters)",
+   "actual": 182,
+   "base": 166,
+   "dlc": 16,
+   "missing": "Generic enemies, spirit summons and cut characters are excluded.",
+   "sources": "Fandom NPCs (CC BY-SA)",
+   "limits": "Region known for 73/182 NPCs (Fandom only maps prominent NPCs to locations). DLC NPC list is shorter on Fandom than in the game.",
+   "status": "Partial (source-limited)"
+  },
+  {
+   "cat": "NPC questlines & endings",
+   "expected": "No authoritative total; Gobluebro checklist",
+   "actual": 43,
+   "base": 29,
+   "dlc": 14,
+   "missing": "Minor NPC interactions without a multi-step quest are not listed.",
+   "sources": "Gobluebro/Elden-Ring-Checklist (MIT)",
+   "limits": "481 manual steps. Failure conditions are described in step text but are not modelled as rules.",
+   "status": "Partial (source-limited)"
+  },
+  {
+   "cat": "Achievements",
+   "expected": "Fandom states 42 (Shadow of the Erdtree added none)",
+   "actual": 42,
+   "base": 42,
+   "dlc": 0,
+   "missing": "None",
+   "sources": "Fandom Achievements and Trophies (CC BY-SA); legendary item requirements from Gobluebro (MIT)",
+   "limits": "",
+   "status": "Complete"
+  },
+  {
+   "cat": "Major collectibles",
+   "expected": "Fandom states 10 Hefty Cracked Pots and 9 Prattling Pates; no stated totals for the others",
+   "actual": 189,
+   "base": 113,
+   "dlc": 76,
+   "missing": "Talisman Pouches, Stonesword Keys and Larval Tears are not tracked as collectible locations.",
+   "sources": "Gobluebro upgrade & collectable lists (MIT)",
+   "limits": "Golden Seed: 42 (42 locations); Sacred Tear: 12 (12 locations); Scadutree Fragment: 50 (42 locations); Revered Spirit Ash: 25 (23 locations); Cracked Pot: 20 (14 locations); Perfume Bottle: 10 (10 locations); Ritual Pot: 10 (10 locations); Deathroot: 9 (9 locations); Memory Stone: 8 (8 locations); Hefty Cracked Pot: 10 (10 locations); Prattling Pate: 9 (9 locations). Counted as quantity per pickup location.",
+   "status": "Partial (source-limited)"
+  }
+ ],
+ "checks": [
+  {
+   "dataset": "Bosses",
+   "check": "Every TGA boss-defeat flag is represented",
+   "ok": true,
+   "detail": "207 flags; missing []"
+  },
+  {
+   "dataset": "Bosses",
+   "check": "Every CyberGiant7 boss flag is represented",
+   "ok": true,
+   "detail": "167 flags; missing []"
+  },
+  {
+   "dataset": "Bosses",
+   "check": "30 achievement bosses (Fandom 'Achievement bosses')",
+   "ok": true,
+   "detail": "30 tagged"
+  },
+  {
+   "dataset": "Bosses",
+   "check": "Remembrance bosses: 15 base + 10 DLC",
+   "ok": true,
+   "detail": {
+    "base": 15,
+    "dlc": 10
+   }
+  },
+  {
+   "dataset": "Bosses",
+   "check": "7 shardbearer encounters",
+   "ok": true,
+   "detail": [
+    "Starscourge Radahn",
+    "Morgott, the Omen King",
+    "Godrick the Grafted",
+    "Rennala, Queen of the Full Moon",
+    "Malenia, Blade of Miquella",
+    "God-Devouring Serpent / Rykard, Lord of Blasphemy",
+    "Mohg, Lord of Blood"
+   ]
+  },
+  {
+   "dataset": "Bosses",
+   "check": "Gobluebro checklist names all covered (count per name)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "dataset": "Bosses",
+   "check": "No duplicate IDs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Weapons & shields",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Armor pieces",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Talismans",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Ashes of War",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Sorceries & incantations",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Spirit Ashes",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Crystal Tears",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Gestures",
+   "check": "Every record's name matches in-game text for its game ID",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "dataset": "Sites of Grace",
+   "check": "Matches TGA flag table (419 entries)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "dataset": "Cookbooks",
+   "check": "Matches TGA flag table (105 entries)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "dataset": "Bell Bearings",
+   "check": "Matches TGA flag table (62 entries)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "dataset": "Whetblades",
+   "check": "Matches TGA flag table (6 entries)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "dataset": "Achievements",
+   "check": "42 achievements",
+   "ok": true,
+   "detail": 42
+  },
+  {
+   "dataset": "Achievements",
+   "check": "All boss achievements linked to a boss encounter",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
